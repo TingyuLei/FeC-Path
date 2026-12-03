@@ -21,6 +21,11 @@ This excerpt is **not** a scientifically valid input for the full workflow. The 
 - Use it as a template when preparing your own `repeat-fin/<surface>/repNN.xyz` tree.
 - Run `fecpath self-test`, which is independent of this file.
 
+## What this excerpt does not reproduce
+
+- **Time axis.** The XYZ comment carries no absolute time, so `fecpath` falls back to 0.01 ps per frame and starts at 0. The same frames in the production run are 49.5-50.49 ps. Treat the time axis as relative to the excerpt, not as the original trajectory time.
+- **Depth layers.** `fecpath` derives the top Fe layer from the first frame of the input. In a mid-trajectory excerpt the surface is already reconstructed, so the heuristic selects a different reference set (1573 Fe atoms here versus 121 at frame 0 of the full run). `depth_layers` and `surface_z_A` therefore do not match the production descriptor; distances, neighbor IDs, and geometry scores do match.
+
 ## Full dataset
 
 Production trajectories are not distributed in this repository. See the paper's data-availability statement for the archived dataset.
@@ -28,3 +33,8 @@ Production trajectories are not distributed in this repository. See the paper's 
 ## 中文说明
 
 `raw_xyz/111/rep01.xyz` 是生产轨迹的 **中段 100 帧切片**（第 4950–5049 帧，全长 10001 帧；Fe(111)，rep01，每帧 2115 原子，约 35 MB），仅用于演示 XYZ 格式和文件级解析，**不能**用于事件识别、校准或统计复现。完整分析需要 30 条轨迹（5 晶面 × 6 重复）。用本目录跑 `init` 会提示 29 条未解析，这是预期行为。
+
+切片本身还有两点不代表生产结果：
+
+- **时间轴**：comment 里没有绝对时间，代码按默认 0.01 ps/帧从 0 开始，因此显示 0–0.99 ps；同样这些帧在生产运行中对应 49.5–50.49 ps。
+- **depth_layers**：代码用输入的第一帧重新判定顶层 Fe。中段切片的表面已经重构，启发式会选中 1573 个 Fe（生产第 0 帧只选 121 个），所以 `depth_layers` / `surface_z_A` 与生产描述符不一致；距离、邻居 ID 和几何分数则完全一致。

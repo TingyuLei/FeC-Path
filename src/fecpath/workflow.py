@@ -19,7 +19,7 @@ from .core.calibration import run_calibrated_analysis
 from .core.endpoint_confidence import run_endpoint_confidence
 from .core.mechanism import run_mechanism_analysis
 from .core.path_reconstruction import run_path_reconstruction
-from .project import initialize_project, run_preflight
+from .project import existing_cases, initialize_project, run_preflight
 from .provenance import (
     atomic_publish_directory,
     control_dir,
@@ -379,18 +379,61 @@ def _run_cli_style_analysis(
     return _read_json(temporary_output / status_name) or {}
 
 
+def analyze(
+    input_path: Path,
+    output: Path,
+    project: Path | None = None,
+    workers: int = 30,
+    make_figures: bool = True,
+) -> dict[str, Any]:
+    """One-click entry point.
+
+    A complete 30-case input runs the full scientific workflow; anything
+    smaller runs the descriptive partial demo.
+    """
+    source = Path(input_path).resolve()
+    out = Path(output).resolve()
+    if (source / "repeat-fin").is_dir():
+        project_root = source
+        initialize_project(project_root)
+    else:
+        project_root = Path(project).resolve() if project is not None else out / ".project"
+        initialize_project(project_root, source)
+
+    cases = existing_cases(project_root)
+    if len(cases) == 30:
+        return run(project_root, out, workers=workers, make_figures=make_figures)
+    if not cases:
+        raise RuntimeError(
+            f"No trajectory cases found under {project_root / 'repeat-fin'}; "
+            "expected repeat-fin/<surface>/repNN.xyz"
+        )
+    return run(
+        project_root,
+        out,
+        workers=workers,
+        make_figures=make_figures,
+        allow_partial=True,
+    )
+
+
 def run(
     project_root: Path,
     output: Path | None = None,
     workers: int = 30,
     force: bool = False,
     make_figures: bool = True,
+    allow_partial: bool = False,
 ) -> dict[str, Any]:
     project = Path(project_root).resolve()
     initialize_project(project)
-    preflight = run_preflight(project)
+    preflight = run_preflight(project, allow_partial=allow_partial)
     if not preflight.get("preflight_pass", False):
         raise RuntimeError("Preflight failed; inspect PREFLIGHT_REPORT.json")
+    if allow_partial and preflight.get("mode") == "partial":
+        from .demo import run_demo
+
+        return run_demo(project, Path(output) if output is not None else project / "FeC_Path_demo", workers=1, make_figures=make_figures)
 
     requested_output = Path(output).resolve() if output is not None else None
     if requested_output is None or not requested_output.exists():

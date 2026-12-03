@@ -32,6 +32,25 @@ $env:PYTHONPATH="$PWD\src"
 python -m fecpath.cli self-test
 ```
 
+## 一键分析：完整或单例
+
+```bash
+./fecpath analyze /path/to/raw_xyz --output RESULTS
+```
+
+`analyze` 会先数轨迹：
+
+- **30 条完整轨迹** → 走完整科学流程，与 `run` 相同；
+- **1–29 条** → 走单例/部分演示：逐条构建描述符，输出 `CASE_SUMMARY.csv`、`CARBON_FRAME_TABLE.csv`、4 张图和 `DEMO_REPORT.json`，并明确标记 `scientific_release: false`。演示不做校准、事件识别、跨样本统计或论文打包。
+
+Windows：
+
+```powershell
+python -m fecpath.cli analyze D:\path\to\raw_xyz --output RESULTS
+```
+
+`run --partial` 和 `preflight --partial` 也可在底层命令上单独使用。
+
 `run` 会自动完成：fresh descriptor → registration/depth → endpoint calibration → path reconstruction → endpoint confidence → mechanism → non-O/TP characterization → event context → O–TP shape/macroepisode analysis → GS-NMD phase/persistence audit → 6-ps within-cycle onset audit → frozen scientific-reference audit → public tables → figures → paper package。
 
 中断后恢复：
@@ -49,7 +68,7 @@ python -m fecpath.cli self-test
 
 ## 示例数据
 
-`examples/raw_xyz/111/rep01.xyz` 是一条生产轨迹的中段 100 帧（第 4950–5049 帧，全长 10001 帧；Fe(111) rep01，2115 原子/帧，约 35 MB），仅用于查看 XYZ 格式和测试解析。它远不足以完成事件识别、校准或统计；用该目录跑 `init` 会显示 29 条未解析，这是预期行为。详见 `examples/README.md`。
+`examples/raw_xyz/111/rep01.xyz` 是一条生产轨迹的中段 100 帧（第 4950–5049 帧，全长 10001 帧；Fe(111) rep01，2115 原子/帧，约 35 MB），仅用于查看 XYZ 格式和测试解析。它远不足以完成事件识别、校准或统计；严格 `init`/`preflight` 仍要求 30 条。想一键跑演示，用 `fecpath analyze examples/raw_xyz --output demo_results`，输出会标记 `scientific_release: false`。详见 `examples/README.md`。
 
 ## 适用范围与限制（1.0.0）
 

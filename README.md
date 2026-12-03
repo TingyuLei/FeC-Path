@@ -58,6 +58,25 @@ A Windows wrapper is included:
 .\fecpath.cmd self-test
 ```
 
+## One-click: full or partial
+
+```bash
+./fecpath analyze /path/to/raw_xyz --output RESULTS
+```
+
+`analyze` inspects the input and chooses automatically:
+
+- **30 complete cases** → the full scientific workflow, identical to `run`;
+- **1-29 cases** → a partial demo: per-case descriptors, `CASE_SUMMARY.csv`, `CARBON_FRAME_TABLE.csv`, four figures, and `DEMO_REPORT.json`. The demo is marked `scientific_release: false` and performs no calibration, event detection, cross-case statistics, or paper packaging.
+
+On Windows:
+
+```powershell
+python -m fecpath.cli analyze D:\path\to\raw_xyz --output RESULTS
+```
+
+`run --partial` and `preflight --partial` expose the same switch on the lower-level commands.
+
 ## Input layout
 
 `init` expects one XYZ trajectory per case under `repeat-fin/<surface>/`:
@@ -75,7 +94,7 @@ Alternative file names accepted by `init` are listed in `_trajectory_candidates(
 
 ## Example data
 
-`examples/raw_xyz/111/rep01.xyz` is a 100-frame excerpt from the middle of one production trajectory (frames 4950-5049 of 10001; Fe(111), replicate 01, 2115 atoms per frame, about 35 MB). It is provided for format inspection and parser testing only. It is far too short for event detection, calibration, or statistics; `init` on this directory will report 29 unresolved cases, which is expected. See `examples/README.md` for details.
+`examples/raw_xyz/111/rep01.xyz` is a 100-frame excerpt from the middle of one production trajectory (frames 4950-5049 of 10001; Fe(111), replicate 01, 2115 atoms per frame, about 35 MB). It is provided for format inspection and parser testing only. It is far too short for event detection, calibration, or statistics; strict `init`/`preflight` still expect 30 cases. For a one-command demo, run `fecpath analyze examples/raw_xyz --output demo_results`; it writes a per-case demo labelled `scientific_release: false`. See `examples/README.md` for details.
 
 ## Outputs
 

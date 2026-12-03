@@ -35,7 +35,7 @@ def _stage(output: Path, name: str) -> None:
     print(f"[baseline] stage={name}", flush=True)
 
 
-def preflight(project_root: Path, package_root: Path) -> dict[str, Any]:
+def preflight(project_root: Path, package_root: Path, allow_partial: bool = False) -> dict[str, Any]:
     root = Path(project_root).resolve()
     package = Path(package_root).resolve()
     config = load_config(package)
@@ -55,16 +55,25 @@ def preflight(project_root: Path, package_root: Path) -> dict[str, Any]:
     audit = pd.DataFrame(rows)
     reference = run_reference_test(root, package, config)
     disk = shutil.disk_usage(root)
-    minimum_free = max(int(50 * 1024**3), int(total * 0.35))
+    raw_cases = int(audit.raw_exists.sum())
+    minimum_free = max(
+        int(1 * 1024**3) if allow_partial else int(50 * 1024**3),
+        int(total * 0.35),
+    )
+    if allow_partial:
+        complete = raw_cases >= 1
+    else:
+        complete = bool(len(audit) == 30 and audit.raw_exists.all())
     payload = {
         "preflight_pass": bool(
-            len(audit) == 30
-            and audit.raw_exists.all()
+            complete
             and reference["passed"]
             and disk.free >= minimum_free
         ),
+        "mode": "full" if raw_cases == 30 else ("partial" if allow_partial else "incomplete"),
+        "expected_cases": 30,
         "project_root": str(root),
-        "raw_cases": int(audit.raw_exists.sum()),
+        "raw_cases": raw_cases,
         "raw_total_bytes": int(total),
         "disk_free_bytes": int(disk.free),
         "minimum_recommended_free_bytes": int(minimum_free),

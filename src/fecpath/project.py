@@ -102,10 +102,28 @@ def initialize_project(
     return result
 
 
-def run_preflight(project_root: Path) -> dict:
+def existing_cases(project_root: Path) -> list[dict[str, str]]:
+    """Return the cases that actually have a trajectory in the project."""
+    project = Path(project_root).resolve()
+    rows: list[dict[str, str]] = []
+    for surface in SURFACES:
+        for replicate in REPLICATES:
+            path = project / "repeat-fin" / surface / f"{replicate}.xyz"
+            if path.is_file():
+                rows.append(
+                    {
+                        "surface": f"Fe{surface}",
+                        "replicate": replicate,
+                        "trajectory": str(path),
+                    }
+                )
+    return rows
+
+
+def run_preflight(project_root: Path, allow_partial: bool = False) -> dict:
     project = Path(project_root).resolve()
     initialize_project(project)
-    result = core_preflight(project, package_root())
+    result = core_preflight(project, package_root(), allow_partial=allow_partial)
     write_json(project / "PREFLIGHT_REPORT.json", result["payload"])
     result["audit"].to_csv(project / "PREFLIGHT_TRAJECTORIES.csv", index=False)
     return result["payload"]

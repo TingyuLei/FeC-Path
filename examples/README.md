@@ -19,6 +19,7 @@ This excerpt is **not** a scientifically valid input for the full workflow. The 
 - Inspect the XYZ header and the per-atom columns (`species`, `pos`, `momenta`, `forces`).
 - Confirm that your parser handles the long comment line (`Lattice`, `Properties`, `occupancy` JSON, `energy`, `pbc`).
 - Use it as a template when preparing your own `repeat-fin/<surface>/repNN.xyz` tree.
+- Run `fecpath analyze examples/raw_xyz --output demo_results` for a one-command partial demo (`DEMO_REPORT.json`, per-case tables, figures). It is marked `scientific_release: false`.
 - Run `fecpath self-test`, which is independent of this file.
 
 ## What this excerpt does not reproduce

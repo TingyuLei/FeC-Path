@@ -7,7 +7,7 @@ from pathlib import Path
 from .project import initialize_project, run_preflight
 from .science import VERSION
 from .selftest import run_self_test
-from .workflow import audit, figures, gsnmd_audit, pack, publish, resume, run, status
+from .workflow import analyze, audit, figures, gsnmd_audit, pack, publish, resume, run, status
 
 
 def _build_parser() -> argparse.ArgumentParser:
@@ -22,6 +22,16 @@ def _build_parser() -> argparse.ArgumentParser:
     )
     sub = parser.add_subparsers(dest="cmd", required=True)
 
+    analyze_parser = sub.add_parser(
+        "analyze",
+        help="one-click analysis: full 30-case science run when complete, otherwise a partial demo",
+    )
+    analyze_parser.add_argument("input", type=Path, help="trajectory root or an existing project")
+    analyze_parser.add_argument("--output", type=Path, required=True)
+    analyze_parser.add_argument("--project", type=Path)
+    analyze_parser.add_argument("--workers", type=int, default=30)
+    analyze_parser.add_argument("--no-figures", action="store_true")
+
     init_parser = sub.add_parser("init", help="initialize an analysis project")
     init_parser.add_argument("project", type=Path)
     init_parser.add_argument("--trajectory-root", type=Path)
@@ -29,12 +39,14 @@ def _build_parser() -> argparse.ArgumentParser:
 
     preflight_parser = sub.add_parser("preflight", help="validate project inputs")
     preflight_parser.add_argument("project", type=Path)
+    preflight_parser.add_argument("--partial", action="store_true", help="allow fewer than 30 cases")
 
     run_parser = sub.add_parser("run", help="run the complete analysis workflow")
     run_parser.add_argument("project", type=Path)
     run_parser.add_argument("--output", type=Path)
     run_parser.add_argument("--workers", type=int, default=30)
     run_parser.add_argument("--no-figures", action="store_true")
+    run_parser.add_argument("--partial", action="store_true", help="run a partial demo when fewer than 30 cases exist")
 
     resume_parser = sub.add_parser("resume", help="resume a validated partial run")
     resume_parser.add_argument("project", type=Path)
@@ -68,16 +80,25 @@ def main(argv: list[str] | None = None) -> int:
     parser = _build_parser()
     args = parser.parse_args(argv)
 
-    if args.cmd == "init":
+    if args.cmd == "analyze":
+        result = analyze(
+            args.input,
+            args.output,
+            args.project,
+            args.workers,
+            make_figures=not args.no_figures,
+        )
+    elif args.cmd == "init":
         result = initialize_project(args.project, args.trajectory_root, args.copy_inputs)
     elif args.cmd == "preflight":
-        result = run_preflight(args.project)
+        result = run_preflight(args.project, allow_partial=args.partial)
     elif args.cmd == "run":
         result = run(
             args.project,
             args.output,
             args.workers,
             make_figures=not args.no_figures,
+            allow_partial=args.partial,
         )
     elif args.cmd == "resume":
         result = resume(args.project, args.output, args.workers)

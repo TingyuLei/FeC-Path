@@ -47,11 +47,15 @@ python -m fecpath.cli self-test
 ./fecpath publish RESULTS
 ```
 
+## 示例数据
+
+`examples/raw_xyz/111/rep01.xyz` 是一条生产轨迹的中段 100 帧（第 4950–5049 帧，全长 10001 帧；Fe(111) rep01，2115 原子/帧，约 35 MB），仅用于查看 XYZ 格式和测试解析。它远不足以完成事件识别、校准或统计；用该目录跑 `init` 会显示 29 条未解析，这是预期行为。详见 `examples/README.md`。
+
 ## 适用范围与限制（1.0.0）
 
 - 代码固定为 5 个 bcc Fe 晶面（100/110/111/211/310）× 6 重复，共 30 条轨迹；换金属、换晶面或换重复数需修改 `src/fecpath/project.py` 中的 `SURFACES` / `REPLICATES`，并重新校准端点与阈值层。随包校准参数仅适用于 Fe–C，不可直接迁移。
 - 所有时间均为 GS-NMD protocol time，不是实验寿命或无偏速率常数。
-- 仓库不含生产轨迹，只带代码、配置、参考结构和 frozen test fixtures。
+- 仓库不含生产轨迹；`examples/` 下附一条中段 100 帧的格式示例（Fe(111) rep01，2115 原子/帧，约 35 MB），仅用于格式与解析演示，不能用于事件识别、校准或统计。
 - 仅支持从仓库根运行；1.0.0 不支持 `pip install`。
 
 ## 当前科学原则

@@ -73,6 +73,10 @@ raw_xyz/
 
 Alternative file names accepted by `init` are listed in `_trajectory_candidates()` in `src/fecpath/project.py`. Reference carbide and pathway structures are copied into the project automatically.
 
+## Example data
+
+`examples/raw_xyz/111/rep01.xyz` is a 100-frame excerpt from the middle of one production trajectory (frames 4950-5049 of 10001; Fe(111), replicate 01, 2115 atoms per frame, about 35 MB). It is provided for format inspection and parser testing only. It is far too short for event detection, calibration, or statistics; `init` on this directory will report 29 unresolved cases, which is expected. See `examples/README.md` for details.
+
 ## Outputs
 
 - `RESULTS/results/` — public tables;
@@ -87,7 +91,7 @@ Large intermediates are kept under `RESULTS/.engine/` for resume and full-archiv
 
 - **Fixed case set.** The released code is configured for the five bcc Fe surfaces (100, 110, 111, 211, 310) with six replicates each (30 trajectories). To analyze another metal, facet set, or replicate count, edit `SURFACES` and `REPLICATES` in `src/fecpath/project.py` and recalibrate the endpoint/threshold layer. The calibration shipped here is Fe–C specific and must not be transferred blindly.
 - **Biased time.** All times are GS-NMD protocol times. They are not experimental lifetimes or unbiased rate constants.
-- **No trajectories included.** The repository ships code, configs, reference structures, and frozen test fixtures only. Production trajectories are not redistributed.
+- **No production trajectories included.** The repository ships code, configs, reference structures, frozen test fixtures, and a 100-frame format excerpt under `examples/`. The full 30-trajectory dataset is not redistributed.
 - **Source-run only.** The package is intended to run from the repository root; `pip install` is not supported in 1.0.0.
 
 ## Validation status (2026-12-03)

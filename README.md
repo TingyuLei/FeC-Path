@@ -69,6 +69,8 @@ A Windows wrapper is included:
 - **30 complete cases** → the full scientific workflow, identical to `run`;
 - **1-29 cases** → a partial demo: per-case descriptors, `CASE_SUMMARY.csv`, `CARBON_FRAME_TABLE.csv`, four figures, and `DEMO_REPORT.json`. The demo is marked `scientific_release: false` and performs no calibration, event detection, cross-case statistics, or paper packaging.
 
+The packaged 1.0.0 release was executed end-to-end on the 30 production trajectories (5 surfaces x 6 replicates, 121.4 GB): 30/30 cases, 14/14 stages, `release_ready=true`, and 46/46 frozen-reference audit checks passed, with key scientific counts identical to the 2026-09-14 production run. See `FINAL_VALIDATION_CN.md`.
+
 On Windows:
 
 ```powershell

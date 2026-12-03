@@ -27,6 +27,21 @@ This excerpt is **not** a scientifically valid input for the full workflow. The 
 - **Time axis.** The XYZ comment carries no absolute time, so `fecpath` falls back to 0.01 ps per frame and starts at 0. The same frames in the production run are 49.5-50.49 ps. Treat the time axis as relative to the excerpt, not as the original trajectory time.
 - **Depth layers.** `fecpath` derives the top Fe layer from the first frame of the input. In a mid-trajectory excerpt the surface is already reconstructed, so the heuristic selects a different reference set (1573 Fe atoms here versus 121 at frame 0 of the full run). `depth_layers` and `surface_z_A` therefore do not match the production descriptor; distances, neighbor IDs, and geometry scores do match.
 
+## Packaged demo output
+
+`demo_output/` contains the result of:
+
+```bash
+./fecpath analyze examples/raw_xyz --output examples/demo_output
+```
+
+- `CASE_SUMMARY.csv`: one case, 100 frames, 2115 atoms, 1694 Fe, 421 C; depth p50 -0.549 Å, nearest Fe-C p50 1.912 Å.
+- `CARBON_FRAME_TABLE.csv`: 42,100 rows (100 frames x 421 C), no NaN/Inf.
+- `DEMO_REPORT.json` and `STATUS.json`: explicitly mark `mode=partial_demo`, `scientific_release=false`.
+- `figures/`: four diagnostic PNGs.
+
+The absolute paths inside `DEMO_REPORT.json` are preserved from the generating machine; the same files in this repository are under `examples/demo_output/`. This demo is a format and workflow check, not a scientific release.
+
 ## Full dataset
 
 Production trajectories are not distributed in this repository. See the paper's data-availability statement for the archived dataset.
@@ -39,3 +54,9 @@ Production trajectories are not distributed in this repository. See the paper's 
 
 - **时间轴**：comment 里没有绝对时间，代码按默认 0.01 ps/帧从 0 开始，因此显示 0–0.99 ps；同样这些帧在生产运行中对应 49.5–50.49 ps。
 - **depth_layers**：代码用输入的第一帧重新判定顶层 Fe。中段切片的表面已经重构，启发式会选中 1573 个 Fe（生产第 0 帧只选 121 个），所以 `depth_layers` / `surface_z_A` 与生产描述符不一致；距离、邻居 ID 和几何分数则完全一致。
+
+## 中文说明：随包示例结果
+
+`demo_output/` 是用 `./fecpath analyze examples/raw_xyz --output examples/demo_output` 生成的结果，包含 1 条 case、100 帧、每帧 2115 原子（1694 Fe + 421 C）、4 张诊断图，以及 42,100 行的碳帧表。`STATUS.json` 明确标记 `mode=partial_demo`、`scientific_release=false`，不能当作 30 条生产数据的科学发布。
+
+`DEMO_REPORT.json` 中的绝对路径保留了生成机器的路径；仓库内对应文件位于 `examples/demo_output/`。

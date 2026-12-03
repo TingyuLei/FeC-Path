@@ -33,7 +33,20 @@
     ]
   },
   "gsnmd_protocol_provenance": "user-confirmed uniform production input; original per-run input files not retained",
-  "exact_final_raw_30_local_rerun": false,
+  "exact_final_raw_30_local_rerun": true,
+  "full_30_case_verification": {
+    "status": "PASS",
+    "date": "2026-12-03/04",
+    "cases_complete": 30,
+    "stages_true": "14/14",
+    "software_status": "PASS",
+    "release_ready": true,
+    "scientific_status": "FINAL_SCIENTIFIC_RELEASE_READY",
+    "frozen_reference_checks_passed": "46/46",
+    "key_counts_match_production_20260914": true,
+    "elapsed_seconds": 4589,
+    "workers": 30
+  },
   "release_rule": "STATUS.json release_ready=true required",
   "distribution_revision": "R1",
   "release_gate_hotfix": {

@@ -56,11 +56,51 @@ FINAL 在冻结 science core 之上增加/整理：
 - main figure replot from exported source-data：6/6 PASS；
 - diagnostic figure replot from exported source-data：14/14 PASS。
 
-## 4. 边界说明
+## 4. 30 条完整轨迹的 1.0.0 全流程验证（2026-12-03/04）
 
-本地环境没有再次对约 121 GB 的 30 条 raw production trajectories 用 **这一份 FINAL wrapper/reporting 版本**重跑一遍。该 30-case raw rebuild 已由 byte-identical 的 RC3 raw/core 数值层完成并通过 frozen-reference audit；FINAL 新增的是 temporal audit/reporting/release layer。
+2026-12-03 22:52 至 2026-12-04 00:08，在 gpunode12 上用 1.0.0 的 `analyze` 对生产输入 `repeat-fin` 的 30 条 raw XYZ（5 晶面 × 6 重复，121.4 GB）执行了完整流程。本次运行从原始 XYZ 重新构建 descriptor、注册坐标 sidecar、Q4 拓扑 sidecar 和事件核心，未复用任何旧 descriptor 或旧 event core：
 
-因此服务器正式发布时仍应执行 FINAL 自己的完整 release gate：
+```bash
+python3 -m fecpath.cli analyze /export/home/leitingyu/MDtraj_Analysis/CN7_FINAL_RERUN/repeat-fin \
+  --output /export/home/leitingyu/MDtraj_Analysis/CN7_FINAL_RERUN/FeC_Path_full_verify_20261203_225159 \
+  --workers 30
+```
+
+验证结果：
+
+- 30/30 个 case 完成；14/14 个 stage 为 `true`；
+- `software_status=PASS`；
+- `release_ready=true`，`scientific_status=FINAL_SCIENTIFIC_RELEASE_READY`；
+- 46/46 项 frozen scientific reference audit 检查通过；
+- 六类 case 计数均为 30（registered coordinate、kinetics、sidecar、endpoint graph、endpoint population、event）；
+- 关键科学计数与 2026-09-14 生产运行逐项相同：all-depth events 5080、direct O→O 857、robust subsurface gateway 1007、`static_structure_is_dynamic_gateway_event=false`；
+- 全流程耗时 76 分 29 秒，输出约 15 GB，日志无 ERROR/Traceback；
+- 独立执行 `python3 -m fecpath.cli audit <output>` 仍为 `pass=true`。
+
+因此 `FINAL_BUILD_INFO.json` 中 `exact_final_raw_30_local_rerun` 已更新为 `true`。
+
+## 5. 示例轨迹的 partial demo 验证
+
+`examples/raw_xyz/111/rep01.xyz`（中段 100 帧）执行：
+
+```bash
+./fecpath analyze examples/raw_xyz --output examples/demo_output
+```
+
+验证结果：
+
+- 识别 1 条 case、100 帧、每帧 2115 原子（1694 Fe + 421 C）；`CARBON_FRAME_TABLE.csv` 共 42,100 行，每帧 421 个 C，无 NaN/Inf；
+- `CASE_SUMMARY.csv`：depth p05/p50/p95 = -1.773 / -0.549 / 3.462 Å；最近 Fe–C 距离 p50 = 1.912 Å；geometry signed p50 = 0.253；
+- 4 张诊断图正常生成；
+- `STATUS.json` 标记 `mode=partial_demo`、`scientific_release=false`、`release_gate=DEMO_ONLY_NOT_A_SCIENTIFIC_RELEASE`。
+
+该 demo 的深度中位数与同一批帧的生产 descriptor 相差约 0.145 Å，原因是中段切片按首帧重新选取顶层 Fe（1573 Fe）而不是生产固定参考（121 Fe）；距离、邻居和几何分数与生产逐值一致。时间轴也是相对切片起点 0–0.99 ps，不代表生产绝对时间 49.5–50.49 ps。示例输出放在 `examples/demo_output/`，仅供格式和流程演示。
+
+## 6. 边界说明
+
+30 条 raw production trajectories 已用 **这一份 1.0.0 wrapper/reporting 版本**完成全流程重跑并通过 frozen-reference audit；FINAL 新增的 temporal audit/reporting/release layer 与冻结 science core 均已在本次运行中执行。
+
+服务器正式发布时仍应执行完整 release gate：
 
 ```bash
 ./fecpath self-test

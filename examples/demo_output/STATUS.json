@@ -1,0 +1,8 @@
+{
+  "status": "DEMO_PARTIAL_COMPLETE",
+  "mode": "partial_demo",
+  "n_cases": 1,
+  "expected_cases": 30,
+  "scientific_release": false,
+  "release_gate": "DEMO_ONLY_NOT_A_SCIENTIFIC_RELEASE"
+}

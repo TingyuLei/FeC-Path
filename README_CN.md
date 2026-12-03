@@ -43,6 +43,8 @@ python -m fecpath.cli self-test
 - **30 条完整轨迹** → 走完整科学流程，与 `run` 相同；
 - **1–29 条** → 走单例/部分演示：逐条构建描述符，输出 `CASE_SUMMARY.csv`、`CARBON_FRAME_TABLE.csv`、4 张图和 `DEMO_REPORT.json`，并明确标记 `scientific_release: false`。演示不做校准、事件识别、跨样本统计或论文打包。
 
+随包的 1.0.0 版本已在 30 条生产轨迹（5 晶面 × 6 重复，121.4 GB）上完整跑通：30/30 case、14/14 stage、`release_ready=true`，46/46 项 frozen-reference 审计通过，关键科学计数与 2026-09-14 生产运行完全一致。详见 `FINAL_VALIDATION_CN.md`。
+
 Windows：
 
 ```powershell

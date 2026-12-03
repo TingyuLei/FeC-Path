@@ -1,0 +1,35 @@
+{
+  "mode": "partial_demo",
+  "scientific_release": false,
+  "release_gate": "DEMO_ONLY_NOT_A_SCIENTIFIC_RELEASE",
+  "packaging_note": "Path fields preserve the generating run's absolute paths; the packaged copy of these files is under examples/demo_output/ in this repository.",
+  "project_root": "/export/home/leitingyu/MDtraj_Analysis/CN7_FINAL_RERUN/FeC_Path_demo_release_20261204_001327/.project",
+  "output_root": "/export/home/leitingyu/MDtraj_Analysis/CN7_FINAL_RERUN/FeC_Path_demo_release_20261204_001327",
+  "expected_cases": 30,
+  "n_cases": 1,
+  "cases": [
+    {
+      "surface": "Fe111",
+      "replicate": "rep01"
+    }
+  ],
+  "surface_reference": "top 7% Fe atoms by z at the first frame of each input, fixed for that case",
+  "time_axis": "relative to the first frame of each input; the XYZ comment carries no absolute time",
+  "outputs": {
+    "case_summary": "/export/home/leitingyu/MDtraj_Analysis/CN7_FINAL_RERUN/FeC_Path_demo_release_20261204_001327/results/CASE_SUMMARY.csv",
+    "carbon_frame_table": "/export/home/leitingyu/MDtraj_Analysis/CN7_FINAL_RERUN/FeC_Path_demo_release_20261204_001327/results/CARBON_FRAME_TABLE.csv",
+    "descriptors": "/export/home/leitingyu/MDtraj_Analysis/CN7_FINAL_RERUN/FeC_Path_demo_release_20261204_001327/01_demo_descriptors",
+    "figures": [
+      "/export/home/leitingyu/MDtraj_Analysis/CN7_FINAL_RERUN/FeC_Path_demo_release_20261204_001327/figures/nearest_fe_distance_hist.png",
+      "/export/home/leitingyu/MDtraj_Analysis/CN7_FINAL_RERUN/FeC_Path_demo_release_20261204_001327/figures/carbon_depth_hist.png",
+      "/export/home/leitingyu/MDtraj_Analysis/CN7_FINAL_RERUN/FeC_Path_demo_release_20261204_001327/figures/geometry_score_hist.png",
+      "/export/home/leitingyu/MDtraj_Analysis/CN7_FINAL_RERUN/FeC_Path_demo_release_20261204_001327/figures/depth_profile.png"
+    ]
+  },
+  "limitations": [
+    "This is a descriptive per-case demo, not the 30-case scientific release.",
+    "No endpoint calibration, event detection, cross-case statistics, or paper package is produced.",
+    "Time is relative to the excerpt start, not the absolute production time.",
+    "Depth uses a top-Fe reference selected at the first frame of this input; it is not the production fixed reference."
+  ]
+}

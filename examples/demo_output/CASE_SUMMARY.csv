@@ -1,0 +1,2 @@
+surface,replicate,n_frames,n_atoms,n_fe,n_c,time_start_ps,time_end_ps,surface_reference_fe,surface_z_A_p50,depth_A_p05,depth_A_p50,depth_A_p95,nearest_fe_A_min,nearest_fe_A_p50,nearest_fe_A_p95,geometry_signed_p05,geometry_signed_p50,geometry_signed_p95
+Fe111,rep01,100,2115,1694,421,0.0,0.99,119,12.445431065000001,-1.773386523247192,-0.5491598761816405,3.4612307470629844,1.2961763143539429,1.912288248538971,2.893771564960479,-0.20321182385087005,0.2526584565639496,0.6150312900543212

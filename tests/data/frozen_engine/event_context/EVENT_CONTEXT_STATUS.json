@@ -1,0 +1,31 @@
+{
+  "analysis": "EVENT_CONDITIONED_NON_OTP",
+  "policy": "READ_ONLY_DIAGNOSTIC_NO_RELABELING_NO_FORCED_CLUSTERING",
+  "source_mechanism_dir": "<FROZEN_REFERENCE>",
+  "source_non_otp_dir": "<FROZEN_REFERENCE>",
+  "cases_complete": 30,
+  "cases_expected": 30,
+  "stable_pair_rows_read": 772448,
+  "mechanism_expected_adjacent_stable_pairs": 772448,
+  "stable_pair_count_matches_mechanism": true,
+  "motion_episode_rows_read": 102348,
+  "mechanism_expected_motion_episodes": 102348,
+  "motion_count_matches_mechanism": true,
+  "subsurface_OTHER_frames_recounted": 11152944,
+  "non_otp_expected_subsurface_OTHER_frames": 11152944,
+  "other_frame_count_matches_non_otp": true,
+  "unassigned_OTHER_reason_frames": 0,
+  "reason_partition_complete": true,
+  "stable_OTHER_runs_catalogued": 663808,
+  "subsurface_stable_OTHER_runs_by_median": 388723,
+  "other_sequences_with_both_events_exist": 16764,
+  "motion_episode_context_rows": 102348,
+  "scientific_interpretation_gate": "Do not promote an OTHER subset to a named structural state from event-context alone. Use residence persistence + event-conditioned enrichment + sequence connectivity + replicate/facet consistency + existing Q4/template/shell physicality sensitivity together.",
+  "critical_semantics": {
+    "O_TP_OTHER_labels_unchanged": true,
+    "geometric_CN_not_redefined": true,
+    "Fe_identity_not_recomputed": true,
+    "motion_event_existence_not_redefined": true,
+    "event_context_purpose": "condition existing OTHER characterization on residence, motion, and adjacent-event sequence context"
+  }
+}

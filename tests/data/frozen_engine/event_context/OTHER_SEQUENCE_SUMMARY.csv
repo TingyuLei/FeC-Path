@@ -1,0 +1,2 @@
+sequence_label,run_count,both_transition_pairs_present,both_events_exist_count,both_primary_pair_quality_count,subsurface_by_median_count,median_other_residence_ps,has_cn6_and_cn7_count,first6_last7_count,first7_last6_count,ordered_first_cn6_before_cn7_count,ordered_first_cn7_before_cn6_count
+O_TO_OTHER_TO_TP,1,1,1,1,1,0.16,1,1,0,1,0

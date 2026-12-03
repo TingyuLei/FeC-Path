@@ -1,0 +1,309 @@
+{
+  "core": {
+    "kinetics": {
+      "depth_reference": "dynamic_global_surface_from_fresh_descriptor",
+      "threshold_layers": [
+        0.0,
+        0.5,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "primary_threshold_layers": 0.5,
+      "sustained_ps": 0.05,
+      "time_stride_ps": 0.2,
+      "depth_histogram_layers": [
+        -2.0,
+        12.0,
+        0.25
+      ],
+      "time_interpretation": "biased_GS_NMD_protocol_time_not_experimental_real_time"
+    },
+    "endpoint_core": {
+      "q4_tp_candidate_max": 0.5,
+      "q4_o_candidate_min": 0.58,
+      "q4_other_lower": 0.5,
+      "q4_other_upper": 0.58,
+      "maximum_sixth_neighbor_distance_A": 3.2,
+      "minimum_endpoint_residence_ps": 0.1,
+      "maximum_hysteresis_gap_ps": 0.02,
+      "minimum_five_of_six_support_fraction": 0.6,
+      "minimum_exact_core_mode_fraction_diagnostic": 0.0,
+      "classification_semantics": "Q4_primary_plus_positive_polyhedron_topology_confirmation_on_stable_six_Fe_endpoint_core",
+      "path_frame_semantics": "path_frames_are_not_forced_into_O_or_TP"
+    },
+    "topology_confirmation": {
+      "descriptor": "sorted_pairwise_cosine_spectrum_of_six_normalized_Fe_minus_C_vectors",
+      "fallback_o_template_rms_max": 0.23,
+      "fallback_tp_template_rms_max": 0.18,
+      "minimum_template_margin": 0.01,
+      "standard_calibration_quantile": 0.99,
+      "standard_calibration_safety_margin": 0.02,
+      "maximum_calibrated_template_rms": 0.25,
+      "minimum_calibrated_template_rms": 0.08,
+      "required_standard_families_for_freeze": [
+        "epsilon_Fe2C",
+        "theta_Fe3C",
+        "chi_Fe5C2",
+        "Fe7C3"
+      ],
+      "fallback_status": "PATH_ENDPOINT_AND_IDEAL_TEMPLATE_FALLBACK"
+    },
+    "coordination": {
+      "primary_rank_gap_dominance": 0.01,
+      "rank_gap_dominance_sensitivity": [
+        0.005,
+        0.01,
+        0.015,
+        0.02
+      ],
+      "minimum_winning_log_gap": 0.0,
+      "gateway_minimum_frame_sensitivity": [
+        1,
+        2,
+        3
+      ],
+      "gateway_window_padding_frames": 5,
+      "semantics": "rank_gap_shell_candidate_plus_Fe_global_identity_chronology",
+      "cn5_policy": "five_source_core_Fe_and_no_external_Fe_leaving_first",
+      "cn6_policy": "geometric_rank_gap_candidate_independent_of_Fe_identity",
+      "cn7_policy": "geometric_rank_gap_candidate_with_source_nearest7_identity_context_reported_separately",
+      "static_cap_policy": "nearest7_context_is_identity_context_not_chemical_CN"
+    },
+    "sidecar": {
+      "chunk_frames": 16,
+      "progress_every_frames": 500,
+      "reuse_complete_sidecars": false,
+      "force_fresh_sidecars": true
+    },
+    "events": {
+      "maximum_transition_gap_ps": 2.0,
+      "transition_gap_sensitivity_ps": [
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "registered_displacement_primary_A": 0.5,
+      "registered_displacement_sensitivity_A": [
+        0.35,
+        0.5,
+        0.65,
+        0.8
+      ],
+      "excursion_merge_window_ps": 0.5,
+      "spatial_recross_tolerance_A": 0.4,
+      "commitment_sensitivity_ps": [
+        0.05,
+        0.1,
+        0.2,
+        0.5
+      ],
+      "primary_commitment_ps": 0.2,
+      "representatives_per_surface_context_gateway": 2,
+      "legacy_site_catalog_role": "diagnostic_only_not_event_gate",
+      "same_six_Fe_core_transport_allowed": true
+    },
+    "event_detection": {
+      "maximum_transition_gap_ps": 2.0,
+      "migration_min_displacement_A": 0.5,
+      "mechanism_window_padding_ps": 0.05,
+      "excursion_merge_window_ps": 0.5,
+      "representatives_per_surface_context_mechanism": 2
+    },
+    "statistics": {
+      "bootstrap_samples": 5000,
+      "bootstrap_seed": 20260803,
+      "replicate_unit": "independent_trajectory",
+      "ranking_alpha": 0.05,
+      "ranking_metrics": [
+        "primary_rmst_ps",
+        "ever_fraction_100ps",
+        "current_fraction_100ps"
+      ]
+    },
+    "figures": {
+      "language": "English",
+      "png_dpi": 600,
+      "formats": [
+        "png",
+        "pdf",
+        "svg"
+      ],
+      "shared_depth_heatmap_scale": true
+    },
+    "transport": {
+      "registered_displacement_primary_A": 0.5,
+      "registered_displacement_sensitivity_A": [
+        0.35,
+        0.5,
+        0.65,
+        0.8
+      ],
+      "maximum_endpoint_gap_ps": 2.0,
+      "maximum_endpoint_gap_sensitivity_ps": [
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "minimum_endpoint_residence_ps": 0.1,
+      "maximum_hysteresis_gap_ps": 0.02,
+      "minimum_shared_Fe_for_same_endpoint_core_family": 5,
+      "minimum_fuzzy_core_support_fraction": 0.6,
+      "spatial_recross_tolerance_A": 0.4,
+      "commitment_sensitivity_ps": [
+        0.05,
+        0.1,
+        0.2,
+        0.5
+      ],
+      "site_catalog_role": "diagnostic_only_not_candidate_gate",
+      "same_core_transport_allowed": true,
+      "semantics": "confirmed_same_motif_stable_endpoint_A_to_endpoint_B_with_registered_displacement_is_transport"
+    },
+    "transport_quality": {
+      "require_standard_structure_calibration": true,
+      "use_only_fit_ok_frames_for_endpoint_median": true,
+      "primary_endpoint_fit_ok_fraction": 0.8,
+      "endpoint_fit_ok_fraction_sensitivity": [
+        0.5,
+        0.8,
+        0.9
+      ],
+      "primary_endpoint_fit_rms_max_A": 0.3,
+      "endpoint_fit_rms_sensitivity_A": [
+        0.25,
+        0.3,
+        0.35
+      ],
+      "minimum_valid_endpoint_frames": 3,
+      "path_fit_quality_role": "reported_only_not_transport_displacement_gate",
+      "transport_gate": "both_source_and_destination_endpoints_pass_fit_fraction_and_fit_rms;registered_endpoint_medians_use_only_fit_ok_frames"
+    },
+    "gateway": {
+      "primary_window": "inter_endpoint_path_only",
+      "endpoint_padding_frames": 5,
+      "endpoint_padding_role": "diagnostic_only_not_primary_gateway_label",
+      "no_path_label": "NO_PATH_FRAMES",
+      "record_padded_gateway_diagnostic": true,
+      "record_destination_core_for_reconstruction": true,
+      "preserve_transport_event_counts": true,
+      "preserve_TP_TO_TP_result": true,
+      "snapshot_gateway_base": "source_end_frame_plus_one",
+      "scientific_reason": "Primary gateway chronology must be inside the actual interval between stable source and destination endpoint runs. Endpoint-padding evidence is retained only as a precursor diagnostic."
+    },
+    "path_snapshots": {
+      "maximum_events": 120,
+      "local_radius_A": 5.0,
+      "select_all_stratified_candidates_up_to_maximum": true,
+      "required_event_roles": [
+        "source_endpoint_mid",
+        "source_endpoint_last",
+        "path_first",
+        "gateway_first",
+        "gateway_mid",
+        "destination_endpoint_first",
+        "destination_endpoint_mid"
+      ],
+      "gateway_padding_frames": 5,
+      "duplicate_frame_policy": "write_one_XYZ_per_frame_and_list_all_roles_in_manifest",
+      "tp_to_tp_policy": "preserve_audited_zero_result_do_not_force_recovery",
+      "review_policy": "manual source-core, path-only gateway, destination-core review before scientific freeze",
+      "gateway_frame_semantics": "path_only_sequence_relative_to_source_end_plus_one",
+      "require_destination_core_for_all_reconstruction_events": true
+    },
+    "endpoint_confidence": {
+      "scope": "audit_only_no_event_detection_recompute",
+      "O_TO_O_policy": "accepted_unchanged_after_author_visual_check",
+      "TP_TO_TP_policy": "preserve_zero",
+      "CN7_gateway_policy": "high_confidence_gateway_identity_when_existing_path_only_CN7_machine_identity_audit_passes",
+      "endpoint_direction_policy": "O_TO_TP_and_TP_TO_O_are_confirmed_only_when_both_full_endpoint_runs_receive_STRONG_confidence",
+      "strong_thresholds": {
+        "confirmed_frame_fraction": 0.8,
+        "q4_expected_fraction": 0.8,
+        "topology_expected_fraction": 0.8,
+        "five_of_six_core_support_fraction": 0.8
+      },
+      "moderate_thresholds": {
+        "confirmed_frame_fraction": 0.6,
+        "q4_expected_fraction": 0.6,
+        "topology_expected_fraction": 0.6,
+        "five_of_six_core_support_fraction": 0.6
+      },
+      "robust_q4_quartile_rule": "O requires q4_p25>=0.58; TP requires q4_p75<=0.50",
+      "confidence_tiers_are_review_tiers_not_new_motif_definitions": true,
+      "freeze_status": "REOPENED_ENDPOINT_DIRECTION_REVIEW"
+    },
+    "mechanism": {
+      "semantics": "event_existence_then_geometric_CN_then_Fe_identity_then_shell_physicality",
+      "maximum_stable_pair_gap_ps": 2.0,
+      "gateway_minimum_frame_sensitivity": [
+        1,
+        2,
+        3
+      ],
+      "shell_physicality_cutoff_sensitivity_A": [
+        2.8,
+        3.0,
+        3.2
+      ],
+      "shell_physicality_hard_gate": false,
+      "cn6_same_six_policy": "ALLOW_AND_LABEL_SAME_CORE_REORIENTATION",
+      "whole_state_space": [
+        "O",
+        "TP",
+        "OTHER",
+        "UNRESOLVED",
+        "UNANCHORED_MOTION"
+      ],
+      "stable_pair_policy": "CONSECUTIVE_RESIDENCE_STABLE_RUNS_NOT_COMBINATORIAL_PAIRS",
+      "motion_window_ps": 0.1,
+      "motion_displacement_A": 0.5,
+      "motion_anchor_max_gap_ps": 2.0,
+      "freeze_policy": "REQUIRE_FROZEN_REFERENCE_AUDIT_BEFORE_FINAL_RELEASE"
+    },
+    "gsnmd_phase": {
+      "cycle_ps": 6.0,
+      "nmd_window_ps": 2.0,
+      "compression_window_ps": 1.0,
+      "cycle_offset_ps": 0.0,
+      "post_capture_nmd_role": "EFFECTIVE_RELAXATION_FOR_SUBSURFACE_CARBON",
+      "rmsd_role": "ACTIVE_RMSD_MTD_EXPLORATION",
+      "scheduler_semantics": "NMD_COMPRESSION_then_NMD_RELEASE_then_RMSD_MTD_ACTIVE",
+      "publication_note": "protocol time is biased GS-NMD time, not an unbiased physical clock",
+      "parameter_provenance": "user-confirmed uniform production protocol matching the supplied representative input; original production input files not retained; raw XYZ retained",
+      "meta_global_factor": 0.8,
+      "meta_time_fs": 10.0,
+      "meta_width": 0.2,
+      "meta_ramp": 0.03,
+      "meta_maxsave": 1,
+      "meta_symbol": [
+        "C"
+      ],
+      "meta_zmin_A": 1.0,
+      "meta_zmax_definition": "surface_top + 2.5 A",
+      "nano_k1": 0.1,
+      "nano_k2": 0.1,
+      "nano_t1_fs": 2000.0,
+      "nano_t2_fs": 1000.0,
+      "nano_r2_definition": "surface_top + 2 A",
+      "nmd_height_definition": "surface_top - 1 A",
+      "publication_non_otp_term": "non-O/TP Fe-C coordination environments",
+      "publication_subtypes": {
+        "TP_LIKE_Q4__TP_TEMPLATE_RMS_FAIL": "distorted TP-like Fe-C coordination",
+        "Q4_INTERMEDIATE_BAND": "O-TP intermediate Fe-C coordination",
+        "default": "other non-ideal Fe-C coordination environments"
+      }
+    }
+  },
+  "registration": {
+    "global_anchor_count": 256,
+    "global_anchor_strategy": "layer_stratified_spatial_fe_global_id",
+    "global_anchor_layer_tolerance_A": 0.75,
+    "local_anchor_count": 12,
+    "global_residual_limit_A": 0.45,
+    "local_residual_limit_A": 0.35,
+    "minimum_local_anchors": 6
+  }
+}

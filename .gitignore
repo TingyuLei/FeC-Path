@@ -1,0 +1,26 @@
+# ---- raw trajectories and production outputs ----
+*.traj
+00_Data/
+RESULTS/
+.engine/
+paper_package/
+topology_cache.pkl
+*.pkl
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- logs ----
+*.log

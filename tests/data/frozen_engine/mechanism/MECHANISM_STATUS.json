@@ -1,0 +1,25 @@
+{
+  "adjacent_stable_pairs_catalogued": 772448,
+  "cases_complete": 30,
+  "cases_expected": 30,
+  "critical_semantics": {
+    "Fe_identity": "independent_layer; same-six CN6 is allowed; CN7 addition is relative to the source six-Fe core, with source-nearest7 context reported separately",
+    "endpoint_confidence": "full-run STRONG/MODERATE/WEAK policy is retained as an independent quality layer for O/TP pair endpoints",
+    "event_existence": "independent_of_gateway_CN",
+    "frame_state_space": "O, TP, OTHER, UNRESOLVED",
+    "geometric_CN": "rank_gap_shell_candidate_only",
+    "motion_state_space": "stable-state anchors plus UNANCHORED motion",
+    "residence_stable_state_space": "O, TP, OTHER, NO_STABLE_RUN",
+    "shell_physicality": "audit_only_no_hard_cutoff; 2.8/3.0/3.2 A sensitivity reported",
+    "stable_pair_catalog": "adjacent residence-stable runs; not combinatorial candidate pairs"
+  },
+  "include_motion": true,
+  "legacy_events_reclassified": 5080,
+  "mechanism_freeze_ready": true,
+  "output_root": "<FROZEN_REFERENCE>",
+  "scientific_status": "CONSERVATIVE_SCIENTIFIC_FREEZE_REFERENCE",
+  "significant_motion_episodes": 102348,
+  "software_version": "FeC-Path frozen scientific reference fixture",
+  "mechanism_output_dir": "<FROZEN_REFERENCE>",
+  "fixture_role": "frozen production-summary regression fixture"
+}

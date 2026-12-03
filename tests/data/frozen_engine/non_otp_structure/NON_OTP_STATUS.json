@@ -1,0 +1,15 @@
+{
+  "analysis": "NON_OTP_STRUCTURE_CHARACTERIZATION",
+  "policy": "DIAGNOSTIC_ONLY_NO_RELABELING_NO_FORCED_CLUSTERING",
+  "definition": "OTHER means resolved non-O/non-TP local six-Fe-core geometry under the existing integrated frame classifier",
+  "cases_complete": 30,
+  "cases_expected": 30,
+  "subsurface_OTHER_frames_recounted": 11152944,
+  "subsurface_OTHER_frames_from_mechanism_summary": 11152944,
+  "other_frame_count_matches_mechanism_summary": true,
+  "unassigned_reason_frames": 0,
+  "reason_partition_complete": true,
+  "event_exists_pairs_touching_OTHER": 102507,
+  "frame_sample_max_per_case": 5000,
+  "scientific_interpretation_gate": "Do not promote an OTHER subset to a new structural state from this audit alone. First require reproducible descriptor separation, nontrivial residence persistence, replicate/facet consistency, transition connectivity, and robustness to existing Q4/template/shell sensitivity definitions."
+}

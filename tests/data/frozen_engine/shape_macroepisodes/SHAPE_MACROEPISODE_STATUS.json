@@ -1,0 +1,76 @@
+{
+  "analysis": "SHAPE_MAP_PLUS_OTHER_MACROEPISODE",
+  "scientific_status": "AUDIT_ONLY_NO_CLASSIFIER_REDEFINITION",
+  "cases_complete": 30,
+  "cases_expected": 30,
+  "shape_map": {
+    "coordinate_name": "lambda_OTP_in_frozen_pairwise_cosine_template_space",
+    "lambda_semantics": "0=calibrated_O_template; 1=calibrated_TP_template; values may extend outside [0,1]",
+    "offpath_semantics": "RMS perpendicular distance from the straight O--TP template line in the existing 15D pairwise-cosine descriptor space",
+    "template_separation_rms": 0.250256846807993,
+    "not_CShM": true,
+    "not_Bailar_twist_angle": true,
+    "purpose": "test whether resolved non-O/TP configurations occupy a reproducible O--TP continuum or remain far off the O--TP interconversion corridor"
+  },
+  "macroepisode": {
+    "purpose": [
+      "collapse residence-stable OTHER runs fragmented by NO_STABLE_RUN gaps without ever bridging through an accepted stable O or TP run",
+      "recount O->OTHER*->O, O->OTHER*->TP, TP->OTHER*->O, TP->OTHER*->TP",
+      "test CN6/CN7 temporal ordering across complete macroepisodes",
+      "test whether CN7 and lambda_OTP are enriched on the TP-facing side",
+      "quantify how many covered and uncovered subsurface motion episodes overlap OTHER macroepisodes",
+      "test 30-case and five-facet robustness"
+    ],
+    "bridge_sensitivity_policies": [
+      {
+        "name": "SOURCE_HYSTERESIS",
+        "bridge_ps": 0.02
+      },
+      {
+        "name": "BRIDGE_0P05_PS",
+        "bridge_ps": 0.05
+      },
+      {
+        "name": "BRIDGE_0P10_PS",
+        "bridge_ps": 0.1
+      },
+      {
+        "name": "BRIDGE_0P20_PS",
+        "bridge_ps": 0.2
+      },
+      {
+        "name": "BRIDGE_0P50_PS",
+        "bridge_ps": 0.5
+      },
+      {
+        "name": "NO_STABLE_STATE_UNLIMITED",
+        "bridge_ps": "UNLIMITED"
+      }
+    ],
+    "freeze_rule": "Interpret only trends that are qualitatively stable across bridge sensitivities; do not choose a bridge cutoff because it gives the preferred mechanism."
+  },
+  "invariants": {
+    "stable_pair_rows_read": 772448,
+    "mechanism_expected_stable_pairs": 772448,
+    "stable_pair_count_matches_mechanism": true,
+    "motion_rows_read": 102348,
+    "mechanism_expected_motion_rows": 102348,
+    "motion_count_matches_mechanism": true,
+    "subsurface_motion_rows": 18262,
+    "uncovered_subsurface_motion_rows": 2016,
+    "event_context_motion_episode_context_rows": 102348,
+    "subsurface_OTHER_frames_recounted": 11152944,
+    "event_context_expected_subsurface_OTHER_frames": 11152944,
+    "other_frame_count_matches_event_context": true,
+    "unassigned_OTHER_reason_frames": 0,
+    "reason_partition_complete": true
+  },
+  "critical_semantics": {
+    "O_TP_OTHER_UNRESOLVED_labels_unchanged": true,
+    "geometric_CN_unchanged": true,
+    "Fe_identity_unchanged": true,
+    "motion_event_existence_unchanged": true,
+    "shape_map_is_diagnostic_coordinate_only": true,
+    "macroepisode_macroepisode_is_sequence_analysis_not_new_structural_state": true
+  }
+}

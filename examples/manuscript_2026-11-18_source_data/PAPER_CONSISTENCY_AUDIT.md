@@ -45,30 +45,62 @@ The manuscript's class `Other` is the geometric-screening exclusion class, corre
 
 ## Values that do not match, or match only under a narrower definition
 
-### 1. Figure 5c/5d: TP-CN7 is not all CN7
+### 1. Figure 5c/5d are drawn on all resolved CN7, not on a subset
 
-The plotted TP-CN7 values are exact. The manuscript text says "across all
-identified CN7 runs" and "over 98.5% of CN7 configurations", which is broader
-than the plotted subset.
+Fig. 5c and 5d make a statement about over-coordination as a class: how far the
+seventh Fe–C neighbour sits, and how long that shell survives. The population
+is therefore the union of resolved CN7 frames over every core type. It is not
+the TP-type subset, and it is not conditioned on the Fig. 5a transition events.
 
-From `fig5/fig5c_CN7_all_states_diagnostic.csv`:
+Resolved CN7 (O-type + Non-O/TP type + TP-type, unresolved excluded),
+n = 5,506,991 frames, `fig5/fig5c_CN7_all_states_diagnostic.csv` row
+`ALL_IDENTIFIED_CN7`:
 
-- All identified CN7 (O + non-O/TP + TP, excluding unresolved):
-  - n = 5,506,991
-  - weighted d7 = 2.6284 Å
-  - weighted ≤2.8 Å fraction = 81.22%
-  - weighted d8 = 3.0437 Å
-- All CN7 including unresolved:
-  - n = 5,576,873
-  - weighted d7 = 2.6370 Å
-  - weighted ≤2.8 Å fraction = 80.21%
+- d5 / d6 / d7 / d8 = 2.4006 / 2.5111 / 2.6284 / 3.0437 Å
+- g5 / g6 / g7 = 0.0456 / 0.0463 / 0.1469
+- d7 ≤ 2.80 / 3.00 / 3.20 Å = 81.22 / 94.79 / 99.77%
+- the 7|8 gap is 3.2x the two preceding gaps, so the discontinuity is not an
+  artefact of the TP-type template match
 
-The manuscript reports 2.46 Å and 98.5%, which are the TP-CN7 values
-(n = 448,954). The maximum lifetime in the plotted TP-CN7 row is 1.97 ps;
-the maximum among all CN7 rows is 2.18 ps (non-O/TP).
+Including unresolved frames (`ALL_CN7_WITH_UNRESOLVED`, n = 5,576,873) gives
+d7 = 2.6370 Å and 80.21% below 2.80 Å; the conclusion is unchanged.
 
-Required correction: change the text and caption to "TP-CN7", or redraw the
-panel with all CN7 and change the numbers.
+Per class, `fig5/fig5c_CN7_all_states_diagnostic.csv`:
+
+| Class | n | mean d7 (Å) | d7 ≤ 2.80 Å |
+|---|---|---|---|
+| O-type | 406,121 | 2.5844 | 94.36% |
+| TP-type | 448,954 | 2.4629 | 98.51% |
+| Non-O/TP type | 4,651,916 | 2.6483 | 78.41% |
+| Other (unresolved) | 69,882 | 3.3110 | 0.00% |
+
+The TP-type subset is the most compact end of the distribution (8.15% of
+resolved CN7 frames). Its values are exact and are kept as an SI contrast in
+`fig5c_TP_CN7_geometry.csv`, but it cannot stand in for CN7 as a class. The
+manuscript values 2.46 Å and 98.5% belong to that subset and must be restated
+as 2.63 Å and 81.2% when the sentence refers to all CN7.
+
+Run duration is reported under two definitions, both in
+`fig5/fig5d_CN7_all_states_diagnostic.csv` and
+`fig5/fig5d_CN7_run_histogram.csv`:
+
+| Definition | runs | median | p90 | p99 | max | single frame |
+|---|---|---|---|---|---|---|
+| continuous CN7 episode | 1,805,502 | 0.02 ps | 0.06 ps | 0.21 ps | 2.81 ps | 42.1% |
+| segmented by frame state | 2,118,813 | 0.02 ps | 0.05 ps | 0.16 ps | 2.18 ps | 46.9% |
+
+The segmented row is the frozen software definition in
+`results/mechanism/FRAME_STATE_CN_RUN_LIFETIME_GLOBAL.csv`, where a run is a
+maximal block of frames sharing the same (frame state, CN). The continuous row
+merges adjacent CN7 blocks across a change of core type, which is the physical
+object of the sentence "the CN7 shell persists for". The difference is small;
+the choice must be stated in the caption. The 1.97 ps currently in the
+manuscript is the TP-type segmented maximum and matches neither row.
+
+A histogram is shipped rather than only quantiles so that the ECDF can be
+rebuilt exactly: durations are integer multiples of the 0.01 ps save interval,
+so 0.01 ps binning is lossless. `tools/replot_fig5cd.py` regenerates both
+panels from the tables in this directory.
 
 ### 2. Figure 5a: both axes are aggregate proportions
 
@@ -109,13 +141,16 @@ contain the full per-frame λ distribution. If the caption keeps the word
 "distributions", add a per-frame histogram table; otherwise change the
 caption to "median λ values".
 
-### 5. Figure 5c eighth log gap
+### 5. Figure 5c eighth log gap removed
 
-The 5th–7th log gaps are emitted by `mechanism__SHELL_PHYSICALITY_GLOBAL.csv`
-(0.04758, 0.05299, 0.18392). The 8th value, 0.199, is a manuscript figure
-annotation and is not present in the aggregate table. `fig5c_TP_CN7_log_gaps.csv`
-records this explicitly. A per-frame ninth-neighbour calculation would be
-needed to make the 8th bar fully software-derived.
+The software aggregate table `mechanism__SHELL_PHYSICALITY_GLOBAL.csv` emits
+the 5th–7th log gaps only. The former 0.199 bar for the 8|9 gap could not be
+reproduced from any shipped table: recomputing it from the mean neighbour
+distances gives 0.073 for the TP-type subset, i.e. smaller than the 7th gap,
+which removes the one feature that made an eighth bar look interesting. The
+row has been deleted from `fig5c_TP_CN7_log_gaps.csv` and the panel now shows
+g5–g7. A ninth-neighbour column would have to be added to the descriptor stage
+to support an 8th bar.
 
 ### 6. Figure 4d 94.68% versus 94.6891%
 
@@ -159,8 +194,10 @@ binning definition must be supplied.
 ## Bottom line
 
 The core trajectory-derived numbers (population, adjacent-pair network,
-gateway proportions, identity, TP-CN7 geometry/persistence, λ medians, RMST)
-are supported by the tables in this directory. The paper is not yet fully
-figure-reproducible as written because of the TP-CN7/all-CN7 wording, the
+gateway proportions, identity, CN7 geometry/persistence, λ medians, RMST)
+are supported by the tables in this directory. Fig. 5c/5d are now drawn on all
+resolved CN7 with a merged row and a shipped duration histogram, so the panels
+are reproducible from the tables as shipped; the manuscript text still needs
+2.63 Å / 81.2% and the chosen duration definition. Remaining gaps are the
 Figure 5a aggregate/directional mismatch, the Figure 5e "distributions"
 wording, the Q4 external dependency, and the missing code/data statements.

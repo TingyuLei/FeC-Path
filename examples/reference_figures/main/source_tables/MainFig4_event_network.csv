@@ -1,9 +1,0 @@
-state_pair,event_exists_count,publication_pair
-OTHER_TO_O,43586,non-O/TP -> O
-OTHER_TO_OTHER,2770,non-O/TP -> non-O/TP
-OTHER_TO_TP,6643,non-O/TP -> TP
-O_TO_O,552,O -> O
-O_TO_OTHER,43127,O -> non-O/TP
-O_TO_TP,1017,O -> TP
-TP_TO_O,1255,TP -> O
-TP_TO_OTHER,6381,TP -> non-O/TP

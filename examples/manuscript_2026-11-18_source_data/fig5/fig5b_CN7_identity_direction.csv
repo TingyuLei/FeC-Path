@@ -1,6 +1,0 @@
-direction,identity_family,publication_identity,event_count,fraction_within_direction_gateway
-O_to_TP,PREEXISTING_SOURCE_TOP7_NEIGHBOR,Pre-existing neighbor,475,0.9557344064386318
-O_to_TP,FE_ADDITION,Fe addition,22,0.04426559356136821
-TP_to_O,PREEXISTING_SOURCE_TOP7_NEIGHBOR,Pre-existing neighbor,616,0.9808917197452229
-TP_to_O,FE_ADDITION,Fe addition,11,0.01751592356687898
-TP_to_O,EXCHANGE_PLUS_ADDITION,Exchange plus addition,1,0.0015923566878980893

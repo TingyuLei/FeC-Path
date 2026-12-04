@@ -51,12 +51,25 @@
 - `CARBON_FRAME_TABLE.csv` 共 42,100 行，每帧 421 个 C，无 NaN/Inf；
 - `CASE_SUMMARY.csv`：depth p05/p50/p95 = -1.773 / -0.549 / 3.462 Å；最近 Fe–C 距离 p50 = 1.912 Å；geometry signed p50 = 0.253；
 - demo 只输出 `CASE_SUMMARY.csv`、`CARBON_FRAME_TABLE.csv`、逐帧 descriptor、`DEMO_REPORT.json` 和 `STATUS.json`，不生成论文图；
-- 30 条生产轨迹的 6 张主图、6 张 baseline 诊断图和 8 张 mechanism 诊断图作为静态参考图收入 `examples/reference_figures/`，不与 100 帧 demo 逐点比较；
+- 30 条生产轨迹的 6 张主图、6 张 baseline 诊断图和 8 张 mechanism 诊断图已在生产验证中生成并做重绘检查（主图 6/6、诊断图 14/14），但不随包分发；完整流程在本地重跑即可重建；
 - `STATUS.json` 标记 `mode=partial_demo`、`scientific_release=false`、`release_gate=DEMO_ONLY_NOT_A_SCIENTIFIC_RELEASE`。
 
 该 demo 的深度中位数与同一批帧的生产 descriptor 相差约 0.145 Å，原因是中段切片按首帧重新选取顶层 Fe（1,573 Fe），而生产流程使用固定参考（121 Fe）；距离、邻居和几何分数与生产逐值一致。时间轴为相对切片起点的 0–0.99 ps，不代表生产绝对时间 49.5–50.49 ps。
 
-## 5. 使用边界
+## 5. 随包内容边界
+
+本软件包只含软件本体，不含论文相关数据：
+
+| 内容 | 是否随包 | 位置 |
+|---|---|---|
+| 源码、配置、文档、frozen reference | 是 | `src/`、`config/`、`docs/`、`references/frozen/` |
+| 100 帧示例轨迹（Fe(111) rep01） | 是 | `examples/raw_xyz/111/rep01.xyz` |
+| 单例 demo 输出（表格） | 是 | `examples/demo_output/` |
+| 30 条生产轨迹的图与 source tables | 否 | 本地重跑完整流程生成 |
+| 2026-11-18 稿件作图源表 | 否 | ScienceDB，见论文 Data Availability |
+| 121.4 GB 原始轨迹 | 否 | ScienceDB，见论文 Data Availability |
+
+## 6. 使用边界
 
 - `examples/demo_output/` 仅用于格式和流程演示，不是 scientific release；
 - 30 条原始生产轨迹（121.4 GB）不随包分发；

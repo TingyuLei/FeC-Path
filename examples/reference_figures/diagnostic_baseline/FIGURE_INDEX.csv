@@ -1,7 +1,0 @@
-figure_id,category,png_file,source_tables,caption
-Baseline_K1_facet_kinetics,baseline,Baseline_K1_facet_kinetics.png,source_tables/K1_current_penetration.csv;source_tables/K1_RMST.csv,Facet-dependent carburization kinetics. This layer is independent of the mechanism reinterpretation; time is the biased GS-NMD protocol time.
-Baseline_K2_depth_sensitivity,baseline,Baseline_K2_depth_sensitivity.png,source_tables/K2_depth_threshold_sensitivity.csv,Depth-threshold sensitivity of the facet-dependent first-passage metric.
-Baseline_E1_endpoint_population,baseline,Baseline_E1_endpoint_population.png,source_tables/E1_endpoint_population.csv,"Residence-stable O, TP, and resolved non-O/TP endpoint populations. Endpoint populations are independent from shell CN and Fe identity."
-Baseline_E2_endpoint_confidence,baseline,Baseline_E2_endpoint_confidence.png,source_tables/E2_endpoint_confidence_events.csv;source_tables/E2_endpoint_direction_status.csv,Full-run endpoint-confidence quality layer for O<->TP reconstruction. It is independent of shell CN and Fe identity.
-Baseline_S1_reference_calibration,baseline,Baseline_S1_reference_calibration.png,source_tables/S1_reference_calibration.csv,"Reference-path calibration audit. Reference path shell candidates are positive controls, not production claims that a CN is mandatory."
-Baseline_S2_registration_sensitivity,baseline,Baseline_S2_registration_sensitivity.png,source_tables/S2_registration_sensitivity.csv,Registration sensitivity is a report-only robustness layer and does not define mechanism identity.

@@ -2,8 +2,6 @@
 
 仓库：<https://gitee.com/TingyuLei/FeC_Path>
 
-> 公开发布 1.0.0 对应内部 FINAL R1（2.7.0-final，2026-09-14）。`core/` 与 `raw/` 数值科学层未改，仅版本标识、发布元数据与文档更新。
-
 FeC-Path 是 Fe–C 渗碳 GS-NMD 轨迹的统一、可复现分析软件。FINAL 版只保留当前科学模型、当前 GS-NMD 时间上下文和一条正式工作流；开发补丁历史不进入 runtime package。
 
 ## 一条正式工作流：raw XYZ → validated results → figures → paper package

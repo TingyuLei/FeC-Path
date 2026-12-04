@@ -61,7 +61,6 @@ def fig2(root,out):
 def fig3(root,out):
     states=pd.read_csv(_src(root,'MainFig3_state_space.csv')); reasons=pd.read_csv(_src(root,'MainFig3_non_otp_subtypes.csv'))
     fig,axes=plt.subplots(1,2,figsize=(11.2,4.5),constrained_layout=True)
-    states['publication_label']=states['publication_label'].replace({'Non-O/TP':'Non-O/TP type','Unresolved':'Other'})
     order=['O-type','TP-type','Non-O/TP type','Other']; ss=states.set_index('publication_label').reindex(order).reset_index(); axes[0].bar(ss.publication_label,100*ss.fraction); axes[0].set(ylabel='Subsurface frame-carbon (%)',title='Local Fe-C coordination landscape'); axes[0].tick_params(axis='x',rotation=18)
     rr=reasons.sort_values('fraction',ascending=False); axes[1].bar(rr.publication_subtype,100*rr.fraction); axes[1].set(ylabel='Fraction within Non-O/TP type (%)',title='Resolved Non-O/TP type environments'); axes[1].tick_params(axis='x',rotation=18); _save(fig,out)
 

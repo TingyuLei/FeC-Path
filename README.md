@@ -101,9 +101,7 @@ Alternative file names accepted by `init` are listed in `_trajectory_candidates(
 ./fecpath analyze examples/raw_xyz --output examples/demo_output
 ```
 
-The packaged `examples/demo_output/` contains the result of this command: one case, 100 frames, 421 carbons per frame, a 42,100-row carbon-frame table, and a per-frame descriptor store. The demo is tabular only.
-
-This package is software only. It contains no manuscript figure, no manuscript source table, and no production output from the 30-case run. Those are deposited separately: the raw trajectories and the figure source data on ScienceDB, the software itself archived with its own DOI. See `VALIDATION_CN.md` for what the 30-case run produced and `examples/README.md` for the demo caveats.
+The packaged `examples/demo_output/` contains the result of this command: one case, 100 frames, 421 carbons per frame, a 42,100-row carbon-frame table, and a per-frame descriptor store. The demo is tabular only and generates no figure.
 
 ## Outputs
 
@@ -128,12 +126,12 @@ The packaged 1.0.0 release was executed end-to-end on the 30 production trajecto
 
 ## Citation
 
-See `CITATION.cff`. A DOI will be added when the archived release is registered.
+See `CITATION.cff`.
 
 ## Authors and contributions
 
 - **Tingyu Lei** — software design, implementation, validation infrastructure, and release engineering.
-- **Zhuqian Wang** — paper writing, scientific requirements, and validation design.
+- **Zhuqian Wang** — scientific requirements and validation design.
 - **Xiaodong Wen** — supervision, funding, and scientific discussion.
 - **Xingchen Liu** — supervision, funding, and scientific discussion.
 

@@ -182,7 +182,7 @@ def run_demo(
         "limitations": [
             "This is a descriptive per-case demo, not the 30-case scientific release.",
             "No endpoint calibration, event detection, cross-case statistics, Fe-neighbor identity assignment, or paper package is produced.",
-            "No publication figures are generated. This package contains no manuscript figure or source table; those are deposited separately.",
+            "No figure is generated; this demo writes tables only.",
             "Time is relative to the excerpt start, not the absolute production time.",
             "Depth uses a top-Fe reference selected at the first frame of this input; it is not the production fixed reference.",
         ],

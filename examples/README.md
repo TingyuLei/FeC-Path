@@ -4,7 +4,7 @@
 
 - surface: Fe(111), replicate 01
 - 2115 atoms per frame, 100 frames, about 35 MB
-- source: the 6 ps production run used in the accompanying paper
+- source: one 6 ps segment (frames 4950-5049) of a 100 ps production run
 
 It is included so that a new user can inspect the expected XYZ layout and test file-level parsing without downloading the full 121 GB dataset.
 
@@ -42,9 +42,9 @@ This excerpt is **not** a scientifically valid input for the full workflow. The 
 
 Path fields inside `DEMO_REPORT.json` are relative to `output_root`; the same files in this repository are under `examples/demo_output/`. The demo is tabular only and does not generate publication figures; it is a format and workflow check, not a scientific release.
 
-## Full dataset and manuscript source data
+## Full dataset
 
-Production trajectories and the figure source tables behind the accompanying paper are not distributed in this repository or in the software archive. See the paper's data-availability statement for the archived dataset and source-data DOIs. Running the full workflow on the 30 production trajectories regenerates `RESULTS/figures/` locally.
+Production trajectories are not distributed in this repository, and the 30-case production output is not shipped with the software. Running the full workflow on the production trajectories regenerates `RESULTS/figures/` locally.
 
 ## 中文说明
 

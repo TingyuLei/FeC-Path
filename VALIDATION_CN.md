@@ -58,16 +58,14 @@
 
 ## 5. 随包内容边界
 
-本软件包只含软件本体，不含论文相关数据：
+本软件包只含软件本体：
 
 | 内容 | 是否随包 | 位置 |
 |---|---|---|
 | 源码、配置、文档、frozen reference | 是 | `src/`、`config/`、`docs/`、`references/frozen/` |
 | 100 帧示例轨迹（Fe(111) rep01） | 是 | `examples/raw_xyz/111/rep01.xyz` |
 | 单例 demo 输出（表格） | 是 | `examples/demo_output/` |
-| 30 条生产轨迹的图与 source tables | 否 | 本地重跑完整流程生成 |
-| 2026-11-18 稿件作图源表 | 否 | ScienceDB，见论文 Data Availability |
-| 121.4 GB 原始轨迹 | 否 | ScienceDB，见论文 Data Availability |
+| 30 条生产运行的输出 | 否 | 本地重跑完整流程生成 |
 
 ## 6. 使用边界
 

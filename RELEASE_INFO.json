@@ -23,7 +23,7 @@
     "demo": "one-case, 100-frame data-only demo; tabular output only, no figure generation",
     "example_trajectory": "100-frame Fe(111) excerpt for format and parser checks",
     "reference": "frozen scientific reference used by the release gate; 46/46 checks passed",
-    "not_included": "manuscript figures, manuscript source tables, and 30-case production output are deposited separately and are not part of this package"
+    "not_included": "output of the 30-case production run is not part of this package; run the full workflow to regenerate it"
   },
   "features": [
     "XYZ frames with species, positions, lattice, PBC, and optional extra columns",

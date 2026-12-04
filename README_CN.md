@@ -103,7 +103,7 @@ raw_xyz/
 
 随包 `examples/demo_output/` 是上面命令的结果：1 条案例、100 帧、每帧 421 个 C、42,100 行碳帧表和逐帧 descriptor，只输出数据，不生成论文图。
 
-本包只含软件。不含论文图、不含论文图源表、不含 30 条生产运行的输出；这些按期刊要求分别提交（原始轨迹与作图源数据交 ScienceDB，软件本身另存 DOI）。30 条生产运行产出了什么见 `VALIDATION_CN.md`，demo 的限制见 `examples/README.md`。
+本包只含软件，不含 30 条生产运行的输出。
 
 ## 输出结构
 
@@ -128,12 +128,12 @@ raw_xyz/
 
 ## 引用
 
-见 `CITATION.cff`。归档发布注册 DOI 后会补充。
+见 `CITATION.cff`。
 
 ## 作者与贡献
 
 - **雷庭俞（Tingyu Lei）**：软件设计、实现、验证基础设施与发布工程。
-- **王珠倩（Zhuqian Wang）**：论文撰写、科学需求与验证设计。
+- **王珠倩（Zhuqian Wang）**：科学需求与验证设计。
 - **温晓东（Xiaodong Wen）**：supervision、经费与科学讨论。
 - **刘星辰（Xingchen Liu）**：supervision、经费与科学讨论。
 

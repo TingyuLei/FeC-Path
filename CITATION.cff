@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use FeC-Path in your work, please cite this software release."
 type: software
-title: "FeC-Path: a reproducible post-processing engine for Fe-C molecular-dynamics trajectories"
+title: "FeC-Path: Fe–C coordination and carbon interconversion analysis for iron carbide molecular dynamics"
 abstract: >-
   FeC-Path is a general post-processing and analysis engine for Fe-C molecular-
   dynamics trajectories in XYZ format. The shipped calibration was validated on

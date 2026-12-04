@@ -1,8 +1,8 @@
-# FeC-Path FINAL：论文术语
+# FeC-Path 1.0.0：论文术语
 
 ## 内部冻结标签与论文术语
 
-内部 `OTHER` 必须保留在 engine/frozen regression 中，不修改历史科学计数。
+内部 `OTHER` 必须保留在 engine/frozen regression 中，不修改既有科学计数。
 
 论文正文、图、图注中不使用 `OTHER` 作为科学名称，也不使用 `Distorted CFe6` 或 `metaprismatic CFe6` 作为总称。
 

@@ -5,7 +5,7 @@
     {
       "figure_id": "MainFig1_GSNMD_FeCPath_framework",
       "category": "main",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig1_GSNMD_FeCPath_framework.png",
       "png_sha256": "7dbc173b72b16a221be5f2f57b1b0c7dca94191f9f1c68d6d8582c4da263e3bc",
@@ -20,7 +20,7 @@
     {
       "figure_id": "MainFig2_facet_carburization_accessibility",
       "category": "main",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig2_facet_carburization_accessibility.png",
       "png_sha256": "5af9dfb1f4620e962d768fcccf43cd74f2ffe051ed5ed9691fea8f0c4ac95375",
@@ -35,7 +35,7 @@
     {
       "figure_id": "MainFig3_local_coordination_landscape",
       "category": "main",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig3_local_coordination_landscape.png",
       "png_sha256": "0f3cb3fdf8a9eb513d028c0976651c15cdc72bd8a5a744db5dd837393876d763",
@@ -50,7 +50,7 @@
     {
       "figure_id": "MainFig4_migration_network_and_phase_organization",
       "category": "main",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig4_migration_network_and_phase_organization.png",
       "png_sha256": "d65efaa95396bffa7ce05bb34d03b81b6430965a0204865a9ca754a88e487e9f",
@@ -65,7 +65,7 @@
     {
       "figure_id": "MainFig5_shell_geometry_and_Fe_identity",
       "category": "main",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig5_shell_geometry_and_Fe_identity.png",
       "png_sha256": "c37ce2825b9c91ada551b5193ae63f2425acb23cb01412b15b8e142cb01831dc",
@@ -82,7 +82,7 @@
     {
       "figure_id": "MainFig6_structural_progression_and_CN7",
       "category": "main",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig6_structural_progression_and_CN7.png",
       "png_sha256": "f2a9493027cdb58f558483ca1708d30f34be4a2d78d20cf90870531bdb95f610",

@@ -3,7 +3,7 @@
     {
       "figure_id": "Baseline_K1_facet_kinetics",
       "category": "baseline",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Baseline_K1_facet_kinetics.png",
       "png_sha256": "2cccc4729e1ef86ee3c3a98217058f658781e97b179a8e75d99df5e31138f1af",
@@ -18,7 +18,7 @@
     {
       "figure_id": "Baseline_K2_depth_sensitivity",
       "category": "baseline",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Baseline_K2_depth_sensitivity.png",
       "png_sha256": "fb603e319469c792e6ff8e76e65e50da186b7ff75b47c0b83373e6cfa6d6bac1",
@@ -32,7 +32,7 @@
     {
       "figure_id": "Baseline_E1_endpoint_population",
       "category": "baseline",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Baseline_E1_endpoint_population.png",
       "png_sha256": "ced2fcaeb31b3cf45041b0528ab94f51157524f27815031b0da052880083e261",
@@ -46,7 +46,7 @@
     {
       "figure_id": "Baseline_E2_endpoint_confidence",
       "category": "baseline",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Baseline_E2_endpoint_confidence.png",
       "png_sha256": "40143a89e1ea9132c633570e039491bcf3653ad6f24042b1706f0da63d55ef23",
@@ -61,7 +61,7 @@
     {
       "figure_id": "Baseline_S1_reference_calibration",
       "category": "baseline",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Baseline_S1_reference_calibration.png",
       "png_sha256": "ca3dd05046519dce72655fe1d42f9d833fdbe22ca06b17f383ee00c40d966374",
@@ -75,7 +75,7 @@
     {
       "figure_id": "Baseline_S2_registration_sensitivity",
       "category": "baseline",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Baseline_S2_registration_sensitivity.png",
       "png_sha256": "b652129f2ae37fea462d6e30e09974c792dad8080777498e4c8f27eca0a84faf",

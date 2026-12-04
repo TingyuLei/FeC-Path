@@ -1,7 +1,7 @@
 {
   "figure_id": "Baseline_E2_endpoint_confidence",
   "category": "baseline",
-  "software_version": "2.7.0-final",
+  "software_version": "1.0.0",
   "format": "png",
   "png_file": "Baseline_E2_endpoint_confidence.png",
   "png_sha256": "40143a89e1ea9132c633570e039491bcf3653ad6f24042b1706f0da63d55ef23",

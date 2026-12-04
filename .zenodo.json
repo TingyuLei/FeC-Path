@@ -1,6 +1,6 @@
 {
   "title": "FeC-Path: a reproducible post-processing engine for Fe-C molecular-dynamics trajectories",
-  "description": "<p>FeC-Path is a general post-processing and analysis engine for Fe-C molecular-dynamics trajectories in XYZ format. The shipped calibration was validated on GS-NMD trajectories. It computes frame-level Fe-C descriptors, resolves interconversion events and aggregate statistics, and produces publication figures, source data, and a paper-ready package under frozen-reference and release-gate checks.</p><p>This release is version 1.0.0, relabeled from the internal FINAL R1 build (2.7.0-final, 2026-09-14). The numerical science core is unchanged.</p>",
+  "description": "<p>FeC-Path is a general post-processing and analysis engine for Fe-C molecular-dynamics trajectories in XYZ format. The shipped calibration was validated on GS-NMD trajectories. It computes frame-level Fe-C descriptors, resolves interconversion events and aggregate statistics, and produces publication figures, source data, and a paper-ready package under frozen-reference and release-gate checks.</p><p>The software is released as version 1.0.0.</p>",
   "upload_type": "software",
   "publication_date": "2026-12-04",
   "version": "1.0.0",

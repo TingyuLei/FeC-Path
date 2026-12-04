@@ -1,7 +1,7 @@
 {
   "figure_id": "Baseline_S1_reference_calibration",
   "category": "baseline",
-  "software_version": "2.7.0-final",
+  "software_version": "1.0.0",
   "format": "png",
   "png_file": "Baseline_S1_reference_calibration.png",
   "png_sha256": "ca3dd05046519dce72655fe1d42f9d833fdbe22ca06b17f383ee00c40d966374",

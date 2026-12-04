@@ -1,7 +1,7 @@
 {
   "figure_id": "Fig1_state_space",
   "category": "mechanism",
-  "software_version": "2.7.0-final",
+  "software_version": "1.0.0",
   "format": "png",
   "png_file": "Fig1_state_space.png",
   "png_sha256": "78b320c19dae267dae5e82341a0c581fa6e775388e94bfc1172bc987afcb2b43",

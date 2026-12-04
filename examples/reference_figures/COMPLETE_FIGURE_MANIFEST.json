@@ -19,8 +19,8 @@
     },
     {
       "file": "FIGURE_SPECS.json",
-      "sha256": "8a12a815468ec8a583cce2bf635513735f13f584161836df503b54a80ef9518f",
-      "size_bytes": 13646
+      "sha256": "b48d9b078c421b8463105631be3e59eb2c3f7bd7278dae3fd9a20c6837cb8b45",
+      "size_bytes": 13526
     },
     {
       "file": "diagnostic_baseline/BASELINE_FIGURE_MANIFEST.json",
@@ -69,38 +69,38 @@
     },
     {
       "file": "diagnostic_baseline/FIGURE_SPECS.json",
-      "sha256": "2a1d33712b42c192bb1259b280b0def3d23538812dd11293c189a81ed94c450d",
-      "size_bytes": 4120
+      "sha256": "940fafe8760fdfdf5d2bed5313aff6a6acd49a188119ecdc858733aec077f125",
+      "size_bytes": 4084
     },
     {
       "file": "diagnostic_baseline/figure_manifests/Baseline_E1_endpoint_population.json",
-      "sha256": "79e59f0e9472b5c49fdabd8411d6d5d0db300f38761a0ac640d09aa94280a0cd",
-      "size_bytes": 621
+      "sha256": "d590c40d503632e943ed6bf5e145b1e7af5f5d80eefb80946377b936a9e4cf43",
+      "size_bytes": 615
     },
     {
       "file": "diagnostic_baseline/figure_manifests/Baseline_E2_endpoint_confidence.json",
-      "sha256": "d41727ca5c0358f294ee27b627867aa6ad37b1c346b362ea1af6ff8d822a1b6d",
-      "size_bytes": 705
+      "sha256": "dc733fb00df624fb8817704dd7351167f353942e0ddd3f54ec19fe523e52ab31",
+      "size_bytes": 699
     },
     {
       "file": "diagnostic_baseline/figure_manifests/Baseline_K1_facet_kinetics.json",
-      "sha256": "b4da4a66a93cd4a27d55103c143e5099303c9e4b8b0eec4d8f994a8445a462b1",
-      "size_bytes": 644
+      "sha256": "582934abc4be9965363a5737893b0da257f42680aa31d77ec1e57b1b4f2fb8ab",
+      "size_bytes": 638
     },
     {
       "file": "diagnostic_baseline/figure_manifests/Baseline_K2_depth_sensitivity.json",
-      "sha256": "af61234da9a759e5bc53e69aa6ad04cb725c915e11228fb57084562756d786ce",
-      "size_bytes": 552
+      "sha256": "6351a1e6d3349feae5898184e1a5835faf1d21ef89817c2dacc6b0b70ccf73e7",
+      "size_bytes": 546
     },
     {
       "file": "diagnostic_baseline/figure_manifests/Baseline_S1_reference_calibration.json",
-      "sha256": "e4c523981c501bba281b50cac08dc7e1adaf264e528ed742655ec580e44d71bb",
-      "size_bytes": 606
+      "sha256": "b93f7817cf0cd64bd5c937579f4003d120efb0f89eb9209ab4e11ff54af6c62a",
+      "size_bytes": 600
     },
     {
       "file": "diagnostic_baseline/figure_manifests/Baseline_S2_registration_sensitivity.json",
-      "sha256": "9f014140b0f38caa65f2ff56883c46c84d53b486455777bc1007dd1c853fa0bd",
-      "size_bytes": 571
+      "sha256": "241921b39eb0778a16721d535ee15e4ef8052dd16b295351531248ea98f51b2d",
+      "size_bytes": 565
     },
     {
       "file": "diagnostic_baseline/source_tables/E1_endpoint_population.csv",
@@ -154,13 +154,13 @@
     },
     {
       "file": "diagnostic_mechanism/FIGURE_MANIFEST.json",
-      "sha256": "9b1c19dea8bd0b0758cd1071e604ff40455d41ff4e8cbe4f3bf4a1b723863a37",
-      "size_bytes": 4504
+      "sha256": "7ef3f3a380994f36b11a276b9de0ccf04996b36e672e0fe09c2dac91b5e84da0",
+      "size_bytes": 4498
     },
     {
       "file": "diagnostic_mechanism/FIGURE_SPECS.json",
-      "sha256": "aae2505bd824aa1992e6d510f10bbecdc6e1913b1bb85c098defda688d55527b",
-      "size_bytes": 5104
+      "sha256": "ef1cb1059af28fc71a1e58d2f39c2d62b484042b4fa0a897602e3ee926d2d524",
+      "size_bytes": 5056
     },
     {
       "file": "diagnostic_mechanism/Fig1_state_space.png",
@@ -204,43 +204,43 @@
     },
     {
       "file": "diagnostic_mechanism/figure_manifests/Fig1_state_space.json",
-      "sha256": "b4bbeb4fd55a2350477ff1eae41f69ee51468981b187f704d510f867db2c5d97",
-      "size_bytes": 561
+      "sha256": "8432e88183cc3e03f78f23f20a05e147044001fcf23756ce6f049067475f3642",
+      "size_bytes": 555
     },
     {
       "file": "diagnostic_mechanism/figure_manifests/Fig2_TP_shell_physicality.json",
-      "sha256": "abf2d2f6ab7bba63181a48e8ae0786d6a4d7d820f0cca8d11c938c9e9b8c3d00",
-      "size_bytes": 614
+      "sha256": "f8f4d0170a0f96c340652b7635d23dffb731b36858af7054a82a9bb252e1e359",
+      "size_bytes": 608
     },
     {
       "file": "diagnostic_mechanism/figure_manifests/Fig3_event_network.json",
-      "sha256": "4a7f8c117ba06f8434268534db93b20473900dcea881b0f41147f721dac7b84e",
-      "size_bytes": 537
+      "sha256": "e441ba275f76548d1fac5f130bea194367fe0cb7c6fc6d354d868d3608bf4199",
+      "size_bytes": 531
     },
     {
       "file": "diagnostic_mechanism/figure_manifests/Fig4_CN6_identity.json",
-      "sha256": "101b68a8e49621774c4a3143c772f0ec65f3c27006af2361e068c3cc7877a3ca",
-      "size_bytes": 548
+      "sha256": "825587d1d49c78c56e185792d34b74624b2fc34708edb104776342ed6ffe9796",
+      "size_bytes": 542
     },
     {
       "file": "diagnostic_mechanism/figure_manifests/Fig5_CN7_identity_context.json",
-      "sha256": "4f10258b40291d11ec361ec2dbec34b66c9e31ecc0798cabf9b49bb01f217f30",
-      "size_bytes": 581
+      "sha256": "7cf1394c0441ec65a864b1689f7c4ce3d78e80a7d25dcebee88f662b612e726e",
+      "size_bytes": 575
     },
     {
       "file": "diagnostic_mechanism/figure_manifests/Fig6_subsurface_motion_coverage.json",
-      "sha256": "3db399067903a08057aca7840b1090a3c258636417444c0a516f033e6f3c98f3",
-      "size_bytes": 550
+      "sha256": "a2b981f22ea028c9cc102b37357ab2dd2a9c3882f042a0e7b817bdbb0c02410e",
+      "size_bytes": 544
     },
     {
       "file": "diagnostic_mechanism/figure_manifests/Fig7_OTP_shape_map.json",
-      "sha256": "ddabb16567a0fdbe5499a504261051d62599c4dfac1a06aaea48b66d5bda77b3",
-      "size_bytes": 548
+      "sha256": "2d39c526e108120cffb7a7dc96cca0ca7fb3f9af90592b2cef23455810c51154",
+      "size_bytes": 542
     },
     {
       "file": "diagnostic_mechanism/figure_manifests/Fig8_CN_order_sensitivity.json",
-      "sha256": "69ecd955c00284bcd59adb4f174339ebb846ef2f418aec813fcad077f9a83a4a",
-      "size_bytes": 638
+      "sha256": "96e5d5a032574013d1746f45c5bb2e6c95be7ec89df102025854ec881804db00",
+      "size_bytes": 632
     },
     {
       "file": "diagnostic_mechanism/source_tables/Fig1_state_space.csv",
@@ -294,13 +294,13 @@
     },
     {
       "file": "main/FIGURE_SPECS.json",
-      "sha256": "2165c6a01ee53409fa2bf7eef51bfacde77675ce7cd8401cd9c082e06fb8d2ac",
-      "size_bytes": 4716
+      "sha256": "cb95a3f0a493c6fb4a8575e188174eba42d1099dc85af1e9a735cc20a55843d6",
+      "size_bytes": 4680
     },
     {
       "file": "main/MAIN_FIGURE_MANIFEST.json",
-      "sha256": "fefcf3d00490056c1599c6973b895b69d1ff6b6567abd1126a5d68ec87feb58d",
-      "size_bytes": 10274
+      "sha256": "2dfb9ec98165ada4d8c2578b5bb181ee94d600590f4dbec7f8e100bca078fade",
+      "size_bytes": 10238
     },
     {
       "file": "main/MainFig1_GSNMD_FeCPath_framework.png",
@@ -334,33 +334,33 @@
     },
     {
       "file": "main/figure_manifests/MainFig1_GSNMD_FeCPath_framework.json",
-      "sha256": "75c8ca3ae742c8bf7b59b73000b9e96d3fdc7ca306df68525a5e10518b645659",
-      "size_bytes": 587
+      "sha256": "3d8c139e8853eafa3a4b40c2432e3c0707290c9830674ab8efafb526b4d6e292",
+      "size_bytes": 581
     },
     {
       "file": "main/figure_manifests/MainFig2_facet_carburization_accessibility.json",
-      "sha256": "8b108c8ad2aaee8a5e490e35c261838a31960a82534ad3e999c08ff5d5e7cb09",
-      "size_bytes": 621
+      "sha256": "cec6fb883804c2a0edeb95e6382d2b5ea362ebe5b9ab437b31669edfcfc39aa4",
+      "size_bytes": 615
     },
     {
       "file": "main/figure_manifests/MainFig3_local_coordination_landscape.json",
-      "sha256": "148b83fbb93d8f4b46f38cf56277e76f74970e1baa289a37c44ddf2fa99bd776",
-      "size_bytes": 650
+      "sha256": "ce92e6f3b33e86c63aedbf239c26c85a35456272c5c7c27ac4279e7fb2fa8ea5",
+      "size_bytes": 644
     },
     {
       "file": "main/figure_manifests/MainFig4_migration_network_and_phase_organization.json",
-      "sha256": "b1d5fe54bdbd0c0ded54218b1bf26e61f7d515b32dcf2c12e6b02b7351ed30bd",
-      "size_bytes": 727
+      "sha256": "3c4b4a42fdb04fb66eeee7f146e0d14e41ced877df6502fdfd08ab41b533e3ac",
+      "size_bytes": 721
     },
     {
       "file": "main/figure_manifests/MainFig5_shell_geometry_and_Fe_identity.json",
-      "sha256": "a7ebca9f64a2f0f41bf295818cd90955e5927fdae0ea814e56433ba6478fd8cb",
-      "size_bytes": 756
+      "sha256": "fffcaedd6d58b2a1921ec1810b3d0ede18853ffb09bffe8042b73db7e7f6c2fb",
+      "size_bytes": 750
     },
     {
       "file": "main/figure_manifests/MainFig6_structural_progression_and_CN7.json",
-      "sha256": "cb455f8046cc67c3e04a9209f95d5e0edc6a2ae21a8ba95b234d6ae824114c81",
-      "size_bytes": 788
+      "sha256": "0fe3248891f3e82dfb9aa10a61115567f003c95eeda5470b0a79c89b4ffa2459",
+      "size_bytes": 782
     },
     {
       "file": "main/source_tables/MainFig1_GSNMD_protocol.csv",

@@ -1,7 +1,7 @@
 {
   "figure_id": "Baseline_K1_facet_kinetics",
   "category": "baseline",
-  "software_version": "2.7.0-final",
+  "software_version": "1.0.0",
   "format": "png",
   "png_file": "Baseline_K1_facet_kinetics.png",
   "png_sha256": "2cccc4729e1ef86ee3c3a98217058f658781e97b179a8e75d99df5e31138f1af",

@@ -122,7 +122,7 @@ Large intermediates are kept under `RESULTS/.engine/` for resume and full-archiv
 
 ## Validation status
 
-The packaged 1.0.0 release was executed end-to-end on the 30 production trajectories (5 surfaces × 6 replicates, 121.4 GB): 30/30 cases, 14/14 stage gates, `release_ready=true`, and 46/46 frozen-reference audit checks passed. Key scientific counts were identical to the 2026-09-14 production run. See `FINAL_VALIDATION_CN.md`.
+The packaged 1.0.0 release was executed end-to-end on the 30 production trajectories (5 surfaces × 6 replicates, 121.4 GB): 30/30 cases, 14/14 stage gates, `release_ready=true`, and 46/46 frozen-reference audit checks passed. Key scientific counts were identical to the production reference. See `VALIDATION_CN.md`.
 
 ## Citation
 

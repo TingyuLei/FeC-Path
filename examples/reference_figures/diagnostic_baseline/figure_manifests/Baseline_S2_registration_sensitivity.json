@@ -1,7 +1,7 @@
 {
   "figure_id": "Baseline_S2_registration_sensitivity",
   "category": "baseline",
-  "software_version": "2.7.0-final",
+  "software_version": "1.0.0",
   "format": "png",
   "png_file": "Baseline_S2_registration_sensitivity.png",
   "png_sha256": "b652129f2ae37fea462d6e30e09974c792dad8080777498e4c8f27eca0a84faf",

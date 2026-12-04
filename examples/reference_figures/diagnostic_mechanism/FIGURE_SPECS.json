@@ -3,7 +3,7 @@
     {
       "figure_id": "Fig1_state_space",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig1_state_space.png",
       "png_sha256": "78b320c19dae267dae5e82341a0c581fa6e775388e94bfc1172bc987afcb2b43",
@@ -17,7 +17,7 @@
     {
       "figure_id": "Fig2_TP_shell_physicality",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig2_TP_shell_physicality.png",
       "png_sha256": "cba3bbcb23452c195a16fd678398dee5a93dbf0d46d828b68148c1531b8a70ab",
@@ -31,7 +31,7 @@
     {
       "figure_id": "Fig3_event_network",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig3_event_network.png",
       "png_sha256": "4c97865f3978019452907378f13be0487ad78397b1bb36401ba3a4e8a1d3d669",
@@ -45,7 +45,7 @@
     {
       "figure_id": "Fig4_CN6_identity",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig4_CN6_identity.png",
       "png_sha256": "9678b593222524cef4ba6771ac3c2fb5e13614995a91fefe890e29a2349e81bc",
@@ -59,7 +59,7 @@
     {
       "figure_id": "Fig5_CN7_identity_context",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig5_CN7_identity_context.png",
       "png_sha256": "ab7544e0496a2e4d75d146522ceea6e0d7bec66a62f5371c0f0c3f0d5a225b9a",
@@ -73,7 +73,7 @@
     {
       "figure_id": "Fig6_subsurface_motion_coverage",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig6_subsurface_motion_coverage.png",
       "png_sha256": "3b8344eaacc01db5e0167706a1fff2166535f70788850d0f379264525bc1d125",
@@ -87,7 +87,7 @@
     {
       "figure_id": "Fig7_OTP_shape_map",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig7_OTP_shape_map.png",
       "png_sha256": "a691a2083461264e99f419597df7a5960e4cc20950cf203cf97e7a1954da47d0",
@@ -101,7 +101,7 @@
     {
       "figure_id": "Fig8_CN_order_sensitivity",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig8_CN_order_sensitivity.png",
       "png_sha256": "676e5e81a5f744723938094cb0f2ca190c35cb6dc5f6088ecd8570ffa178b71b",

@@ -1,8 +1,8 @@
-# 原版 30 条图件与 100 帧 demo 的对照
+# 30 条生产参考图与 100 帧 demo 的对照
 
-这里只做**类型和数据来源的对照**，不表示两者可以逐点比较。原版图来自 30 条生产轨迹；demo 只有 Fe(111) rep01 的第 4950–5049 帧。
+这里只做**类型和数据来源的对照**，不表示两者可以逐点比较。参考图来自 30 条生产轨迹；demo 只有 Fe(111) rep01 的第 4950–5049 帧。
 
-| 原版图 | 原版展示内容 | demo 对应数据 | 是否可直接比较 |
+| 30 条生产参考图 | 展示内容 | demo 对应数据 | 是否可直接比较 |
 |---|---|---|---|
 | `main/MainFig1_GSNMD_FeCPath_framework.png` | 采样/分析层级示意图 | 无 | 否，概念图 |
 | `main/MainFig2_facet_carburization_accessibility.png` | 5 个晶面的碳渗入曲线和 RMST | `results/CASE_SUMMARY.csv` 的 Fe(111) 深度/渗入比例 | 否，只有 1 个晶面 |
@@ -13,4 +13,4 @@
 
 诊断图 `diagnostic_baseline/` 和 `diagnostic_mechanism/` 同样是 30 条全量 engine 的输出；demo 不生成这些诊断量。demo 的用途是检查 XYZ 解析、逐帧 descriptor、深度/距离/几何分数的计算和 CSV 输出，不是复现论文图。
 
-如果你需要和论文图逐点一致的数值，应使用完整 30 条输入执行 `fecpath run`，由 `src/fecpath/reporting/main_figures.py`、`figures.py`、`baseline_figures.py` 重新生成；本目录的 PNG 是那次运行的静态存档。
+如果你需要和论文图逐点一致的数值，应使用完整 30 条输入执行 `fecpath run`，由 `src/fecpath/reporting/main_figures.py`、`figures.py`、`baseline_figures.py` 重新生成；本目录的 PNG 是静态存档。

@@ -1,0 +1,44 @@
+{
+  "software": "FeC-Path",
+  "version": "1.0.0",
+  "distribution_name": "FeC-Path_1.0.0",
+  "release_date": "2026-12-04",
+  "description": "General post-processing and analysis engine for Fe-C molecular-dynamics trajectories in XYZ format.",
+  "license": "Apache-2.0",
+  "validation": {
+    "full_30_case": {
+      "status": "PASS",
+      "date": "2026-12-03/04",
+      "cases_complete": 30,
+      "stages_true": "14/14",
+      "software_status": "PASS",
+      "release_ready": true,
+      "frozen_reference_checks_passed": "46/46",
+      "key_counts_match_production_reference": true,
+      "elapsed_seconds": 4589,
+      "workers": 30
+    }
+  },
+  "package_contents": {
+    "demo": "one-case, 100-frame data-only demo; no figure generation",
+    "reference_figures": "30-case production reference set: 6 main figures, 6 baseline diagnostics, 8 mechanism diagnostics, with source tables and replot scripts",
+    "manuscript_source_data": "figure-centric source tables for the 2026-11-18 manuscript (Figure 1-9)"
+  },
+  "features": [
+    "XYZ frames with species, positions, lattice, PBC, and optional extra columns",
+    "frame-level Fe-C descriptors: depth, local coordination, shell geometry, carbon motion, and endpoint confidence",
+    "interconversion events and aggregate statistics against a frozen scientific reference",
+    "publication figures, source data, manifests, and a paper-ready package",
+    "data-only descriptive demo for 1-29 cases; full workflow for 30 cases"
+  ],
+  "publication_terminology": {
+    "internal_machine_label": "OTHER",
+    "paper_aggregate": "non-O/TP Fe-C coordination environments",
+    "major_subtypes": [
+      "distorted TP-like Fe-C coordination",
+      "O-TP intermediate Fe-C coordination",
+      "other non-ideal Fe-C coordination environments"
+    ]
+  },
+  "release_rule": "STATUS.json release_ready=true required"
+}

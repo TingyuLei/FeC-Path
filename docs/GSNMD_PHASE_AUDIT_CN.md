@@ -1,6 +1,6 @@
 # GS-NMD phase / within-cycle audit
 
-FINAL 版使用用户确认的统一 production scheduler：
+1.0.0 版使用统一 production scheduler：
 
 - 6 ps cycle；
 - 0–1 ps NMD compression；

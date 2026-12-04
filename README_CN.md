@@ -101,7 +101,7 @@ raw_xyz/
 ./fecpath analyze examples/raw_xyz --output examples/demo_output
 ```
 
-随包 `examples/demo_output/` 是上面命令的结果：1 条案例、100 帧、每帧 421 个 C、42,100 行碳帧表和逐帧 descriptor，只输出数据，不生成论文图。`examples/reference_figures/` 是原版 30 条运行的静态参考图（6 张主图、6 张 baseline、8 张 mechanism 诊断图），并带原始 source tables、图注、清单和重绘脚本。详见 `examples/README.md` 的说明与限制。
+随包 `examples/demo_output/` 是上面命令的结果：1 条案例、100 帧、每帧 421 个 C、42,100 行碳帧表和逐帧 descriptor，只输出数据，不生成论文图。`examples/reference_figures/` 是 30 条生产运行的静态参考图（6 张主图、6 张 baseline、8 张 mechanism 诊断图），并带原始 source tables、图注、清单和重绘脚本。详见 `examples/README.md` 的说明与限制。
 
 ## 输出结构
 
@@ -122,7 +122,7 @@ raw_xyz/
 
 ## 验证状态
 
-随包 1.0.0 已在 30 条生产轨迹（5 晶面 × 6 重复，121.4 GB）上完整跑通：30/30 case、14/14 stage gate、`release_ready=true`、46/46 项 frozen-reference 审计通过；关键科学计数与 2026-09-14 生产运行完全一致。详见 `FINAL_VALIDATION_CN.md`。
+随包 1.0.0 已在 30 条生产轨迹（5 晶面 × 6 重复，121.4 GB）上完整跑通：30/30 case、14/14 stage gate、`release_ready=true`、46/46 项 frozen-reference 审计通过；关键科学计数与生产参考完全一致。详见 `VALIDATION_CN.md`。
 
 ## 引用
 

@@ -42,16 +42,16 @@ This excerpt is **not** a scientifically valid input for the full workflow. The 
 
 Path fields inside `DEMO_REPORT.json` are relative to `output_root`; the same files in this repository are under `examples/demo_output/`. The demo is tabular only and does not generate publication figures; it is a format and workflow check, not a scientific release.
 
-## Original 30-case reference figures
+## 30-case reference figures
 
-`reference_figures/` is a copy of the original `figures/` directory from the full 30-case `FEC270_FINAL_20260914` run:
+`reference_figures/` contains the figure set from the full 30-case production run:
 
 - `main/`: six main figures (`MainFig1`–`MainFig6`);
 - `diagnostic_baseline/`: six baseline figures;
 - `diagnostic_mechanism/`: eight mechanism diagnostics;
 - `source_tables/`, `figure_manifests/`, `FIGURE_INDEX.csv`, `CAPTIONS.md`, and `plotting_scripts/`.
 
-These PNGs are the original production figures, not outputs of the 100-frame demo. They are included as a static visual and data reference. Demo tables and these figures must not be compared point-by-point: the figures use 30 trajectories, the production fixed reference, calibrated O/TP taxonomy, and event statistics, while the demo uses one 100-frame excerpt and descriptive per-case tables. See `reference_figures/COMPARISON.md` for the figure-by-figure mapping. The original plotting code remains in `src/fecpath/reporting/main_figures.py`, `figures.py`, and `baseline_figures.py`, and is used by the full workflow.
+These PNGs are production figures, not outputs of the 100-frame demo. They are included as a static visual and data reference. Demo tables and these figures must not be compared point-by-point: the figures use 30 trajectories, the production fixed reference, calibrated O/TP taxonomy, and event statistics, while the demo uses one 100-frame excerpt and descriptive per-case tables. See `reference_figures/COMPARISON.md` for the figure-by-figure mapping. The plotting code remains in `src/fecpath/reporting/main_figures.py`, `figures.py`, and `baseline_figures.py`, and is used by the full workflow.
 
 ## Full dataset
 
@@ -72,10 +72,10 @@ Production trajectories are not distributed in this repository. See the paper's 
 
 `DEMO_REPORT.json` 中的路径相对于 `output_root`；仓库内对应文件位于 `examples/demo_output/`。
 
-## 中文说明：原版 30 条静态参考图
+## 中文说明：30 条生产轨迹静态参考图
 
-`reference_figures/` 是完整 30 条 `FEC270_FINAL_20260914` 运行中 `figures/` 目录的拷贝，包含 6 张主图、6 张 baseline 诊断图、8 张 mechanism 诊断图，以及 `source_tables/`、`figure_manifests/`、`FIGURE_INDEX.csv`、`CAPTIONS.md` 和 `plotting_scripts/`。这些是原版生产图，不是 100 帧 demo 的输出，仅作静态对照；逐图对应关系见 `reference_figures/COMPARISON.md`。demo 表格与原版图不能逐点比较：原版用 30 条轨迹、生产固定参考、校准后的 O/TP 分类和事件统计，demo 只有一条 100 帧切片和描述性表格。原版绘图程序仍是 `src/fecpath/reporting/main_figures.py`、`figures.py`、`baseline_figures.py`，由完整流程调用。
+`reference_figures/` 是完整 30 条生产运行的 `figures/` 目录，包含 6 张主图、6 张 baseline 诊断图、8 张 mechanism 诊断图，以及 `source_tables/`、`figure_manifests/`、`FIGURE_INDEX.csv`、`CAPTIONS.md` 和 `plotting_scripts/`。这些是生产图，不是 100 帧 demo 的输出，仅作静态对照；逐图对应关系见 `reference_figures/COMPARISON.md`。demo 表格与这些图不能逐点比较：生产图用 30 条轨迹、生产固定参考、校准后的 O/TP 分类和事件统计，demo 只有一条 100 帧切片和描述性表格。绘图程序位于 `src/fecpath/reporting/main_figures.py`、`figures.py`、`baseline_figures.py`，由完整流程调用。
 
 ## 中文说明：2026-11-18 论文图源数据
 
-`manuscript_2026-11-18_source_data/` 是按 2026-11-18 最新稿 Figure 1–9 重组的图源数据目录。`FIGURE_SOURCE_MAP.csv` 逐面板列出软件源表、外部数据和“无数值表”三种情况；`PAPER_CONSISTENCY_AUDIT.md` 给出正文数值与软件表的逐项核对，并明确列出仍需作者修改的图注/正文口径。该目录不替代 `reference_figures/`：后者是 2026-09-15 的旧版 6 主图参考，前者才是 2026-11-18 最新稿的图源表。
+`manuscript_2026-11-18_source_data/` 是按 2026-11-18 最新稿 Figure 1–9 重组的图源数据目录。`FIGURE_SOURCE_MAP.csv` 逐面板列出软件源表、外部数据和“无数值表”三种情况；`PAPER_CONSISTENCY_AUDIT.md` 给出正文数值与软件表的逐项核对，并明确列出仍需作者修改的图注/正文口径。该目录不替代 `reference_figures/`：后者是 30 条生产轨迹的静态参考图，前者才是 2026-11-18 最新稿的图源表。

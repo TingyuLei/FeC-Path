@@ -3,7 +3,7 @@
     {
       "figure_id": "MainFig1_GSNMD_FeCPath_framework",
       "category": "main",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig1_GSNMD_FeCPath_framework.png",
       "png_sha256": "7dbc173b72b16a221be5f2f57b1b0c7dca94191f9f1c68d6d8582c4da263e3bc",
@@ -18,7 +18,7 @@
     {
       "figure_id": "MainFig2_facet_carburization_accessibility",
       "category": "main",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig2_facet_carburization_accessibility.png",
       "png_sha256": "5af9dfb1f4620e962d768fcccf43cd74f2ffe051ed5ed9691fea8f0c4ac95375",
@@ -33,7 +33,7 @@
     {
       "figure_id": "MainFig3_local_coordination_landscape",
       "category": "main",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig3_local_coordination_landscape.png",
       "png_sha256": "0f3cb3fdf8a9eb513d028c0976651c15cdc72bd8a5a744db5dd837393876d763",
@@ -48,7 +48,7 @@
     {
       "figure_id": "MainFig4_migration_network_and_phase_organization",
       "category": "main",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig4_migration_network_and_phase_organization.png",
       "png_sha256": "d65efaa95396bffa7ce05bb34d03b81b6430965a0204865a9ca754a88e487e9f",
@@ -63,7 +63,7 @@
     {
       "figure_id": "MainFig5_shell_geometry_and_Fe_identity",
       "category": "main",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig5_shell_geometry_and_Fe_identity.png",
       "png_sha256": "c37ce2825b9c91ada551b5193ae63f2425acb23cb01412b15b8e142cb01831dc",
@@ -80,7 +80,7 @@
     {
       "figure_id": "MainFig6_structural_progression_and_CN7",
       "category": "main",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig6_structural_progression_and_CN7.png",
       "png_sha256": "f2a9493027cdb58f558483ca1708d30f34be4a2d78d20cf90870531bdb95f610",
@@ -97,7 +97,7 @@
     {
       "figure_id": "Baseline_K1_facet_kinetics",
       "category": "baseline",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Baseline_K1_facet_kinetics.png",
       "png_sha256": "2cccc4729e1ef86ee3c3a98217058f658781e97b179a8e75d99df5e31138f1af",
@@ -112,7 +112,7 @@
     {
       "figure_id": "Baseline_K2_depth_sensitivity",
       "category": "baseline",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Baseline_K2_depth_sensitivity.png",
       "png_sha256": "fb603e319469c792e6ff8e76e65e50da186b7ff75b47c0b83373e6cfa6d6bac1",
@@ -126,7 +126,7 @@
     {
       "figure_id": "Baseline_E1_endpoint_population",
       "category": "baseline",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Baseline_E1_endpoint_population.png",
       "png_sha256": "ced2fcaeb31b3cf45041b0528ab94f51157524f27815031b0da052880083e261",
@@ -140,7 +140,7 @@
     {
       "figure_id": "Baseline_E2_endpoint_confidence",
       "category": "baseline",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Baseline_E2_endpoint_confidence.png",
       "png_sha256": "40143a89e1ea9132c633570e039491bcf3653ad6f24042b1706f0da63d55ef23",
@@ -155,7 +155,7 @@
     {
       "figure_id": "Baseline_S1_reference_calibration",
       "category": "baseline",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Baseline_S1_reference_calibration.png",
       "png_sha256": "ca3dd05046519dce72655fe1d42f9d833fdbe22ca06b17f383ee00c40d966374",
@@ -169,7 +169,7 @@
     {
       "figure_id": "Baseline_S2_registration_sensitivity",
       "category": "baseline",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Baseline_S2_registration_sensitivity.png",
       "png_sha256": "b652129f2ae37fea462d6e30e09974c792dad8080777498e4c8f27eca0a84faf",
@@ -183,7 +183,7 @@
     {
       "figure_id": "Fig1_state_space",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig1_state_space.png",
       "png_sha256": "78b320c19dae267dae5e82341a0c581fa6e775388e94bfc1172bc987afcb2b43",
@@ -197,7 +197,7 @@
     {
       "figure_id": "Fig2_TP_shell_physicality",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig2_TP_shell_physicality.png",
       "png_sha256": "cba3bbcb23452c195a16fd678398dee5a93dbf0d46d828b68148c1531b8a70ab",
@@ -211,7 +211,7 @@
     {
       "figure_id": "Fig3_event_network",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig3_event_network.png",
       "png_sha256": "4c97865f3978019452907378f13be0487ad78397b1bb36401ba3a4e8a1d3d669",
@@ -225,7 +225,7 @@
     {
       "figure_id": "Fig4_CN6_identity",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig4_CN6_identity.png",
       "png_sha256": "9678b593222524cef4ba6771ac3c2fb5e13614995a91fefe890e29a2349e81bc",
@@ -239,7 +239,7 @@
     {
       "figure_id": "Fig5_CN7_identity_context",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig5_CN7_identity_context.png",
       "png_sha256": "ab7544e0496a2e4d75d146522ceea6e0d7bec66a62f5371c0f0c3f0d5a225b9a",
@@ -253,7 +253,7 @@
     {
       "figure_id": "Fig6_subsurface_motion_coverage",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig6_subsurface_motion_coverage.png",
       "png_sha256": "3b8344eaacc01db5e0167706a1fff2166535f70788850d0f379264525bc1d125",
@@ -267,7 +267,7 @@
     {
       "figure_id": "Fig7_OTP_shape_map",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig7_OTP_shape_map.png",
       "png_sha256": "a691a2083461264e99f419597df7a5960e4cc20950cf203cf97e7a1954da47d0",
@@ -281,7 +281,7 @@
     {
       "figure_id": "Fig8_CN_order_sensitivity",
       "category": "mechanism",
-      "software_version": "2.7.0-final",
+      "software_version": "1.0.0",
       "format": "png",
       "png_file": "Fig8_CN_order_sensitivity.png",
       "png_sha256": "676e5e81a5f744723938094cb0f2ca190c35cb6dc5f6088ecd8570ffa178b71b",

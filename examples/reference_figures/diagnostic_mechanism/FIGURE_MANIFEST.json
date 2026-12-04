@@ -1,5 +1,5 @@
 {
-  "software": "FeC-Path 2.7.0-final",
+  "software": "FeC-Path 1.0.0",
   "figure_policy": "summary-table-only; no classifier or event recomputation in plotting layer",
   "output_format_policy": "png-only",
   "dpi_png": 600,

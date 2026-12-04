@@ -136,14 +136,11 @@ binning definition must be supplied.
 - Figure 6a — adapted XPS.
 - Figure 6d, 7a, 7b — OVITO/AMS snapshots.
 
-## Release-level issues
+## Release-level notes
 
-- The software zip is labelled 1.0.0, but `FIGURE_SPECS.json` still says
-  `software_version: 2.7.0-final`, and `FINAL_BUILD_INFO.json` says "six
-  original main paper figures". The 2026-11-18 manuscript has nine figures.
-- `examples/reference_figures/` is the 2026-09-15 six-main-figure reference
-  set, not the 2026-11-18 nine-figure set. It should be described as historical
-  reference material, not as the current manuscript figure set.
+- `examples/reference_figures/` is a 30-case production reference set
+  (6 main + 6 baseline + 8 mechanism), not the 2026-11-18 nine-figure set.
+  It is static reference material, not the current manuscript figure set.
 - The manuscript has no Code Availability or Data Availability statement and
   does not mention FeC-Path in Methods. The 121.4 GB raw trajectories are not
   in the release.

@@ -281,7 +281,7 @@ def run_self_test() -> int:
     assert ctx["persists_rmsd_to_relaxation"] is True
     print("GS-NMD phase policy     PASS")
 
-    # Regression for the FINAL-R1 release-gate hotfix.
+    # Regression test for the GS-NMD within-cycle audit gate.
     cycle_invariants = {
         "cases_30": True,
         "phase_audit_pass": True,

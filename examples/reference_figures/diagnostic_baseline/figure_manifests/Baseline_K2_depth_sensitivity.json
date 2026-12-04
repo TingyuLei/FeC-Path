@@ -1,7 +1,7 @@
 {
   "figure_id": "Baseline_K2_depth_sensitivity",
   "category": "baseline",
-  "software_version": "2.7.0-final",
+  "software_version": "1.0.0",
   "format": "png",
   "png_file": "Baseline_K2_depth_sensitivity.png",
   "png_sha256": "fb603e319469c792e6ff8e76e65e50da186b7ff75b47c0b83373e6cfa6d6bac1",

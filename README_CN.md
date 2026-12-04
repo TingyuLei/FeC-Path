@@ -2,46 +2,67 @@
 
 仓库：<https://gitee.com/TingyuLei/FeC_Path>
 
-FeC-Path 是 Fe–C 渗碳 GS-NMD 轨迹的统一、可复现分析软件。FINAL 版只保留当前科学模型、当前 GS-NMD 时间上下文和一条正式工作流；开发补丁历史不进入 runtime package。
+FeC-Path 是 Fe–C 分子动力学轨迹的通用后处理与分析软件，输入为 XYZ 格式。它不绑定某一特定 MD 引擎或采样协议；随包校准参数和验证是在 GS-NMD 轨迹上完成的，但解析与分析层可处理任何符合相同 XYZ 格式、原子顺序一致的轨迹。
 
-## 一条正式工作流：raw XYZ → validated results → figures → paper package
+## 功能
+
+- 读取带 species、坐标、晶胞、PBC 及可选附加列的 XYZ 帧。
+- 计算帧级 Fe–C 描述符，覆盖深度、局域配位、壳层几何、碳运动与端点置信度。
+- 基于冻结的科学参考，识别转化事件并汇总统计。
+- 生成发表级图件、source data、清单和论文分析包。
+- 一条命令入口：`analyze` 在 30 条完整轨迹时走完整流程，在 1–29 条时走描述性演示。
+
+## 运行环境
+
+- Python 3.10+（self-test 已在 Python 3.13 / Windows 11 验证；生产运行在 Linux）
+- `numpy`、`pandas`、`scipy`、`matplotlib`、`h5py`
 
 ```bash
+pip install -r requirements.txt
+```
+
+需在仓库根目录运行；`config/` 和 `references/` 按仓库根解析。1.0.0 不支持 editable install。
+
+## 快速开始
+
+Linux / macOS：
+
+```bash
+export PYTHONPATH="$PWD/src"
 ./fecpath self-test
-./fecpath init PROJECT --trajectory-root RAW_XYZ_ROOT
+./fecpath init PROJECT --trajectory-root /path/to/raw_xyz
 ./fecpath preflight PROJECT
 ./fecpath run PROJECT --output RESULTS --workers 30
 ./fecpath status RESULTS
 ./fecpath pack RESULTS --profile paper
 ```
 
-Windows PowerShell（`fecpath` 是 bash 启动脚本，Windows 用 `fecpath.cmd` 或模块入口）：
-
-```powershell
-.\fecpath.cmd self-test
-.\fecpath.cmd init PROJECT --trajectory-root D:\path\to\raw_xyz
-.\fecpath.cmd run PROJECT --output RESULTS --workers 8
-```
-
-或：
+Windows PowerShell：
 
 ```powershell
 $env:PYTHONPATH="$PWD\src"
 python -m fecpath.cli self-test
+python -m fecpath.cli init PROJECT --trajectory-root D:\path\to\raw_xyz
+python -m fecpath.cli preflight PROJECT
+python -m fecpath.cli run PROJECT --output RESULTS --workers 8
 ```
 
-## 一键分析：完整或单例
+也可使用包装脚本：
+
+```powershell
+.\fecpath.cmd self-test
+```
+
+## 一键分析
 
 ```bash
 ./fecpath analyze /path/to/raw_xyz --output RESULTS
 ```
 
-`analyze` 会先数轨迹：
+`analyze` 会先数输入轨迹：
 
-- **30 条完整轨迹** → 走完整科学流程，与 `run` 相同；
-- **1–29 条** → 走单例/部分演示：逐条构建描述符，输出 `CASE_SUMMARY.csv`、`CARBON_FRAME_TABLE.csv`、4 张图和 `DEMO_REPORT.json`，并明确标记 `scientific_release: false`。演示不做校准、事件识别、跨样本统计或论文打包。
-
-随包的 1.0.0 版本已在 30 条生产轨迹（5 晶面 × 6 重复，121.4 GB）上完整跑通：30/30 case、14/14 stage、`release_ready=true`，46/46 项 frozen-reference 审计通过，关键科学计数与 2026-09-14 生产运行完全一致。详见 `FINAL_VALIDATION_CN.md`。
+- **30 条完整轨迹** → 完整科学流程，与 `run` 相同。
+- **1–29 条** → 描述性部分演示：逐条 descriptor、`CASE_SUMMARY.csv`、`CARBON_FRAME_TABLE.csv`、最多 10 张图、`DEMO_FIGURE_INDEX.csv`、`DEMO_REPORT.json` 和 `STATUS.json`。演示明确标记 `scientific_release: false`，不做校准、事件识别、跨样本统计、Fe 邻居身份判定或论文打包。
 
 Windows：
 
@@ -51,92 +72,74 @@ python -m fecpath.cli analyze D:\path\to\raw_xyz --output RESULTS
 
 `run --partial` 和 `preflight --partial` 也可在底层命令上单独使用。
 
-`run` 会自动完成：fresh descriptor → registration/depth → endpoint calibration → path reconstruction → endpoint confidence → mechanism → non-O/TP characterization → event context → O–TP shape/macroepisode analysis → GS-NMD phase/persistence audit → 6-ps within-cycle onset audit → frozen scientific-reference audit → public tables → figures → paper package。
-
-中断后恢复：
-
-```bash
-./fecpath resume PROJECT --output RESULTS --workers 30
-```
-
-已有 validated engine 只重做 reporting / GS-NMD context：
+对 GS-NMD 输入，可选命令可为已有结果补充 protocol phase 上下文；普通 MD 轨迹不需要：
 
 ```bash
 ./fecpath gsnmd-audit RESULTS
-./fecpath publish RESULTS
 ```
+
+## 输入结构
+
+`init` 期望每条轨迹位于 `repeat-fin/<surface>/` 下：
+
+```
+raw_xyz/
+  100/rep01.xyz ... rep06.xyz
+  110/rep01.xyz ... rep06.xyz
+  111/rep01.xyz ... rep06.xyz
+  211/rep01.xyz ... rep06.xyz
+  310/rep01.xyz ... rep06.xyz
+```
+
+`init` 接受的其它文件名见 `src/fecpath/project.py` 的 `_trajectory_candidates()`。参考碳化物和路径结构会自动复制到项目中。
 
 ## 示例数据
 
-`examples/raw_xyz/111/rep01.xyz` 是一条生产轨迹的中段 100 帧（第 4950–5049 帧，全长 10001 帧；Fe(111) rep01，2115 原子/帧，约 35 MB），仅用于查看 XYZ 格式和测试解析。它远不足以完成事件识别、校准或统计；严格 `init`/`preflight` 仍要求 30 条。想一键跑演示，用 `fecpath analyze examples/raw_xyz --output demo_results`，输出会标记 `scientific_release: false`。详见 `examples/README.md`。
+`examples/raw_xyz/111/rep01.xyz` 是一条生产轨迹的中段 100 帧（第 4950–5049 帧，全长 10001 帧；Fe(111) rep01，2115 原子/帧，约 35 MB），仅用于查看格式、测试解析和演示。它远不足以完成事件识别、校准或统计；严格 `init`/`preflight` 仍要求 30 条。
 
-## 适用范围与限制（1.0.0）
+```bash
+./fecpath analyze examples/raw_xyz --output examples/demo_output
+```
 
-- 代码固定为 5 个 bcc Fe 晶面（100/110/111/211/310）× 6 重复，共 30 条轨迹；换金属、换晶面或换重复数需修改 `src/fecpath/project.py` 中的 `SURFACES` / `REPLICATES`，并重新校准端点与阈值层。随包校准参数仅适用于 Fe–C，不可直接迁移。
-- 所有时间均为 GS-NMD protocol time，不是实验寿命或无偏速率常数。
-- 仓库不含生产轨迹；`examples/` 下附一条中段 100 帧的格式示例（Fe(111) rep01，2115 原子/帧，约 35 MB），仅用于格式与解析演示，不能用于事件识别、校准或统计。
-- 仅支持从仓库根运行；1.0.0 不支持 `pip install`。
-
-## 当前科学原则
-
-FeC-Path 严格解耦：
-
-0. GS-NMD scheduler / driving context；
-1. local six-Fe-core geometry；
-2. rank-gap shell candidate；
-3. Fe identity；
-4. carbon motion / event existence；
-5. endpoint confidence；
-6. shell physicality。
-
-内部冻结状态仍为 `O / TP / OTHER / UNRESOLVED`。`OTHER` 仅是计算/回归 machine label。论文与图中使用：
-
-- **non-O/TP Fe–C coordination environments**（总称）
-- **distorted TP-like Fe–C coordination**
-- **O–TP intermediate Fe–C coordination**
-- **other non-ideal Fe–C coordination environments**
-
-不得把 non-O/TP 总体直接命名为新晶格位点、metaprismatic state 或统一 metastable intermediate。
-
-`CN5 / CN6 / CN7` 是 rank-gap shell candidate，不是 Fe identity。CN6 可为 same-core reorientation；CN7 不自动等于新 Fe addition。source-nearest7 只作为 identity context。
-
-## GS-NMD production protocol
-
-本项目采用用户确认的统一 production protocol：6 ps 周期，0–2 ps NMD scheduler window，2–6 ps RMSD-MTD active window；0–1 ps compression，1–2 ps release。对已捕获且位于 pulse active boundary 以下的 subsurface C，0–2 ps 解释为 **nominal/effective relaxation window**。所有时间均为 biased GS-NMD protocol time，不作为实验无偏物理时钟。
-
-FINAL 版会自动生成 phase-persistence 与 within-cycle onset-rate audit。RMSD-only 不等于“不物理”；relaxation-only 也不证明 barrier crossing 无 bias。
+随包 `examples/demo_output/` 是上面命令的结果：1 条案例、100 帧、每帧 421 个 C、42,100 行碳帧表，以及 10 张描述性图件，覆盖碳深度、渗入比例、局域几何组成、状态空间、壳层几何、深度景观、垂直运动、结构快照、表面参考和几何–深度映射。详见 `examples/README.md` 的说明与限制。
 
 ## 输出结构
 
-用户主要查看：
+- `RESULTS/results/` — 发布表格；
+- `RESULTS/audit/` — frozen scientific-reference 审计；
+- `RESULTS/figures/` — 主图、诊断图、source-data、图件清单和重绘脚本；
+- `RESULTS/paper_package/` — 论文分析包；
+- `RESULTS/STATUS.json` — 发布门状态。
 
-- `RESULTS/results/`：发布表格；
-- `RESULTS/audit/`：frozen scientific-reference audit；
-- `RESULTS/figures/`：publication main figures + diagnostic figures + source-data + manifests；
-- `RESULTS/paper_package/`：论文分析包；
-- `RESULTS/STATUS.json`：release gate 状态。
+大型中间数据位于 `RESULTS/.engine/`，用于续跑和完整归档。
 
-大型中间数据放在隐藏 `RESULTS/.engine/`，用于 resume、审计和 full archive，不需要手工编辑。
+## 适用范围与限制（1.0.0）
 
-## 重要原则
+- **Fe–C 校准。** 完整流程固定为 5 个 bcc Fe 晶面（100/110/111/211/310）× 6 重复；换金属、晶面或重复数需修改 `src/fecpath/project.py` 的 `SURFACES` / `REPLICATES`，并重新校准端点与阈值层。
+- **时间轴。** 若 XYZ comment 带时间则使用该时间，否则按 0.01 ps/帧处理。所有时间均为轨迹/协议时间，不是实验寿命或无偏速率常数。
+- **演示不是科学发布。** 1–29 条只生成描述性单案例图件，并明确标记 `scientific_release: false`。
+- **不含生产轨迹。** 仓库只包含代码、配置、参考结构、frozen 测试数据以及 `examples/` 下的一条 100 帧格式示例。
 
-- raw trajectory fresh rebuild，不把旧结果目录当输入 source of truth；
-- numerical science core 与 reporting 层分离；
-- 每张图附 source-data 与 manifest；
-- publication tree atomic replacement，避免 NFS 半成品；
-- historical gateway diagnostics 不进入 paper-facing taxonomy；
-- frozen-reference audit 失败时拒绝 publish；
-- 对未覆盖 motion 不强行分配 mechanism。
+## 验证状态
 
-## 验证状态（2026-12-03）
+随包 1.0.0 已在 30 条生产轨迹（5 晶面 × 6 重复，121.4 GB）上完整跑通：30/30 case、14/14 stage gate、`release_ready=true`、46/46 项 frozen-reference 审计通过；关键科学计数与 2026-09-14 生产运行完全一致。详见 `FINAL_VALIDATION_CN.md`。
 
-- `self-test`：Windows 11 / Python 3.13 与 Linux / Python 3.11 均 PASS。
-- `preflight`：生产 30 条轨迹（5 晶面 × 6 重复，121.4 GB）PASS。
-- frozen scientific-reference `audit`：对已发布的 FINAL R1 engine 表 PASS。
+## 引用
+
+见 `CITATION.cff`。归档发布注册 DOI 后会补充。
 
 ## 作者与贡献
 
 - **雷庭俞（Tingyu Lei）**：软件设计、实现、验证基础设施与发布工程。
-- **王珠倩（Zhuqian Wang）**：科学需求、验证设计与文档。
+- **王珠倩（Zhuqian Wang）**：论文撰写、科学需求与验证设计。
 - **温晓东（Xiaodong Wen）**：supervision、经费与科学讨论。
 - **刘星辰（Xingchen Liu）**：supervision、经费与科学讨论。
+
+## 许可
+
+Apache License 2.0，见 `LICENSE`。
+
+## 联系方式
+
+雷庭俞，leitingyu@sxicc.ac.cn
+中国科学院山西煤炭化学研究所 煤转化国家重点实验室，太原 030001

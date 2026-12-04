@@ -1,8 +1,8 @@
 {
-  "title": "FeC-Path: an audit-gated analysis engine for Fe-C carburization trajectories",
-  "description": "<p>FeC-Path converts raw XYZ trajectories from gas-solid nanoreactor molecular dynamics (GS-NMD) into validated state tables, coordination-path statistics, publication figures with source data, and a paper-ready package. It separates six descriptive layers (GS-NMD protocol context, local six-Fe-core geometry, rank-gap shell candidate, Fe-neighbor identity, carbon motion, endpoint confidence), enforces a frozen scientific-reference audit, and writes a release gate before any result is called final.</p><p>This release is version 1.0.0, relabeled from the internal FINAL R1 build (2.7.0-final, 2026-09-14). The numerical science core is unchanged.</p>",
+  "title": "FeC-Path: a reproducible post-processing engine for Fe-C molecular-dynamics trajectories",
+  "description": "<p>FeC-Path is a Python post-processing and analysis engine for Fe-C molecular-dynamics trajectories in XYZ format. It is independent of a specific MD engine or sampling protocol. It computes frame-level Fe-C descriptors, resolves interconversion events and aggregate statistics, and produces publication figures, source data, and a paper-ready package under frozen-reference and release-gate checks.</p><p>This release is version 1.0.0, relabeled from the internal FINAL R1 build (2.7.0-final, 2026-09-14). The numerical science core is unchanged.</p>",
   "upload_type": "software",
-  "publication_date": "2026-12-03",
+  "publication_date": "2026-12-04",
   "version": "1.0.0",
   "license": "Apache-2.0",
   "language": "eng",
@@ -28,8 +28,8 @@
     "Fe-C coordination",
     "iron carbide",
     "Fischer-Tropsch synthesis",
-    "gas-solid nanoreactor",
     "molecular dynamics",
+    "post-processing",
     "machine learning potential",
     "trajectory analysis",
     "reproducibility"

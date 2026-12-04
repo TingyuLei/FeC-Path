@@ -81,7 +81,7 @@ def create_output(project_root: Path, output: Path | None = None) -> Path:
             "project_root": str(project),
             "output_root": str(out),
             "created_utc": now_iso(),
-            "science_contract": "SCIENTIFIC_CONTRACT_CN.md",
+            "science_contract": "docs/SCIENTIFIC_CONTRACT_CN.md",
             "internal_workspace": ".engine",
         },
     )

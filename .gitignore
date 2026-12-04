@@ -7,6 +7,9 @@ paper_package/
 topology_cache.pkl
 *.pkl
 
+# ---- local release artifacts ----
+release/
+
 # ---- Python ----
 __pycache__/
 *.py[cod]

@@ -4,7 +4,7 @@
 
 - surface: Fe(111), replicate 01
 - 2115 atoms per frame, 100 frames, about 35 MB
-- source: the 6 ps GS-NMD production run used in the accompanying paper
+- source: the 6 ps production run used in the accompanying paper
 
 It is included so that a new user can inspect the expected XYZ layout and test file-level parsing without downloading the full 121 GB dataset.
 
@@ -35,12 +35,14 @@ This excerpt is **not** a scientifically valid input for the full workflow. The 
 ./fecpath analyze examples/raw_xyz --output examples/demo_output
 ```
 
-- `CASE_SUMMARY.csv`: one case, 100 frames, 2115 atoms, 1694 Fe, 421 C; depth p50 -0.549 Å, nearest Fe-C p50 1.912 Å.
-- `CARBON_FRAME_TABLE.csv`: 42,100 rows (100 frames x 421 C), no NaN/Inf.
+- `results/CASE_SUMMARY.csv`: one case, 100 frames, 2115 atoms, 1694 Fe, 421 C; depth p50 -0.549 Å, nearest Fe-C p50 1.912 Å.
+- `results/CARBON_FRAME_TABLE.csv`: 42,100 rows (100 frames x 421 C), no NaN/Inf.
+- `01_demo_descriptors/Fe111__rep01.h5`: per-frame descriptor store used to build the figures.
 - `DEMO_REPORT.json` and `STATUS.json`: explicitly mark `mode=partial_demo`, `scientific_release=false`.
-- `figures/`: four diagnostic PNGs.
+- `results/DEMO_FIGURE_INDEX.csv` and `figures/CAPTIONS.md`: map each demo figure to its full-workflow analog and list the demo limitation.
+- `figures/`: 10 descriptive figure pages — overview, carbon depth/penetration, local coordination landscape, state space, shell geometry, depth landscape, vertical motion, structural snapshots, surface reference, and geometry–depth mapping.
 
-The absolute paths inside `DEMO_REPORT.json` are preserved from the generating machine; the same files in this repository are under `examples/demo_output/`. This demo is a format and workflow check, not a scientific release.
+Path fields inside `DEMO_REPORT.json` are relative to `output_root`; the same files in this repository are under `examples/demo_output/`. This demo is a format and workflow check, not a scientific release.
 
 ## Full dataset
 
@@ -57,6 +59,6 @@ Production trajectories are not distributed in this repository. See the paper's 
 
 ## 中文说明：随包示例结果
 
-`demo_output/` 是用 `./fecpath analyze examples/raw_xyz --output examples/demo_output` 生成的结果，包含 1 条 case、100 帧、每帧 2115 原子（1694 Fe + 421 C）、4 张诊断图，以及 42,100 行的碳帧表。`STATUS.json` 明确标记 `mode=partial_demo`、`scientific_release=false`，不能当作 30 条生产数据的科学发布。
+`demo_output/` 是用 `./fecpath analyze examples/raw_xyz --output examples/demo_output` 生成的结果，包含 1 条 case、100 帧、每帧 2115 原子（1694 Fe + 421 C）、10 张描述性图件，以及 42,100 行的碳帧表（`results/CARBON_FRAME_TABLE.csv`）。`STATUS.json` 明确标记 `mode=partial_demo`、`scientific_release=false`，不能当作 30 条生产数据的科学发布。`results/DEMO_FIGURE_INDEX.csv` 与 `figures/CAPTIONS.md` 给出了每张图对应的完整流程图型和演示限制。
 
-`DEMO_REPORT.json` 中的绝对路径保留了生成机器的路径；仓库内对应文件位于 `examples/demo_output/`。
+`DEMO_REPORT.json` 中的路径相对于 `output_root`；仓库内对应文件位于 `examples/demo_output/`。

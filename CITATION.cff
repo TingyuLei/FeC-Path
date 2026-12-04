@@ -1,14 +1,23 @@
 cff-version: 1.2.0
 message: "If you use FeC-Path in your work, please cite this software release."
 type: software
-title: "FeC-Path: an audit-gated analysis engine for Fe-C carburization trajectories"
+title: "FeC-Path: a reproducible post-processing engine for Fe-C molecular-dynamics trajectories"
 abstract: >-
-  FeC-Path is a Python analysis engine that converts raw XYZ trajectories from
-  gas-solid nanoreactor molecular dynamics (GS-NMD) into validated, auditable
-  results, publication figures, and a paper package. It classifies local Fe-C
-  coordination environments, reconstructs coordination interconversion paths,
-  separates shell geometry from Fe-neighbor identity, and enforces frozen-
-  reference and release-gate checks before publication.
+  FeC-Path is a Python post-processing and analysis engine for Fe-C molecular-
+  dynamics trajectories in XYZ format. It is independent of a specific MD engine
+  or sampling protocol. It computes frame-level Fe-C descriptors, resolves
+  interconversion events and aggregate statistics, and produces publication
+  figures, source data, and a paper-ready package under frozen-reference and
+  release-gate checks.
+keywords:
+  - Fe-C coordination
+  - iron carbide
+  - Fischer-Tropsch synthesis
+  - molecular dynamics
+  - post-processing
+  - machine learning potential
+  - trajectory analysis
+  - reproducibility
 authors:
   - family-names: Lei
     given-names: Tingyu
@@ -23,15 +32,6 @@ authors:
     given-names: Xingchen
     affiliation: "State Key Laboratory of Coal Conversion, Institute of Coal Chemistry, Chinese Academy of Sciences, Taiyuan 030001, China"
 version: 1.0.0
-date-released: 2026-12-03
+date-released: 2026-12-04
 license: Apache-2.0
 repository-code: "https://gitee.com/TingyuLei/FeC_Path"
-keywords:
-  - Fe-C coordination
-  - iron carbide
-  - Fischer-Tropsch synthesis
-  - gas-solid nanoreactor
-  - molecular dynamics
-  - machine learning potential
-  - trajectory analysis
-  - reproducibility

@@ -7,11 +7,7 @@ import h5py
 import numpy as np
 import pandas as pd
 
-import matplotlib
-
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
-
+from .demo_figures import build_demo_figures
 from .project import existing_cases
 from .provenance import write_json
 from .raw.build import RAW_CONFIG
@@ -19,6 +15,7 @@ from .raw.descriptors import build_raw_descriptor
 from .raw.xyz import iter_xyz
 
 DEMO_DIRNAME = "01_demo_descriptors"
+MAX_FIGURE_FRAMES = 1000
 
 
 def _top_reference(first, n_fe: int) -> np.ndarray:
@@ -29,43 +26,27 @@ def _top_reference(first, n_fe: int) -> np.ndarray:
     return np.sort(fe[order[-count:]])
 
 
-def _surface_z_per_frame(path: Path, top_ids: np.ndarray, n_frames: int) -> np.ndarray:
+def _surface_profile(
+    path: Path,
+    top_ids: np.ndarray,
+    n_frames: int,
+    capture: set[int],
+) -> tuple[np.ndarray, list[dict[str, Any]]]:
     values: list[float] = []
+    snapshots: dict[int, dict[str, Any]] = {}
     for frame in iter_xyz(path):
-        values.append(float(np.median(frame.positions[top_ids, 2])))
+        surface_z = float(np.median(frame.positions[top_ids, 2]))
+        values.append(surface_z)
+        if frame.index in capture:
+            snapshots[frame.index] = {
+                "index": int(frame.index),
+                "symbols": frame.symbols.copy(),
+                "positions": frame.positions.copy(),
+                "surface_z": surface_z,
+            }
     if len(values) != n_frames:
         raise RuntimeError(f"frame count changed between descriptor and XYZ: {len(values)} vs {n_frames}")
-    return np.asarray(values, dtype=float)
-
-
-def _histogram(values: np.ndarray, path: Path, xlabel: str, title: str) -> None:
-    values = np.asarray(values, dtype=float)
-    values = values[np.isfinite(values)]
-    fig, ax = plt.subplots(figsize=(6.4, 4.2), dpi=150)
-    ax.hist(values, bins=80, color="#4C72B0", alpha=0.9)
-    ax.set_xlabel(xlabel)
-    ax.set_ylabel("count")
-    ax.set_title(title)
-    fig.tight_layout()
-    fig.savefig(path)
-    plt.close(fig)
-
-
-def _depth_profile(time_ps: np.ndarray, depth_a: np.ndarray, path: Path) -> None:
-    mean = depth_a.mean(axis=1)
-    low = np.percentile(depth_a, 10, axis=1)
-    high = np.percentile(depth_a, 90, axis=1)
-    fig, ax = plt.subplots(figsize=(6.4, 4.2), dpi=150)
-    ax.fill_between(time_ps, low, high, color="#4C72B0", alpha=0.25, label="10-90%")
-    ax.plot(time_ps, mean, color="#4C72B0", lw=1.6, label="mean")
-    ax.set_xlabel("relative time (ps)")
-    ax.set_ylabel("carbon depth below top Fe (A)")
-    ax.invert_yaxis()
-    ax.set_title("Carbon depth from the first-frame surface reference")
-    ax.legend(frameon=False)
-    fig.tight_layout()
-    fig.savefig(path)
-    plt.close(fig)
+    return np.asarray(values, dtype=float), [snapshots[i] for i in sorted(snapshots)]
 
 
 def run_demo(
@@ -93,10 +74,7 @@ def run_demo(
 
     summaries: list[dict[str, Any]] = []
     detail_frames: list[pd.DataFrame] = []
-    figure_paths: list[str] = []
-    all_distances: list[np.ndarray] = []
-    all_depths: list[np.ndarray] = []
-    all_scores: list[np.ndarray] = []
+    case_data: list[dict[str, Any]] = []
 
     for case in cases:
         surface = case["surface"]
@@ -127,13 +105,29 @@ def run_demo(
 
         first = next(iter_xyz(trajectory))
         top_ids = _top_reference(first, n_fe)
-        surface_z = _surface_z_per_frame(trajectory, top_ids, n_frames)
+        capture = {0, n_frames // 2, n_frames - 1}
+        surface_z, snapshots = _surface_profile(trajectory, top_ids, n_frames, capture)
 
         depth_a = surface_z[:, None] - carbon_xyz[:, :, 2]
         nearest_fe = distances[:, :, 0]
-        all_distances.append(distances.reshape(-1))
-        all_depths.append(depth_a.reshape(-1))
-        all_scores.append(scores.reshape(-1))
+        sixth_distance = distances[:, :, 5]
+        vertical_displacement = np.zeros_like(depth_a, dtype=float)
+        if n_frames > 1:
+            vertical_displacement[1:] = np.abs(np.diff(carbon_xyz[:, :, 2], axis=0))
+
+        valid = (
+            np.isfinite(scores)
+            & np.isfinite(margins)
+            & np.isfinite(sixth_distance)
+            & (margins >= 0.15)
+            & (sixth_distance <= 3.2)
+        )
+        composition = {
+            "o_like": int((valid & (scores < -0.15)).sum()),
+            "intermediate": int((valid & (np.abs(scores) <= 0.15)).sum()),
+            "tp_like": int((valid & (scores > 0.15)).sum()),
+            "unresolved": int((~valid).sum()),
+        }
 
         summary = {
             "surface": surface,
@@ -155,6 +149,8 @@ def run_demo(
             "geometry_signed_p05": float(np.percentile(scores, 5)),
             "geometry_signed_p50": float(np.percentile(scores, 50)),
             "geometry_signed_p95": float(np.percentile(scores, 95)),
+            "subsurface_fraction_mean": float((depth_a > 0.0).mean()),
+            "mobile_fraction_mean": float((vertical_displacement > 0.20).mean()),
         }
         summaries.append(summary)
 
@@ -177,6 +173,29 @@ def run_demo(
                 )
             )
 
+        stride = max(1, int(np.ceil(n_frames / MAX_FIGURE_FRAMES)))
+        case_data.append(
+            {
+                "surface": surface,
+                "replicate": replicate,
+                "n_frames": n_frames,
+                "n_atoms": n_atoms,
+                "n_fe": n_fe,
+                "n_c": n_c,
+                "time_ps": time_ps[::stride],
+                "depth_a": depth_a[::stride],
+                "nearest_fe": nearest_fe[::stride],
+                "sixth_distance": sixth_distance[::stride],
+                "scores": scores[::stride],
+                "distances": distances[::stride, :, :6],
+                "vertical_displacement": vertical_displacement[::stride],
+                "surface_z": surface_z[::stride],
+                "surface_fe_count": int(len(top_ids)),
+                "composition": composition,
+                "snapshots": snapshots if len(cases) == 1 else [],
+            }
+        )
+
     summary_table = pd.DataFrame(summaries).sort_values(["surface", "replicate"])
     summary_table.to_csv(out / "results" / "CASE_SUMMARY.csv", index=False)
 
@@ -187,34 +206,23 @@ def run_demo(
     if detail_table_written:
         pd.concat(detail_frames, ignore_index=True).to_csv(detail_table, index=False)
 
+    figure_paths: list[str] = []
+    figure_index_path: Path | None = None
+    captions_path: Path | None = None
     if make_figures:
-        distances_flat = np.concatenate(all_distances)
-        depths_flat = np.concatenate(all_depths)
-        scores_flat = np.concatenate(all_scores)
+        figure_paths, _ = build_demo_figures(case_data, out, single_case=len(cases) == 1)
+        figure_index_path = out / "results" / "DEMO_FIGURE_INDEX.csv"
+        captions_path = out / "figures" / "CAPTIONS.md"
 
-        p = out / "figures" / "nearest_fe_distance_hist.png"
-        _histogram(distances_flat, p, "Fe-C distance (A)", "Nearest Fe-C distance distribution")
-        figure_paths.append(str(p))
-
-        p = out / "figures" / "carbon_depth_hist.png"
-        _histogram(depths_flat, p, "depth below top Fe (A)", "Carbon depth distribution")
-        figure_paths.append(str(p))
-
-        p = out / "figures" / "geometry_score_hist.png"
-        _histogram(scores_flat, p, "geometry signed score", "Local geometry score distribution")
-        figure_paths.append(str(p))
-
-        if len(cases) == 1:
-            p = out / "figures" / "depth_profile.png"
-            _depth_profile(time_ps, depth_a, p)
-            figure_paths.append(str(p))
+    def rel(path: Path | str) -> str:
+        return str(Path(path).resolve().relative_to(out))
 
     report = {
         "mode": "partial_demo",
         "scientific_release": False,
         "release_gate": "DEMO_ONLY_NOT_A_SCIENTIFIC_RELEASE",
-        "project_root": str(project),
         "output_root": str(out),
+        "paths_relative_to_output_root": True,
         "expected_cases": 30,
         "n_cases": len(cases),
         "cases": [
@@ -226,19 +234,25 @@ def run_demo(
         "time_axis": (
             "relative to the first frame of each input; the XYZ comment carries no absolute time"
         ),
+        "composition_rule": (
+            "descriptive score bins only: O-like signed < -0.15, TP-like signed > 0.15, "
+            "intermediate otherwise, unresolved when margin < 0.15 or sixth-neighbor > 3.2 A; "
+            "the full workflow uses topology-confirmed O/TP/non-O/TP taxonomy"
+        ),
         "outputs": {
-            "case_summary": str(out / "results" / "CASE_SUMMARY.csv"),
-            "carbon_frame_table": (
-                str(detail_table) if detail_table_written else None
-            ),
-            "descriptors": str(descriptor_dir),
-            "figures": figure_paths,
+            "case_summary": rel(out / "results" / "CASE_SUMMARY.csv"),
+            "carbon_frame_table": rel(detail_table) if detail_table_written else None,
+            "descriptors": rel(descriptor_dir),
+            "figures": [rel(p) for p in figure_paths],
+            "figure_index": rel(figure_index_path) if figure_index_path else None,
+            "captions": rel(captions_path) if captions_path else None,
         },
         "limitations": [
             "This is a descriptive per-case demo, not the 30-case scientific release.",
-            "No endpoint calibration, event detection, cross-case statistics, or paper package is produced.",
+            "No endpoint calibration, event detection, cross-case statistics, Fe-neighbor identity assignment, or paper package is produced.",
             "Time is relative to the excerpt start, not the absolute production time.",
             "Depth uses a top-Fe reference selected at the first frame of this input; it is not the production fixed reference.",
+            "Geometry composition uses descriptive score bins and is not the topology-confirmed publication taxonomy.",
         ],
     }
     write_json(out / "DEMO_REPORT.json", report)

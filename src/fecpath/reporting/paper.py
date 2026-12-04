@@ -88,14 +88,14 @@ def build_paper_package(
         if p.is_file():
             shutil.copy2(p, root / "manifests" / p.name)
 
-    contract = package / "SCIENTIFIC_CONTRACT_CN.md"
+    contract = package / "docs" / "SCIENTIFIC_CONTRACT_CN.md"
     if contract.is_file():
         shutil.copy2(contract, root / "methods" / "Scientific_contract_CN.md")
     for src_name, dst_name in [
         ("PUBLICATION_TERMINOLOGY_CN.md", "Publication_terminology_CN.md"),
         ("GSNMD_PHASE_AUDIT_CN.md", "GSNMD_phase_audit_CN.md"),
     ]:
-        src = package / src_name
+        src = package / "docs" / src_name
         if src.is_file():
             shutil.copy2(src, root / "methods" / dst_name)
 

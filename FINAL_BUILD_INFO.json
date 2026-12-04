@@ -4,7 +4,7 @@
   "distribution_name": "FeC-Path_1.0.0",
   "public_release": {
     "version": "1.0.0",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "relabeled_from": "2.7.0-final / FINAL R1 2026-09-14",
     "scope": "version strings, packaging metadata, and public documentation; core/ and raw/ science layer unchanged"
   },
@@ -15,7 +15,7 @@
     "raw_python_files_byte_identical": 8
   },
   "final_additions": [
-    "GS-NMD phase/persistence audit",
+    "optional GS-NMD phase/persistence audit for GS-NMD inputs",
     "6-ps within-cycle exposure-normalized onset audit",
     "publication terminology mapping for non-O/TP Fe-C coordination environments",
     "clean results/figures/paper_package publication layer",

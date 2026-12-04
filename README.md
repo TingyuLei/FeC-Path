@@ -2,7 +2,7 @@
 
 Repository: <https://gitee.com/TingyuLei/FeC_Path>
 
-FeC-Path is a reproducible post-processing and analysis engine for Fe–C molecular-dynamics trajectories in XYZ format. It is not tied to a specific MD engine or sampling protocol. The shipped calibration was built and validated on gas–solid nanoreactor MD (GS-NMD) trajectories, but the parser and analysis layers accept any trajectory that follows the same XYZ layout and consistent atom order.
+FeC-Path is a general post-processing and analysis engine for Fe–C molecular-dynamics trajectories in XYZ format. The shipped calibration and validation were obtained on gas–solid nanoreactor MD (GS-NMD) trajectories.
 
 ## Features
 

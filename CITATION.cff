@@ -3,9 +3,9 @@ message: "If you use FeC-Path in your work, please cite this software release."
 type: software
 title: "FeC-Path: a reproducible post-processing engine for Fe-C molecular-dynamics trajectories"
 abstract: >-
-  FeC-Path is a Python post-processing and analysis engine for Fe-C molecular-
-  dynamics trajectories in XYZ format. It is independent of a specific MD engine
-  or sampling protocol. It computes frame-level Fe-C descriptors, resolves
+  FeC-Path is a general post-processing and analysis engine for Fe-C molecular-
+  dynamics trajectories in XYZ format. The shipped calibration was validated on
+  GS-NMD trajectories. It computes frame-level Fe-C descriptors, resolves
   interconversion events and aggregate statistics, and produces publication
   figures, source data, and a paper-ready package under frozen-reference and
   release-gate checks.

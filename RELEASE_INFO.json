@@ -25,25 +25,5 @@
     "reference": "frozen scientific reference used by the release gate; 46/46 checks passed",
     "not_included": "output of the 30-case production run is not part of this package; run the full workflow to regenerate it"
   },
-  "features": [
-    "XYZ frames with species, positions, lattice, PBC, and optional extra columns",
-    "frame-level Fe-C descriptors: depth, local coordination, shell geometry, carbon motion, and endpoint confidence",
-    "interconversion events and aggregate statistics against a frozen scientific reference",
-    "publication figures, source data, manifests, and a paper-ready package",
-    "data-only descriptive demo for 1-29 cases; full workflow for 30 cases"
-  ],
-  "publication_terminology": {
-    "state_labels": {
-      "O": "O-type",
-      "TP": "TP-type",
-      "OTHER": "Non-O/TP type",
-      "UNRESOLVED": "Other"
-    },
-    "major_subtypes": [
-      "Distorted TP-like",
-      "O-TP intermediate",
-      "Other non-ideal"
-    ]
-  },
   "release_rule": "STATUS.json release_ready=true required"
 }

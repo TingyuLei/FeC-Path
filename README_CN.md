@@ -122,10 +122,6 @@ raw_xyz/
 - **演示不是科学发布。** 1–29 条只输出描述性单案例表格，不绘图，并明确标记 `scientific_release: false`。
 - **不含生产轨迹。** 仓库只包含代码、配置、参考结构、frozen 测试数据以及 `examples/` 下的一条 100 帧格式示例。
 
-## 验证状态
-
-随包 1.0.0 已在 30 条生产轨迹（5 晶面 × 6 重复，121.4 GB）上完整跑通：30/30 case、14/14 stage gate、`release_ready=true`、46/46 项 frozen-reference 审计通过；关键科学计数与生产参考完全一致。详见 `VALIDATION_CN.md`。
-
 ## 引用
 
 见 `CITATION.cff`。

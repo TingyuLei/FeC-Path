@@ -102,7 +102,7 @@ def build_paper_package(
     methods = {
         "Methods_kinetics.md": """# Carburization kinetics
 
-Facet-dependent carburization kinetics are calculated independently of the mechanism classification. Public outputs include first-passage summaries, RMST, penetration time series, depth distributions, pairwise facet tests, and depth-threshold sensitivity. Protocol time is the biased GS-NMD protocol time and is not relabeled as experimental real time.
+Facet-dependent carburization kinetics are calculated independently of the mechanism classification. Public outputs include first-passage summaries, RMST, penetration time series, depth distributions, pairwise facet tests, and depth-threshold sensitivity. Protocol time is the biased GS-NMD protocol time and is not interpreted as experimental real time.
 """,
         "Methods_endpoints.md": """# Endpoint structural classification and confidence
 

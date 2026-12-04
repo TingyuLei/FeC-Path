@@ -101,7 +101,7 @@ Alternative file names accepted by `init` are listed in `_trajectory_candidates(
 ./fecpath analyze examples/raw_xyz --output examples/demo_output
 ```
 
-The packaged `examples/demo_output/` contains the result of this command: one case, 100 frames, 421 carbons per frame, a 42,100-row carbon-frame table, and a per-frame descriptor store. The demo is tabular only. `examples/reference_figures/` contains the original 30-case figures (6 main, 6 baseline, 8 mechanism diagnostics) as static references, together with their source tables, captions, manifests, and replot scripts. See `examples/README.md` for details and caveats.
+The packaged `examples/demo_output/` contains the result of this command: one case, 100 frames, 421 carbons per frame, a 42,100-row carbon-frame table, and a per-frame descriptor store. The demo is tabular only. `examples/reference_figures/` contains the original 30-case figures (6 main, 6 baseline, 8 mechanism diagnostics) as static references, together with their source tables, captions, manifests, and replot scripts. `examples/manuscript_2026-11-18_source_data/` contains the figure-centric source tables for the 2026-11-18 manuscript (Figure 1–9 panel map, software-derived tables, external-panel boundary, and consistency audit); it is separate from the historical 2026-09-15 reference figures. See `examples/README.md` for details and caveats.
 
 ## Outputs
 

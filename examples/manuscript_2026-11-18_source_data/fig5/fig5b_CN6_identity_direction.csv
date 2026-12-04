@@ -1,0 +1,7 @@
+direction,identity_family,publication_identity,event_count,fraction_within_direction_gateway
+O_to_TP,SAME_CORE_REORIENTATION,Core reorient,200,0.9345794392523364
+O_to_TP,FE_EXCHANGE,Fe exchange,13,0.06074766355140187
+O_to_TP,MULTI_EXCHANGE,Multi exchange,1,0.004672897196261682
+TP_to_O,FE_EXCHANGE,Fe exchange,156,0.5886792452830188
+TP_to_O,SAME_CORE_REORIENTATION,Core reorient,108,0.4075471698113208
+TP_to_O,MULTI_EXCHANGE,Multi exchange,1,0.0037735849056603774

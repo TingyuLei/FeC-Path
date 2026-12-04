@@ -1,0 +1,19 @@
+figure_panel,figure_part,source_table,coverage,producer,status
+Fig1a,GS-NMD pulse / RMSD-MTD / relaxation protocol schematic,,"schematic, no numeric data",external/illustration,not included
+Fig2a,"Fe(100) snapshots at 2, 50, 100 ps",,OVITO/AMS visualization of raw trajectory,external/visual,no table
+Fig2f,DFT layer 2->3 penetration barrier,,DFT,external,not included
+Fig3a,continuous carbon trajectories,,OVITO trajectory rendering,external/visual,no table
+Fig3b,octahedral interstitial hopping,,schematic/visualization,external/visual,no table
+Fig6a,XPS reference spectrum,,adapted experimental XPS,external,not included
+Fig6b,Q4 distribution Fe(110),,pyscal Q4 per Methods 4.3.2; FeC-Path does not emit q4,external,not included
+Fig6c,Q4 distribution Fe(100),,pyscal Q4 per Methods 4.3.2; FeC-Path does not emit q4,external,not included
+Fig6d,O to TP structural snapshots,,OVITO/AMS visualization,external/visual,no table
+Fig7a,Fe(310) reverse path snapshots,,OVITO/AMS visualization,external/visual,no table
+Fig7b,Fe(310) forward path snapshots,,OVITO/AMS visualization,external/visual,no table
+Fig7c,Q4 evolution Fe(310),,pyscal Q4 per Methods 4.3.2; FeC-Path does not emit q4,external,not included
+Fig8a,DFT energy profile,,DFT,external,not included
+Fig8b,charge density difference,,DFT,external,not included
+Fig8c,Bader charge,,DFT,external,not included
+Fig9a,COHP,,DFT/LOBSTER,external,not included
+Fig9b,ICOHP,,DFT/LOBSTER,external,not included
+TOC,table of contents graphic,,schematic,external/illustration,not included

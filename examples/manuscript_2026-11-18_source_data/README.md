@@ -1,0 +1,156 @@
+# Source data for the 2026-11-18 manuscript
+
+This directory is the figure-centric source-data bundle for the manuscript
+*Dynamic Carburization of Iron Catalysts through a Multidimensional Fe–C
+Coordination Network as Revealed by Gas-Solid Nanoreactor Simulations*
+(manuscript file `修改-2026.11.18-lty.docx`; SI file
+`SI-修改2026.11.18-lty.docx`).
+
+It is not a replacement for the FeC-Path 1.0.0 software package. The software
+package is released separately; this directory contains the tables behind the
+software-derived figure panels, so that each plotted number can be traced back
+to a tabular value.
+
+## Underlying run set
+
+- 5 facets: Fe(100), Fe(110), Fe(111), Fe(211), Fe(310)
+- 6 independent replicates per facet
+- 100 ps GS-NMD protocol time, 800 K, 0.5 fs timestep
+- 10,001 stored frames per trajectory (0.01 ps output spacing)
+- 30 full runs, 121.4 GB raw trajectories
+- Full-verification output: 30/30 cases, 14/14 stages, 46/46 frozen references,
+  `release_ready=true`
+- Subsurface carbon frames in the population table: 28,685,512
+
+## How to read the directory
+
+- `fig2/` — Figure 2 source tables
+- `fig4/` — Figure 4 source tables
+- `fig5/` — Figure 5 source tables
+- `FIGURE_SOURCE_MAP.csv` — every Figure 1–9 panel, the table that supports it,
+  the producer (FeC-Path, external, or no numeric table), and the verification
+  status
+- `EXTERNAL_PANELS.csv` — panels that are explicitly outside the FeC-Path
+  source-data scope
+- `PAPER_CONSISTENCY_AUDIT.md` — point-by-point comparison against the
+  manuscript text and captions, including values that need correction
+- `SHA256SUMS.txt` — file-level checksums
+
+All CSVs are UTF-8 with a header row. `.csv.gz` files are gzip-compressed CSV
+and can be read directly by pandas, R, or `zcat`.
+
+## Figure-by-figure notes
+
+### Figure 2
+
+- `fig2b_Fe110_carbon_count_depth_time.csv` — Fe(110) depth-time carbon
+  histogram, 501 time points × 56 depth bins. `local_carbon_count` is the
+  depth-bin count integrated over the whole surface cell and all six
+  replicates. The manuscript heatmap uses a local three-dimensional carbon
+  count for its colour bar (1–95), so the spatial pattern and time evolution
+  are reproduced, but the absolute colour scale is not identical. The
+  per-replicate table is provided as
+  `fig2b_Fe110_by_replicate.csv.gz`.
+- `fig2c_subsurface_fraction.csv` — subsurface carbon fraction at the
+  0.5-layer threshold, with replicate mean and 95% CI. Exact match to the
+  plotted curves.
+- `fig2d_depth_probability_100ps.csv` — depth probability at 100 ps,
+  normalized per facet. Exact match; Fe(110) peak is 0.2600 at −0.875 layers.
+- `fig2e_rmst.csv` — primary RMST values. Exact match.
+
+### Figure 4
+
+- `fig4b_endpoint_calibration.csv.gz` — all 790,652 endpoint runs, including
+  the 6,307 rejected runs. `accepted_stable_endpoint_run = True` selects the
+  784,345 runs used in the manuscript scatter. Counts by family:
+  O 109,117; TP 11,420; non-O/TP 663,808.
+- `fig4c_state_population.csv` — O / TP / non-O/TP / unresolved population
+  over 28,685,512 subsurface carbon frames.
+- `fig4c_non_otp_subtypes.csv` — the three non-O/TP subtypes.
+- `fig4c_non_otp_reason_detail.csv` — the six reason-level counts behind the
+  subtype collapse.
+- `fig4d_event_network.csv` — eight directed adjacent-pair edges; counts sum
+  to 105,331. `fig4d_pair_group_summary.csv` collapses them to the five
+  publication groups.
+
+### Figure 5
+
+- `fig5a_gateway_aggregate.csv` — the values actually plotted in Figure 5a
+  (CN5 16.64%, CN6 21.08%, CN7 49.52%; n = 2,272). These are aggregate
+  values; both axes use the same aggregate proportion, which is why the
+  points lie on the diagonal.
+- `fig5a_gateway_by_direction.csv` — the directional audit table. Forward
+  O→TP: CN5 186/1017 = 18.29%, CN6 214/1017 = 21.04%, CN7 497/1017 = 48.87%;
+  reverse TP→O: CN5 192/1255 = 15.30%, CN6 265/1255 = 21.12%, CN7
+  628/1255 = 50.04%. The remainder is `NO_PATH_FRAMES` (11.31% forward,
+  11.95% reverse) and `NO_CLEAR` (0.49%, 1.59%).
+- `fig5b_gateway_identity_by_direction.csv` — CN5/CN6/CN7 identity families
+  separately for O→TP and TP→O; the three per-gateway CSVs are convenience
+  extracts.
+- `fig5c_TP_CN7_geometry.csv` — the TP-CN7 shell-physicality row
+  (n = 448,954): d5 = 2.2271 Å, d6 = 2.3357 Å, d7 = 2.4629 Å,
+  d8 = 2.9627 Å; ≤2.8 Å fraction = 98.5116%.
+- `fig5c_CN7_all_states_diagnostic.csv` — all-CN7 composition by state, plus
+  the identified-CN7 and all-CN7 weighted rows. This table exists to make the
+  TP-CN7 versus all-CN7 distinction explicit, not to replace the plotted
+  panel.
+- `fig5c_TP_CN7_log_gaps.csv` — the plotted log gaps. The 5th–7th values are
+  software table values; the 8th value (0.199) is a manuscript figure
+  annotation, because the aggregate table stops at g7.
+- `fig5d_TP_CN7_persistence.csv` — TP-CN7 persistence: median 0.01 ps,
+  p90 0.04 ps, p99 0.17 ps, max 1.97 ps, n = 188,753.
+- `fig5d_CN7_all_states_diagnostic.csv` — per-state CN7 persistence; the
+  largest CN7 lifetime is 2.18 ps in the non-O/TP state.
+- `fig5e_lambda_medians.csv.gz` — global and per-facet λ medians for O,
+  intermediate band, distorted TP-like, and TP. These are the bar values in
+  Figure 5e.
+- `fig5e_lambda_case_medians.csv.gz` — the 30 per-case λ medians behind the
+  global/facet summaries.
+
+## What is not in this bundle
+
+The following panels are not FeC-Path outputs and are not represented here as
+software source data:
+
+- Figure 2f — DFT barrier.
+- Figure 6a — adapted experimental XPS.
+- Figure 6b, 6c, 7c — Q4 distributions/evolution. The manuscript Methods
+  attributes Q4 to pyscal; FeC-Path's `requirements.txt` does not include
+  pyscal and its `raw/descriptors.py` does not emit q4. There is no
+  FeC-Path q4 table to upload.
+- Figure 6d, 7a, 7b — OVITO/AMS structural snapshots.
+- Figure 8 and Figure 9 — DFT/CDD/Bader/COHP data.
+- Figure 1a, 2a, 3a, 3b — schematic or visualization panels with no numeric
+  table.
+
+The 121.4 GB raw trajectories are not included in this directory. They are
+the input data, not source tables for the figure panels.
+
+## Minimum corrections before the manuscript can claim full Figure 1–9 reproducibility
+
+1. Figure 5c and 5d are TP-CN7 panels, but the text says "all identified CN7".
+   Either change the text/caption to TP-CN7, or redraw with all CN7. For all
+   identified CN7 (O + non-O/TP + TP, excluding unresolved), the weighted
+   d7 is 2.6284 Å, the ≤2.8 Å fraction is 81.22%, and the maximum lifetime is
+   2.18 ps; the manuscript currently reports 2.46 Å, 98.5%, and 1.97 ps.
+2. Figure 5a uses aggregate proportions on both axes. The caption describes
+   forward/reverse symmetry, but the plotted coordinates are not the
+   directional values. Either label the axes as aggregate proportions, or
+   replot with the directional table.
+3. Figure 5e is a bar chart of median λ values, but the caption says
+   "distributions". Change the caption, or add the per-frame distributions.
+4. Figure 4d writes 94.68% for the resolved O↔non-O/TP + non-O/TP↔TP
+   fraction; the exact value is 99,737 / 105,331 = 94.6891%.
+5. Figure 5c's eighth log gap (0.199) is not emitted by the aggregate software
+   table. If it must be reproducible, add a per-frame ninth-neighbour
+   calculation or remove the bar.
+6. Q4 panels (6b, 6c, 7c) need a separate pyscal-derived source table and a
+   clear Methods statement; FeC-Path alone cannot reproduce them.
+7. The manuscript currently has no Code Availability or Data Availability
+   statement and does not mention FeC-Path in Methods. The software release
+   and this source-data bundle should be cited there.
+
+## Recommended citation
+
+FeC-Path 1.0.0, manuscript source data for the 2026-11-18 Fe–C coordination
+network paper, Gitee release `v1.0.0`.

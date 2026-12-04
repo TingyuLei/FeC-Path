@@ -1,0 +1,33 @@
+figure_panel,figure_part,source_table,coverage,producer,status
+Fig1a,GS-NMD pulse / RMSD-MTD / relaxation protocol schematic,,"schematic, no numeric data",external/illustration,not included
+Fig1b,five-layer Fe-C path analysis framework,,conceptual workflow; no numeric table,software concept,no numeric table
+Fig2a,"Fe(100) snapshots at 2, 50, 100 ps",,OVITO/AMS visualization of raw trajectory,external/visual,no table
+Fig2b,Fe(110) carbon count depth-time heatmap,fig2/fig2b_Fe110_carbon_count_depth_time.csv; fig2/fig2bd_depth_time_all_facets.csv.gz; fig2/fig2b_Fe110_by_replicate.csv.gz,501 time points x 56 depth bins x 6 replicates,software,depth-time histogram exact; manuscript colorbar uses a local 3D count (absolute scale differs)
+Fig2c,subsurface carbon fraction vs time,fig2/fig2c_subsurface_fraction.csv,5 facets; 6 replicates; 0.5-layer threshold,software,exact
+Fig2d,depth probability at 100 ps,fig2/fig2d_depth_probability_100ps.csv,100 ps snapshot; normalized count per facet,software,exact; Fe110 peak 0.2600
+Fig2e,RMST by facet,fig2/fig2e_rmst.csv,primary_rmst_ps; 6 replicates,software,exact
+Fig2f,DFT layer 2->3 penetration barrier,,DFT,external,not included
+Fig3a,continuous carbon trajectories,,OVITO trajectory rendering,external/visual,no table
+Fig3b,octahedral interstitial hopping,,schematic/visualization,external/visual,no table
+Fig4a,topology classification decision tree,,conceptual protocol; no numeric table,conceptual,no numeric table
+Fig4b,endpoint calibration scatter q4 vs template margin,fig4/fig4b_endpoint_calibration.csv.gz; fig4/fig4b_endpoint_counts.csv,"790,652 endpoint runs; 784,345 accepted",software,exact
+Fig4c,population landscape and non-O/TP composition,fig4/fig4c_state_population.csv; fig4/fig4c_non_otp_subtypes.csv; fig4/fig4c_non_otp_reason_detail.csv,"28,685,512 subsurface carbon frames",software,exact
+Fig4d,adjacent-pair transition network,fig4/fig4d_event_network.csv; fig4/fig4d_pair_group_summary.csv,"105,331 resolved adjacent pairs",software,"counts exact; paper writes 94.68%, exact 99,737/105,331 = 94.6891%"
+Fig5a,CN5/CN6/CN7 gateway proportions,fig5/fig5a_gateway_aggregate.csv; fig5/fig5a_gateway_by_direction.csv,plotted coordinates are aggregate values; directional table adds NO_CLEAR/NO_PATH,software,aggregate exact; plotted axes are not directional
+Fig5b,gateway identity by direction,fig5/fig5b_gateway_identity_by_direction.csv; fig5/fig5b_CN5_identity_direction.csv; fig5/fig5b_CN6_identity_direction.csv; fig5/fig5b_CN7_identity_direction.csv,CN5/CN6/CN7; O->TP and TP->O,software,exact
+Fig5c,CN7 shell geometry and log gaps,fig5/fig5c_TP_CN7_geometry.csv; fig5/fig5c_TP_CN7_log_gaps.csv; fig5/fig5c_CN7_all_states_diagnostic.csv,"plotted panel is TP-CN7 (n=448,954); all-CN7 diagnostic included",software,"TP-CN7 exact; paper says all CN7; g8=0.199 is figure annotation, aggregate table stops at g7"
+Fig5d,CN7 persistence quantiles,fig5/fig5d_TP_CN7_persistence.csv; fig5/fig5d_CN7_all_states_diagnostic.csv,plotted panel is TP-CN7; all-CN7 diagnostic included,software,TP-CN7 exact; paper says all CN7
+Fig5e,lambda O-TP medians by class and facet,fig5/fig5e_lambda_medians.csv.gz; fig5/fig5e_lambda_case_medians.csv.gz,case medians of frame-level lambda medians,software,"bar values exact; caption says distributions, plot is medians"
+Fig6a,XPS reference spectrum,,adapted experimental XPS,external,not included
+Fig6b,Q4 distribution Fe(110),,pyscal Q4 per Methods 4.3.2; FeC-Path does not emit q4,external,not included
+Fig6c,Q4 distribution Fe(100),,pyscal Q4 per Methods 4.3.2; FeC-Path does not emit q4,external,not included
+Fig6d,O to TP structural snapshots,,OVITO/AMS visualization,external/visual,no table
+Fig7a,Fe(310) reverse path snapshots,,OVITO/AMS visualization,external/visual,no table
+Fig7b,Fe(310) forward path snapshots,,OVITO/AMS visualization,external/visual,no table
+Fig7c,Q4 evolution Fe(310),,pyscal Q4 per Methods 4.3.2; FeC-Path does not emit q4,external,not included
+Fig8a,DFT energy profile,,DFT,external,not included
+Fig8b,charge density difference,,DFT,external,not included
+Fig8c,Bader charge,,DFT,external,not included
+Fig9a,COHP,,DFT/LOBSTER,external,not included
+Fig9b,ICOHP,,DFT/LOBSTER,external,not included
+TOC,table of contents graphic,,schematic,external/illustration,not included

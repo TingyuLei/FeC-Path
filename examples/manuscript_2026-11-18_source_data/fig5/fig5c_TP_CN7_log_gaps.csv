@@ -1,0 +1,5 @@
+neighbor_index,log_gap,source
+5,0.04758091018684842,software aggregate table g5_mean
+6,0.05298923020737823,software aggregate table g6_mean
+7,0.18391512558095377,software aggregate table g7_mean
+8,0.199,manuscript figure annotation; aggregate table stops at g7; not software-emitted

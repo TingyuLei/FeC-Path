@@ -1,0 +1,5 @@
+direction,identity_family,publication_identity,event_count,fraction_within_direction_gateway
+O_to_TP,FE_LOSS,Fe loss,180,0.967741935483871
+O_to_TP,MULTI_EXCHANGE,Multi exchange,6,0.03225806451612903
+TP_to_O,FE_LOSS,Fe loss,127,0.6614583333333334
+TP_to_O,MULTI_EXCHANGE,Multi exchange,65,0.3385416666666667

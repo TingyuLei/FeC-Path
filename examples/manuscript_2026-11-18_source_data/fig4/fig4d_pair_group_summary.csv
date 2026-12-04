@@ -1,0 +1,6 @@
+pair_group,event_count,fraction_of_all_adjacent_pairs
+O <-> non-O/TP,86713,0.8232429199381
+non-O/TP <-> TP,13024,0.12364830866506536
+O <-> TP,2272,0.02157009807179273
+O <-> O,552,0.0052406224188510505
+non-O/TP <-> non-O/TP,2770,0.02629805090619096

@@ -1,0 +1,14 @@
+{
+  "figure_id": "Baseline_E1_endpoint_population",
+  "category": "baseline",
+  "software_version": "2.7.0-final",
+  "format": "png",
+  "png_file": "Baseline_E1_endpoint_population.png",
+  "png_sha256": "ced2fcaeb31b3cf45041b0528ab94f51157524f27815031b0da052880083e261",
+  "png_size_bytes": 1218962,
+  "source_tables": [
+    "source_tables/E1_endpoint_population.csv"
+  ],
+  "caption": "Residence-stable O, TP, and resolved non-O/TP endpoint populations. Endpoint populations are independent from shell CN and Fe identity.",
+  "plot_notes": "Three aligned panels for O, TP, and resolved non-O/TP endpoint populations."
+}

@@ -1,0 +1,14 @@
+{
+  "figure_id": "Fig1_state_space",
+  "category": "mechanism",
+  "software_version": "2.7.0-final",
+  "format": "png",
+  "png_file": "Fig1_state_space.png",
+  "png_sha256": "78b320c19dae267dae5e82341a0c581fa6e775388e94bfc1172bc987afcb2b43",
+  "png_size_bytes": 276908,
+  "source_tables": [
+    "source_tables/Fig1_state_space.csv"
+  ],
+  "caption": "Frame-level O, TP, Non-O/TP (internal label OTHER), and UNRESOLVED populations. This is not residence-stable occupancy.",
+  "plot_notes": "Single-panel bar chart of frame-level structural-state composition."
+}

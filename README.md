@@ -62,7 +62,7 @@ A Windows wrapper is included:
 `analyze` counts the input cases first:
 
 - **30 complete cases** → the full scientific workflow, identical to `run`.
-- **1–29 cases** → a descriptive partial demo: per-case descriptors, `CASE_SUMMARY.csv`, `CARBON_FRAME_TABLE.csv`, up to 10 figure pages, `DEMO_FIGURE_INDEX.csv`, `DEMO_REPORT.json`, and `STATUS.json`. The demo is marked `scientific_release: false`; it does not perform calibration, event detection, cross-case statistics, Fe-neighbor identity assignment, or paper packaging.
+- **1–29 cases** → a descriptive, data-only partial demo: per-case descriptors, `CASE_SUMMARY.csv`, `CARBON_FRAME_TABLE.csv`, `DEMO_REPORT.json`, and `STATUS.json`. The demo is marked `scientific_release: false`; it does not perform calibration, event detection, cross-case statistics, Fe-neighbor identity assignment, paper packaging, or figure generation.
 
 On Windows:
 
@@ -101,7 +101,7 @@ Alternative file names accepted by `init` are listed in `_trajectory_candidates(
 ./fecpath analyze examples/raw_xyz --output examples/demo_output
 ```
 
-The packaged `examples/demo_output/` contains the result of this command: one case, 100 frames, 421 carbons per frame, a 42,100-row carbon-frame table, and 10 descriptive figures covering carbon depth, penetration, local geometry composition, state space, shell geometry, depth landscape, vertical motion, structural snapshots, surface reference, and geometry–depth mapping. See `examples/README.md` for details and caveats.
+The packaged `examples/demo_output/` contains the result of this command: one case, 100 frames, 421 carbons per frame, a 42,100-row carbon-frame table, and a per-frame descriptor store. The demo is tabular only. `examples/reference_figures/` contains the original 30-case figures (6 main, 6 baseline, 8 mechanism diagnostics) as static references, together with their source tables, captions, manifests, and replot scripts. See `examples/README.md` for details and caveats.
 
 ## Outputs
 
@@ -117,7 +117,7 @@ Large intermediates are kept under `RESULTS/.engine/` for resume and full-archiv
 
 - **Fe–C calibration.** The released full workflow is configured for the five bcc Fe surfaces (100, 110, 111, 211, 310) with six replicates each. Another metal, facet set, or replicate count requires editing `SURFACES` and `REPLICATES` in `src/fecpath/project.py` and recalibrating the endpoint/threshold layer.
 - **Time axis.** Times come from the XYZ comment when available; otherwise the parser uses 0.01 ps per frame. They are trajectory/protocol times, not experimental lifetimes or unbiased rate constants.
-- **Demo is not a scientific release.** A 1–29-case run produces descriptive per-case figures only and is explicitly marked `scientific_release: false`.
+- **Demo is not a scientific release.** A 1–29-case run produces descriptive per-case tables only and is explicitly marked `scientific_release: false`; it does not generate figures.
 - **No production trajectories included.** The repository ships code, configs, reference structures, frozen test fixtures, and a 100-frame format excerpt under `examples/`.
 
 ## Validation status

@@ -62,7 +62,7 @@ python -m fecpath.cli run PROJECT --output RESULTS --workers 8
 `analyze` 会先数输入轨迹：
 
 - **30 条完整轨迹** → 完整科学流程，与 `run` 相同。
-- **1–29 条** → 描述性部分演示：逐条 descriptor、`CASE_SUMMARY.csv`、`CARBON_FRAME_TABLE.csv`、最多 10 张图、`DEMO_FIGURE_INDEX.csv`、`DEMO_REPORT.json` 和 `STATUS.json`。演示明确标记 `scientific_release: false`，不做校准、事件识别、跨样本统计、Fe 邻居身份判定或论文打包。
+- **1–29 条** → 描述性纯数据演示：逐条 descriptor、`CASE_SUMMARY.csv`、`CARBON_FRAME_TABLE.csv`、`DEMO_REPORT.json` 和 `STATUS.json`。演示明确标记 `scientific_release: false`，不做校准、事件识别、跨样本统计、Fe 邻居身份判定、论文打包或绘图。
 
 Windows：
 
@@ -101,7 +101,7 @@ raw_xyz/
 ./fecpath analyze examples/raw_xyz --output examples/demo_output
 ```
 
-随包 `examples/demo_output/` 是上面命令的结果：1 条案例、100 帧、每帧 421 个 C、42,100 行碳帧表，以及 10 张描述性图件，覆盖碳深度、渗入比例、局域几何组成、状态空间、壳层几何、深度景观、垂直运动、结构快照、表面参考和几何–深度映射。详见 `examples/README.md` 的说明与限制。
+随包 `examples/demo_output/` 是上面命令的结果：1 条案例、100 帧、每帧 421 个 C、42,100 行碳帧表和逐帧 descriptor，只输出数据，不生成论文图。`examples/reference_figures/` 是原版 30 条运行的静态参考图（6 张主图、6 张 baseline、8 张 mechanism 诊断图），并带原始 source tables、图注、清单和重绘脚本。详见 `examples/README.md` 的说明与限制。
 
 ## 输出结构
 
@@ -117,7 +117,7 @@ raw_xyz/
 
 - **Fe–C 校准。** 完整流程固定为 5 个 bcc Fe 晶面（100/110/111/211/310）× 6 重复；换金属、晶面或重复数需修改 `src/fecpath/project.py` 的 `SURFACES` / `REPLICATES`，并重新校准端点与阈值层。
 - **时间轴。** 若 XYZ comment 带时间则使用该时间，否则按 0.01 ps/帧处理。所有时间均为轨迹/协议时间，不是实验寿命或无偏速率常数。
-- **演示不是科学发布。** 1–29 条只生成描述性单案例图件，并明确标记 `scientific_release: false`。
+- **演示不是科学发布。** 1–29 条只输出描述性单案例表格，不绘图，并明确标记 `scientific_release: false`。
 - **不含生产轨迹。** 仓库只包含代码、配置、参考结构、frozen 测试数据以及 `examples/` 下的一条 100 帧格式示例。
 
 ## 验证状态

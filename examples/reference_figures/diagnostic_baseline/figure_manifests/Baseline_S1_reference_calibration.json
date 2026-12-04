@@ -1,0 +1,14 @@
+{
+  "figure_id": "Baseline_S1_reference_calibration",
+  "category": "baseline",
+  "software_version": "2.7.0-final",
+  "format": "png",
+  "png_file": "Baseline_S1_reference_calibration.png",
+  "png_sha256": "ca3dd05046519dce72655fe1d42f9d833fdbe22ca06b17f383ee00c40d966374",
+  "png_size_bytes": 453107,
+  "source_tables": [
+    "source_tables/S1_reference_calibration.csv"
+  ],
+  "caption": "Reference-path calibration audit. Reference path shell candidates are positive controls, not production claims that a CN is mandatory.",
+  "plot_notes": "Reference-structure calibration traces with dual y-axes."
+}

@@ -1,0 +1,132 @@
+{
+  "software": "FeC-Path 2.7.0-final",
+  "figure_policy": "summary-table-only; no classifier or event recomputation in plotting layer",
+  "output_format_policy": "png-only",
+  "dpi_png": 600,
+  "figures": [
+    {
+      "file": "Fig1_state_space.png",
+      "sha256": "78b320c19dae267dae5e82341a0c581fa6e775388e94bfc1172bc987afcb2b43",
+      "size_bytes": 276908
+    },
+    {
+      "file": "Fig2_TP_shell_physicality.png",
+      "sha256": "cba3bbcb23452c195a16fd678398dee5a93dbf0d46d828b68148c1531b8a70ab",
+      "size_bytes": 203473
+    },
+    {
+      "file": "Fig3_event_network.png",
+      "sha256": "4c97865f3978019452907378f13be0487ad78397b1bb36401ba3a4e8a1d3d669",
+      "size_bytes": 194184
+    },
+    {
+      "file": "Fig4_CN6_identity.png",
+      "sha256": "9678b593222524cef4ba6771ac3c2fb5e13614995a91fefe890e29a2349e81bc",
+      "size_bytes": 206614
+    },
+    {
+      "file": "Fig5_CN7_identity_context.png",
+      "sha256": "ab7544e0496a2e4d75d146522ceea6e0d7bec66a62f5371c0f0c3f0d5a225b9a",
+      "size_bytes": 262511
+    },
+    {
+      "file": "Fig6_subsurface_motion_coverage.png",
+      "sha256": "3b8344eaacc01db5e0167706a1fff2166535f70788850d0f379264525bc1d125",
+      "size_bytes": 218416
+    },
+    {
+      "file": "Fig7_OTP_shape_map.png",
+      "sha256": "a691a2083461264e99f419597df7a5960e4cc20950cf203cf97e7a1954da47d0",
+      "size_bytes": 319048
+    },
+    {
+      "file": "Fig8_CN_order_sensitivity.png",
+      "sha256": "676e5e81a5f744723938094cb0f2ca190c35cb6dc5f6088ecd8570ffa178b71b",
+      "size_bytes": 286996
+    }
+  ],
+  "source_tables": [
+    {
+      "file": "source_tables/Fig1_state_space.csv",
+      "sha256": "fef3838901c19445baa506b6993dabe39cb67152af3eb6426c5e4486ac6a2326",
+      "size_bytes": 215
+    },
+    {
+      "file": "source_tables/Fig2_TP_shell_physicality.csv",
+      "sha256": "54b3170c53686fafe48eec9ccc4736bae5a9e46fb7f0ca93872ab8665e6897bc",
+      "size_bytes": 851
+    },
+    {
+      "file": "source_tables/Fig3_event_network.csv",
+      "sha256": "295e4fb38412c4060e066b1ce8ecbf317372b077102a38c5b1e7b1e58d700448",
+      "size_bytes": 155
+    },
+    {
+      "file": "source_tables/Fig4_CN6_identity.csv",
+      "sha256": "827c23be8374a4bf3052efd9f4cecdb0914d377436e483437c2787ed6231c972",
+      "size_bytes": 162
+    },
+    {
+      "file": "source_tables/Fig5_CN7_identity_context.csv",
+      "sha256": "15ec7134c224d4add1f739301d23d30dd74d1c975b2df0335a220a404deb8df8",
+      "size_bytes": 291
+    },
+    {
+      "file": "source_tables/Fig6_subsurface_motion_coverage.csv",
+      "sha256": "7ee720fe41db1e802b979898e127a0704120f034328d82bcfb9997463ac750d4",
+      "size_bytes": 243
+    },
+    {
+      "file": "source_tables/Fig7_OTP_shape_map.csv",
+      "sha256": "8a7f93f1ca578d85a41ca02d9a510e6551445febac447b2481ad09dca9439836",
+      "size_bytes": 1211
+    },
+    {
+      "file": "source_tables/Fig8_CN_order_sensitivity.csv",
+      "sha256": "233e1625290ccf4a92af74cb56df869e44a978678770c8c8e8a656c036e1dd32",
+      "size_bytes": 317
+    }
+  ],
+  "figure_manifests": [
+    {
+      "file": "figure_manifests/Fig1_state_space.json",
+      "sha256": "b4bbeb4fd55a2350477ff1eae41f69ee51468981b187f704d510f867db2c5d97",
+      "size_bytes": 561
+    },
+    {
+      "file": "figure_manifests/Fig2_TP_shell_physicality.json",
+      "sha256": "abf2d2f6ab7bba63181a48e8ae0786d6a4d7d820f0cca8d11c938c9e9b8c3d00",
+      "size_bytes": 614
+    },
+    {
+      "file": "figure_manifests/Fig3_event_network.json",
+      "sha256": "4a7f8c117ba06f8434268534db93b20473900dcea881b0f41147f721dac7b84e",
+      "size_bytes": 537
+    },
+    {
+      "file": "figure_manifests/Fig4_CN6_identity.json",
+      "sha256": "101b68a8e49621774c4a3143c772f0ec65f3c27006af2361e068c3cc7877a3ca",
+      "size_bytes": 548
+    },
+    {
+      "file": "figure_manifests/Fig5_CN7_identity_context.json",
+      "sha256": "4f10258b40291d11ec361ec2dbec34b66c9e31ecc0798cabf9b49bb01f217f30",
+      "size_bytes": 581
+    },
+    {
+      "file": "figure_manifests/Fig6_subsurface_motion_coverage.json",
+      "sha256": "3db399067903a08057aca7840b1090a3c258636417444c0a516f033e6f3c98f3",
+      "size_bytes": 550
+    },
+    {
+      "file": "figure_manifests/Fig7_OTP_shape_map.json",
+      "sha256": "ddabb16567a0fdbe5499a504261051d62599c4dfac1a06aaea48b66d5bda77b3",
+      "size_bytes": 548
+    },
+    {
+      "file": "figure_manifests/Fig8_CN_order_sensitivity.json",
+      "sha256": "69ecd955c00284bcd59adb4f174339ebb846ef2f418aec813fcad077f9a83a4a",
+      "size_bytes": 638
+    }
+  ]
+}

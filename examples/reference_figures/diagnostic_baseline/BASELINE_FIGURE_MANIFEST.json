@@ -1,0 +1,110 @@
+{
+  "figure_policy": "validated baseline layers only; no mechanism reinterpretation performed here",
+  "output_format_policy": "png-only",
+  "figures": [
+    {
+      "file": "Baseline_E1_endpoint_population.png",
+      "sha256": "ced2fcaeb31b3cf45041b0528ab94f51157524f27815031b0da052880083e261",
+      "size_bytes": 1218962
+    },
+    {
+      "file": "Baseline_E2_endpoint_confidence.png",
+      "sha256": "40143a89e1ea9132c633570e039491bcf3653ad6f24042b1706f0da63d55ef23",
+      "size_bytes": 360123
+    },
+    {
+      "file": "Baseline_K1_facet_kinetics.png",
+      "sha256": "2cccc4729e1ef86ee3c3a98217058f658781e97b179a8e75d99df5e31138f1af",
+      "size_bytes": 961423
+    },
+    {
+      "file": "Baseline_K2_depth_sensitivity.png",
+      "sha256": "fb603e319469c792e6ff8e76e65e50da186b7ff75b47c0b83373e6cfa6d6bac1",
+      "size_bytes": 516762
+    },
+    {
+      "file": "Baseline_S1_reference_calibration.png",
+      "sha256": "ca3dd05046519dce72655fe1d42f9d833fdbe22ca06b17f383ee00c40d966374",
+      "size_bytes": 453107
+    },
+    {
+      "file": "Baseline_S2_registration_sensitivity.png",
+      "sha256": "b652129f2ae37fea462d6e30e09974c792dad8080777498e4c8f27eca0a84faf",
+      "size_bytes": 764341
+    }
+  ],
+  "source_tables": [
+    {
+      "file": "source_tables/E1_endpoint_population.csv",
+      "sha256": "b014064991256c5e842de3407987520a4e77ae71e7feb5f3932d63b97c24b23a",
+      "size_bytes": 820050
+    },
+    {
+      "file": "source_tables/E2_endpoint_confidence_events.csv",
+      "sha256": "36fc2568d6ef153ccafb0c8155e61f759b269213cdb91455c0bdad9712bc1391",
+      "size_bytes": 2195233
+    },
+    {
+      "file": "source_tables/E2_endpoint_direction_status.csv",
+      "sha256": "483e4abc4641b38f977ce2052b7bfeb4245b56133a47fb40aca4187a23c4b5cd",
+      "size_bytes": 282
+    },
+    {
+      "file": "source_tables/K1_RMST.csv",
+      "sha256": "c6ca54c62219f03735d97991e9a1ae3d64b9b63dbaa3f8b6fe3f9cc5a6d6bcff",
+      "size_bytes": 688
+    },
+    {
+      "file": "source_tables/K1_current_penetration.csv",
+      "sha256": "192a5c0f8dfd160efe6594067bf4598701ab650eddec78d465273b7c8eb4f0b3",
+      "size_bytes": 302926
+    },
+    {
+      "file": "source_tables/K2_depth_threshold_sensitivity.csv",
+      "sha256": "4244a4d24db5eb514061ef02f7f8d7125641346253af2e0cc7bd2f546af0028d",
+      "size_bytes": 3894
+    },
+    {
+      "file": "source_tables/S1_reference_calibration.csv",
+      "sha256": "d238db10b1e41e7321df214b2df8eb0c2c0d6f3140a7735373fe2340de19fca1",
+      "size_bytes": 2518
+    },
+    {
+      "file": "source_tables/S2_registration_sensitivity.csv",
+      "sha256": "305c29f21a0c406518a10b5115d75a6f99b7837bf3e0288de3e5c5c205a16a45",
+      "size_bytes": 5487
+    }
+  ],
+  "figure_manifests": [
+    {
+      "file": "figure_manifests/Baseline_E1_endpoint_population.json",
+      "sha256": "79e59f0e9472b5c49fdabd8411d6d5d0db300f38761a0ac640d09aa94280a0cd",
+      "size_bytes": 621
+    },
+    {
+      "file": "figure_manifests/Baseline_E2_endpoint_confidence.json",
+      "sha256": "d41727ca5c0358f294ee27b627867aa6ad37b1c346b362ea1af6ff8d822a1b6d",
+      "size_bytes": 705
+    },
+    {
+      "file": "figure_manifests/Baseline_K1_facet_kinetics.json",
+      "sha256": "b4da4a66a93cd4a27d55103c143e5099303c9e4b8b0eec4d8f994a8445a462b1",
+      "size_bytes": 644
+    },
+    {
+      "file": "figure_manifests/Baseline_K2_depth_sensitivity.json",
+      "sha256": "af61234da9a759e5bc53e69aa6ad04cb725c915e11228fb57084562756d786ce",
+      "size_bytes": 552
+    },
+    {
+      "file": "figure_manifests/Baseline_S1_reference_calibration.json",
+      "sha256": "e4c523981c501bba281b50cac08dc7e1adaf264e528ed742655ec580e44d71bb",
+      "size_bytes": 606
+    },
+    {
+      "file": "figure_manifests/Baseline_S2_registration_sensitivity.json",
+      "sha256": "9f014140b0f38caa65f2ff56883c46c84d53b486455777bc1007dd1c853fa0bd",
+      "size_bytes": 571
+    }
+  ]
+}

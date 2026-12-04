@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "figure_count": 6,
+  "figures": [
+    {
+      "figure_id": "MainFig1_GSNMD_FeCPath_framework",
+      "category": "main",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "MainFig1_GSNMD_FeCPath_framework.png",
+      "png_sha256": "7dbc173b72b16a221be5f2f57b1b0c7dca94191f9f1c68d6d8582c4da263e3bc",
+      "png_size_bytes": 474777,
+      "source_tables": [
+        "source_tables/MainFig1_GSNMD_protocol.csv",
+        "source_tables/MainFig1_analysis_layers.csv"
+      ],
+      "caption": "GS-NMD sampling context and the decoupled FeC-Path analysis hierarchy.",
+      "plot_notes": "Conceptual schematic; protocol time is biased GS-NMD time."
+    },
+    {
+      "figure_id": "MainFig2_facet_carburization_accessibility",
+      "category": "main",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "MainFig2_facet_carburization_accessibility.png",
+      "png_sha256": "5af9dfb1f4620e962d768fcccf43cd74f2ffe051ed5ed9691fea8f0c4ac95375",
+      "png_size_bytes": 773112,
+      "source_tables": [
+        "source_tables/MainFig2_penetration_curves.csv",
+        "source_tables/MainFig2_RMST.csv"
+      ],
+      "caption": "Facet-dependent carburization accessibility under the common GS-NMD protocol.",
+      "plot_notes": "Absolute protocol time is not interpreted as an unbiased physical clock."
+    },
+    {
+      "figure_id": "MainFig3_local_coordination_landscape",
+      "category": "main",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "MainFig3_local_coordination_landscape.png",
+      "png_sha256": "0f3cb3fdf8a9eb513d028c0976651c15cdc72bd8a5a744db5dd837393876d763",
+      "png_size_bytes": 502149,
+      "source_tables": [
+        "source_tables/MainFig3_state_space.csv",
+        "source_tables/MainFig3_non_otp_subtypes.csv"
+      ],
+      "caption": "Local Fe-C coordination landscape and descriptive composition of the resolved non-O/TP class.",
+      "plot_notes": "Internal frozen label OTHER is mapped only for publication; the science core is unchanged."
+    },
+    {
+      "figure_id": "MainFig4_migration_network_and_phase_organization",
+      "category": "main",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "MainFig4_migration_network_and_phase_organization.png",
+      "png_sha256": "d65efaa95396bffa7ce05bb34d03b81b6430965a0204865a9ca754a88e487e9f",
+      "png_size_bytes": 584350,
+      "source_tables": [
+        "source_tables/MainFig4_event_network.csv",
+        "source_tables/MainFig4_phase_onset_ratios.csv"
+      ],
+      "caption": "Migration network and GS-NMD within-cycle onset-rate enrichment after subsurface-carbon exposure normalization.",
+      "plot_notes": "Ratios above one indicate nominal-relaxation enrichment; ratios below one indicate RMSD-MTD enrichment, not causal proof."
+    },
+    {
+      "figure_id": "MainFig5_shell_geometry_and_Fe_identity",
+      "category": "main",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "MainFig5_shell_geometry_and_Fe_identity.png",
+      "png_sha256": "c37ce2825b9c91ada551b5193ae63f2425acb23cb01412b15b8e142cb01831dc",
+      "png_size_bytes": 1051962,
+      "source_tables": [
+        "source_tables/MainFig5_gateway_distribution.csv",
+        "source_tables/MainFig5_CN6_identity_direction.csv",
+        "source_tables/MainFig5_CN7_identity.csv",
+        "source_tables/MainFig5_CN7_phase_ratio.csv"
+      ],
+      "caption": "O<->TP gateway geometry, CN6 direction-dependent identity, CN7 identity, and identity-specific GS-NMD phase enrichment.",
+      "plot_notes": "Shell CN and Fe identity are independent observables."
+    },
+    {
+      "figure_id": "MainFig6_structural_progression_and_CN7",
+      "category": "main",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "MainFig6_structural_progression_and_CN7.png",
+      "png_sha256": "f2a9493027cdb58f558483ca1708d30f34be4a2d78d20cf90870531bdb95f610",
+      "png_size_bytes": 503531,
+      "source_tables": [
+        "source_tables/MainFig6_shape_progression.csv",
+        "source_tables/MainFig6_TP_CN7_physicality.csv",
+        "source_tables/MainFig6_TP_CN7_persistence.csv",
+        "source_tables/MainFig6_ordering.csv"
+      ],
+      "caption": "Statistical O-to-TP structural organization and TP-CN7 physicality/persistence.",
+      "plot_notes": "lambda_OTP is project-specific and not a SHAPE/CShM or Bailar-twist coordinate; protocol-time persistence is not an unbiased lifetime."
+    }
+  ],
+  "files": [
+    {
+      "file": "CAPTIONS.md",
+      "sha256": "819d2e9c818193f2983eceb3d007231a45047a53b6dc3fa8ed9362d11a7f1486",
+      "size_bytes": 828
+    },
+    {
+      "file": "FIGURE_INDEX.csv",
+      "sha256": "81f173deda796ada5c8c502ffad67347b8bf65403c246a302f35ba7498997fea",
+      "size_bytes": 1797
+    },
+    {
+      "file": "FIGURE_SPECS.json",
+      "sha256": "2165c6a01ee53409fa2bf7eef51bfacde77675ce7cd8401cd9c082e06fb8d2ac",
+      "size_bytes": 4716
+    },
+    {
+      "file": "MainFig1_GSNMD_FeCPath_framework.png",
+      "sha256": "7dbc173b72b16a221be5f2f57b1b0c7dca94191f9f1c68d6d8582c4da263e3bc",
+      "size_bytes": 474777
+    },
+    {
+      "file": "MainFig2_facet_carburization_accessibility.png",
+      "sha256": "5af9dfb1f4620e962d768fcccf43cd74f2ffe051ed5ed9691fea8f0c4ac95375",
+      "size_bytes": 773112
+    },
+    {
+      "file": "MainFig3_local_coordination_landscape.png",
+      "sha256": "0f3cb3fdf8a9eb513d028c0976651c15cdc72bd8a5a744db5dd837393876d763",
+      "size_bytes": 502149
+    },
+    {
+      "file": "MainFig4_migration_network_and_phase_organization.png",
+      "sha256": "d65efaa95396bffa7ce05bb34d03b81b6430965a0204865a9ca754a88e487e9f",
+      "size_bytes": 584350
+    },
+    {
+      "file": "MainFig5_shell_geometry_and_Fe_identity.png",
+      "sha256": "c37ce2825b9c91ada551b5193ae63f2425acb23cb01412b15b8e142cb01831dc",
+      "size_bytes": 1051962
+    },
+    {
+      "file": "MainFig6_structural_progression_and_CN7.png",
+      "sha256": "f2a9493027cdb58f558483ca1708d30f34be4a2d78d20cf90870531bdb95f610",
+      "size_bytes": 503531
+    },
+    {
+      "file": "figure_manifests/MainFig1_GSNMD_FeCPath_framework.json",
+      "sha256": "75c8ca3ae742c8bf7b59b73000b9e96d3fdc7ca306df68525a5e10518b645659",
+      "size_bytes": 587
+    },
+    {
+      "file": "figure_manifests/MainFig2_facet_carburization_accessibility.json",
+      "sha256": "8b108c8ad2aaee8a5e490e35c261838a31960a82534ad3e999c08ff5d5e7cb09",
+      "size_bytes": 621
+    },
+    {
+      "file": "figure_manifests/MainFig3_local_coordination_landscape.json",
+      "sha256": "148b83fbb93d8f4b46f38cf56277e76f74970e1baa289a37c44ddf2fa99bd776",
+      "size_bytes": 650
+    },
+    {
+      "file": "figure_manifests/MainFig4_migration_network_and_phase_organization.json",
+      "sha256": "b1d5fe54bdbd0c0ded54218b1bf26e61f7d515b32dcf2c12e6b02b7351ed30bd",
+      "size_bytes": 727
+    },
+    {
+      "file": "figure_manifests/MainFig5_shell_geometry_and_Fe_identity.json",
+      "sha256": "a7ebca9f64a2f0f41bf295818cd90955e5927fdae0ea814e56433ba6478fd8cb",
+      "size_bytes": 756
+    },
+    {
+      "file": "figure_manifests/MainFig6_structural_progression_and_CN7.json",
+      "sha256": "cb455f8046cc67c3e04a9209f95d5e0edc6a2ae21a8ba95b234d6ae824114c81",
+      "size_bytes": 788
+    },
+    {
+      "file": "source_tables/MainFig1_GSNMD_protocol.csv",
+      "sha256": "5a458e3b675aa5ff79ae83d186d2a23e4c9a68a8bd4245363b264caba6c87d97",
+      "size_bytes": 208
+    },
+    {
+      "file": "source_tables/MainFig1_analysis_layers.csv",
+      "sha256": "c94f31efdf759400d4d13f0e7b33f2cb1e40d7c35b07d807f0788ef7891e96d6",
+      "size_bytes": 144
+    },
+    {
+      "file": "source_tables/MainFig2_RMST.csv",
+      "sha256": "c6ca54c62219f03735d97991e9a1ae3d64b9b63dbaa3f8b6fe3f9cc5a6d6bcff",
+      "size_bytes": 688
+    },
+    {
+      "file": "source_tables/MainFig2_penetration_curves.csv",
+      "sha256": "192a5c0f8dfd160efe6594067bf4598701ab650eddec78d465273b7c8eb4f0b3",
+      "size_bytes": 302926
+    },
+    {
+      "file": "source_tables/MainFig3_non_otp_subtypes.csv",
+      "sha256": "320c641fa37b7b03c6ad9482502f7d58b0563e8fa6ba22c3b0d9e36139513370",
+      "size_bytes": 169
+    },
+    {
+      "file": "source_tables/MainFig3_state_space.csv",
+      "sha256": "9e90d1f414a2a14e575323d3aaa93cf9e8cc3c851fc657280df37a4b297389f2",
+      "size_bytes": 232
+    },
+    {
+      "file": "source_tables/MainFig4_event_network.csv",
+      "sha256": "900838f3416e96f56549daa9244c3dde712261e5001019390821e81cda72eb2a",
+      "size_bytes": 274
+    },
+    {
+      "file": "source_tables/MainFig4_phase_onset_ratios.csv",
+      "sha256": "e51f13c41f690c9ecd4bcdb025f20f7e7c92cddf20f0a3910a5c4bd3f589d1a2",
+      "size_bytes": 316
+    },
+    {
+      "file": "source_tables/MainFig5_CN6_identity_direction.csv",
+      "sha256": "6ee8d13d664740fc6e73c78a75951c189be5f52e709fac8178361bb09e9856ad",
+      "size_bytes": 208
+    },
+    {
+      "file": "source_tables/MainFig5_CN7_identity.csv",
+      "sha256": "8229a169c96c9c1b498c66f3af7056389e3b42f0f598ac584242b0ee7d4e7ca6",
+      "size_bytes": 177
+    },
+    {
+      "file": "source_tables/MainFig5_CN7_phase_ratio.csv",
+      "sha256": "de46c7638447a48373c432c3767f346f1f10ff8c8dc0d68343504b6335cfe105",
+      "size_bytes": 162
+    },
+    {
+      "file": "source_tables/MainFig5_gateway_distribution.csv",
+      "sha256": "980cb425fbe88af911abfaa6bf1930ab2880c73fc26ed93fad8fafd4f26ae260",
+      "size_bytes": 219
+    },
+    {
+      "file": "source_tables/MainFig6_TP_CN7_persistence.csv",
+      "sha256": "f91dbd5663161b464e23f15afeb74c55b05d6a2b9dd4412e917692207432cad8",
+      "size_bytes": 289
+    },
+    {
+      "file": "source_tables/MainFig6_TP_CN7_physicality.csv",
+      "sha256": "8147f28d48fde78a0b704c88eaacb289ec1af8b5a859c34856d336b99c47125f",
+      "size_bytes": 587
+    },
+    {
+      "file": "source_tables/MainFig6_ordering.csv",
+      "sha256": "600ae56b309c57e6edda64c63e5a083d969d9c341afac732be4d534b8cc47407",
+      "size_bytes": 662
+    },
+    {
+      "file": "source_tables/MainFig6_shape_progression.csv",
+      "sha256": "ed75fa1fb05dafdfab8b2ada573466746359b77ba1abae3b9833efccab7c03b7",
+      "size_bytes": 232
+    }
+  ]
+}

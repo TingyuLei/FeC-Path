@@ -14,31 +14,16 @@
   ],
   "surface_reference": "top 7% Fe atoms by z at the first frame of each input, fixed for that case",
   "time_axis": "relative to the first frame of each input; the XYZ comment carries no absolute time",
-  "composition_rule": "descriptive score bins only: O-like signed < -0.15, TP-like signed > 0.15, intermediate otherwise, unresolved when margin < 0.15 or sixth-neighbor > 3.2 A; the full workflow uses topology-confirmed O/TP/non-O/TP taxonomy",
   "outputs": {
     "case_summary": "results/CASE_SUMMARY.csv",
     "carbon_frame_table": "results/CARBON_FRAME_TABLE.csv",
-    "descriptors": "01_demo_descriptors",
-    "figures": [
-      "figures/DemoFig01_overview.png",
-      "figures/DemoFig02_carbon_depth.png",
-      "figures/DemoFig03_coordination_landscape.png",
-      "figures/DemoFig04_state_space.png",
-      "figures/DemoFig05_shell_geometry.png",
-      "figures/DemoFig06_depth_landscape.png",
-      "figures/DemoFig07_motion_activity.png",
-      "figures/DemoFig08_structural_snapshots.png",
-      "figures/DemoFig09_surface_reference.png",
-      "figures/DemoFig10_geometry_depth_map.png"
-    ],
-    "figure_index": "results/DEMO_FIGURE_INDEX.csv",
-    "captions": "figures/CAPTIONS.md"
+    "descriptors": "01_demo_descriptors"
   },
   "limitations": [
     "This is a descriptive per-case demo, not the 30-case scientific release.",
     "No endpoint calibration, event detection, cross-case statistics, Fe-neighbor identity assignment, or paper package is produced.",
+    "No publication figures are generated; static reference figures from the 30-case release are shipped separately under examples/reference_figures/.",
     "Time is relative to the excerpt start, not the absolute production time.",
-    "Depth uses a top-Fe reference selected at the first frame of this input; it is not the production fixed reference.",
-    "Geometry composition uses descriptive score bins and is not the topology-confirmed publication taxonomy."
+    "Depth uses a top-Fe reference selected at the first frame of this input; it is not the production fixed reference."
   ]
 }

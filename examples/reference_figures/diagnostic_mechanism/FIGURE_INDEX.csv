@@ -1,0 +1,9 @@
+figure_id,category,png_file,source_tables,caption
+Fig1_state_space,mechanism,Fig1_state_space.png,source_tables/Fig1_state_space.csv,"Frame-level O, TP, Non-O/TP (internal label OTHER), and UNRESOLVED populations. This is not residence-stable occupancy."
+Fig2_TP_shell_physicality,mechanism,Fig2_TP_shell_physicality.png,source_tables/Fig2_TP_shell_physicality.csv,"Absolute-distance sensitivity for TP CN6/CN7 rank-gap shell candidates; cutoffs are diagnostics, not hard chemical definitions."
+Fig3_event_network,mechanism,Fig3_event_network.png,source_tables/Fig3_event_network.csv,Adjacent residence-stable pair events. Event existence is independent of gateway CN interpretability.
+Fig4_CN6_identity,mechanism,Fig4_CN6_identity.png,source_tables/Fig4_CN6_identity.csv,CN6-first geometry is dominated by SAME_CORE_REORIENTATION and therefore is not synonymous with Fe exchange.
+Fig5_CN7_identity_context,mechanism,Fig5_CN7_identity_context.png,source_tables/Fig5_CN7_identity_context.csv,Corrected CN7 identity separates a pre-existing source-nearest7 Fe from true outside-context Fe addition.
+Fig6_subsurface_motion_coverage,mechanism,Fig6_subsurface_motion_coverage.png,source_tables/Fig6_subsurface_motion_coverage.csv,Stable-pair framework coverage of significant subsurface carbon motion by facet.
+Fig7_OTP_shape_map,mechanism,Fig7_OTP_shape_map.png,source_tables/Fig7_OTP_shape_map.csv,Project-specific template-space coordinate. lambda_OTP is not a SHAPE/CShM value and not a Bailar twist angle.
+Fig8_CN_order_sensitivity,mechanism,Fig8_CN_order_sensitivity.png,source_tables/Fig8_CN_order_sensitivity.csv,"CN6/CN7 direction ordering across non-O/TP Fe-C coordination macroepisode bridge sensitivities; values near 56-57% indicate a tendency, not a required sequence."

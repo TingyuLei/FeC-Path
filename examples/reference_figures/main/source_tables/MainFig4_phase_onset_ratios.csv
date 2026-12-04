@@ -1,0 +1,5 @@
+category,relaxation_to_rmsd_rate_ratio,label
+NON_OTP_DISTORTED_TP_LIKE,0.5356218785994439,Distorted TP-like onset
+NON_OTP_O_TP_INTERMEDIATE,1.3174559760762328,O-TP intermediate onset
+OTP_CLEAR_GATEWAY,5.665291509256077,Clear O<->TP gateway onset
+SUBSURFACE_SIGNIFICANT_MOTION,0.2004168007925988,Significant C motion

@@ -91,7 +91,8 @@ python3 -m fecpath.cli analyze /export/home/leitingyu/MDtraj_Analysis/CN7_FINAL_
 
 - 识别 1 条 case、100 帧、每帧 2115 原子（1694 Fe + 421 C）；`CARBON_FRAME_TABLE.csv` 共 42,100 行，每帧 421 个 C，无 NaN/Inf；
 - `CASE_SUMMARY.csv`：depth p05/p50/p95 = -1.773 / -0.549 / 3.462 Å；最近 Fe–C 距离 p50 = 1.912 Å；geometry signed p50 = 0.253；
-- 10 张描述性图件正常生成（overview、carbon depth、coordination landscape、state space、shell geometry、depth landscape、motion activity、structural snapshots、surface reference、geometry–depth map），并写出 `DEMO_FIGURE_INDEX.csv` 与 `CAPTIONS.md`；
+- demo 只输出 `CASE_SUMMARY.csv`、`CARBON_FRAME_TABLE.csv`、逐帧 descriptor、`DEMO_REPORT.json` 和 `STATUS.json`，不生成论文图；
+- 原版 30 条运行的 6 张主图、6 张 baseline 诊断图和 8 张 mechanism 诊断图已作为静态参考图收入 `examples/reference_figures/`，不会与 100 帧 demo 逐点比较；
 - `STATUS.json` 标记 `mode=partial_demo`、`scientific_release=false`、`release_gate=DEMO_ONLY_NOT_A_SCIENTIFIC_RELEASE`。
 
 该 demo 的深度中位数与同一批帧的生产 descriptor 相差约 0.145 Å，原因是中段切片按首帧重新选取顶层 Fe（1573 Fe）而不是生产固定参考（121 Fe）；距离、邻居和几何分数与生产逐值一致。时间轴也是相对切片起点 0–0.99 ps，不代表生产绝对时间 49.5–50.49 ps。示例输出放在 `examples/demo_output/`，仅供格式和流程演示。

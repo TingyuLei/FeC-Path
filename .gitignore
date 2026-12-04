@@ -7,6 +7,10 @@ paper_package/
 topology_cache.pkl
 *.pkl
 
+# tracked example output tables
+!examples/demo_output/results/
+!examples/demo_output/results/*.csv
+
 # ---- local release artifacts ----
 release/
 

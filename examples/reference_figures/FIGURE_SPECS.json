@@ -1,0 +1,297 @@
+{
+  "figures": [
+    {
+      "figure_id": "MainFig1_GSNMD_FeCPath_framework",
+      "category": "main",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "MainFig1_GSNMD_FeCPath_framework.png",
+      "png_sha256": "7dbc173b72b16a221be5f2f57b1b0c7dca94191f9f1c68d6d8582c4da263e3bc",
+      "png_size_bytes": 474777,
+      "source_tables": [
+        "source_tables/MainFig1_GSNMD_protocol.csv",
+        "source_tables/MainFig1_analysis_layers.csv"
+      ],
+      "caption": "GS-NMD sampling context and the decoupled FeC-Path analysis hierarchy.",
+      "plot_notes": "Conceptual schematic; protocol time is biased GS-NMD time."
+    },
+    {
+      "figure_id": "MainFig2_facet_carburization_accessibility",
+      "category": "main",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "MainFig2_facet_carburization_accessibility.png",
+      "png_sha256": "5af9dfb1f4620e962d768fcccf43cd74f2ffe051ed5ed9691fea8f0c4ac95375",
+      "png_size_bytes": 773112,
+      "source_tables": [
+        "source_tables/MainFig2_penetration_curves.csv",
+        "source_tables/MainFig2_RMST.csv"
+      ],
+      "caption": "Facet-dependent carburization accessibility under the common GS-NMD protocol.",
+      "plot_notes": "Absolute protocol time is not interpreted as an unbiased physical clock."
+    },
+    {
+      "figure_id": "MainFig3_local_coordination_landscape",
+      "category": "main",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "MainFig3_local_coordination_landscape.png",
+      "png_sha256": "0f3cb3fdf8a9eb513d028c0976651c15cdc72bd8a5a744db5dd837393876d763",
+      "png_size_bytes": 502149,
+      "source_tables": [
+        "source_tables/MainFig3_state_space.csv",
+        "source_tables/MainFig3_non_otp_subtypes.csv"
+      ],
+      "caption": "Local Fe-C coordination landscape and descriptive composition of the resolved non-O/TP class.",
+      "plot_notes": "Internal frozen label OTHER is mapped only for publication; the science core is unchanged."
+    },
+    {
+      "figure_id": "MainFig4_migration_network_and_phase_organization",
+      "category": "main",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "MainFig4_migration_network_and_phase_organization.png",
+      "png_sha256": "d65efaa95396bffa7ce05bb34d03b81b6430965a0204865a9ca754a88e487e9f",
+      "png_size_bytes": 584350,
+      "source_tables": [
+        "source_tables/MainFig4_event_network.csv",
+        "source_tables/MainFig4_phase_onset_ratios.csv"
+      ],
+      "caption": "Migration network and GS-NMD within-cycle onset-rate enrichment after subsurface-carbon exposure normalization.",
+      "plot_notes": "Ratios above one indicate nominal-relaxation enrichment; ratios below one indicate RMSD-MTD enrichment, not causal proof."
+    },
+    {
+      "figure_id": "MainFig5_shell_geometry_and_Fe_identity",
+      "category": "main",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "MainFig5_shell_geometry_and_Fe_identity.png",
+      "png_sha256": "c37ce2825b9c91ada551b5193ae63f2425acb23cb01412b15b8e142cb01831dc",
+      "png_size_bytes": 1051962,
+      "source_tables": [
+        "source_tables/MainFig5_gateway_distribution.csv",
+        "source_tables/MainFig5_CN6_identity_direction.csv",
+        "source_tables/MainFig5_CN7_identity.csv",
+        "source_tables/MainFig5_CN7_phase_ratio.csv"
+      ],
+      "caption": "O<->TP gateway geometry, CN6 direction-dependent identity, CN7 identity, and identity-specific GS-NMD phase enrichment.",
+      "plot_notes": "Shell CN and Fe identity are independent observables."
+    },
+    {
+      "figure_id": "MainFig6_structural_progression_and_CN7",
+      "category": "main",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "MainFig6_structural_progression_and_CN7.png",
+      "png_sha256": "f2a9493027cdb58f558483ca1708d30f34be4a2d78d20cf90870531bdb95f610",
+      "png_size_bytes": 503531,
+      "source_tables": [
+        "source_tables/MainFig6_shape_progression.csv",
+        "source_tables/MainFig6_TP_CN7_physicality.csv",
+        "source_tables/MainFig6_TP_CN7_persistence.csv",
+        "source_tables/MainFig6_ordering.csv"
+      ],
+      "caption": "Statistical O-to-TP structural organization and TP-CN7 physicality/persistence.",
+      "plot_notes": "lambda_OTP is project-specific and not a SHAPE/CShM or Bailar-twist coordinate; protocol-time persistence is not an unbiased lifetime."
+    },
+    {
+      "figure_id": "Baseline_K1_facet_kinetics",
+      "category": "baseline",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Baseline_K1_facet_kinetics.png",
+      "png_sha256": "2cccc4729e1ef86ee3c3a98217058f658781e97b179a8e75d99df5e31138f1af",
+      "png_size_bytes": 961423,
+      "source_tables": [
+        "source_tables/K1_current_penetration.csv",
+        "source_tables/K1_RMST.csv"
+      ],
+      "caption": "Facet-dependent carburization kinetics. This layer is independent of the mechanism reinterpretation; time is the biased GS-NMD protocol time.",
+      "plot_notes": "Two-panel figure: penetration-fraction trajectories plus RMST summary."
+    },
+    {
+      "figure_id": "Baseline_K2_depth_sensitivity",
+      "category": "baseline",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Baseline_K2_depth_sensitivity.png",
+      "png_sha256": "fb603e319469c792e6ff8e76e65e50da186b7ff75b47c0b83373e6cfa6d6bac1",
+      "png_size_bytes": 516762,
+      "source_tables": [
+        "source_tables/K2_depth_threshold_sensitivity.csv"
+      ],
+      "caption": "Depth-threshold sensitivity of the facet-dependent first-passage metric.",
+      "plot_notes": "Single-panel line chart of RMST versus subsurface depth threshold."
+    },
+    {
+      "figure_id": "Baseline_E1_endpoint_population",
+      "category": "baseline",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Baseline_E1_endpoint_population.png",
+      "png_sha256": "ced2fcaeb31b3cf45041b0528ab94f51157524f27815031b0da052880083e261",
+      "png_size_bytes": 1218962,
+      "source_tables": [
+        "source_tables/E1_endpoint_population.csv"
+      ],
+      "caption": "Residence-stable O, TP, and resolved non-O/TP endpoint populations. Endpoint populations are independent from shell CN and Fe identity.",
+      "plot_notes": "Three aligned panels for O, TP, and resolved non-O/TP endpoint populations."
+    },
+    {
+      "figure_id": "Baseline_E2_endpoint_confidence",
+      "category": "baseline",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Baseline_E2_endpoint_confidence.png",
+      "png_sha256": "40143a89e1ea9132c633570e039491bcf3653ad6f24042b1706f0da63d55ef23",
+      "png_size_bytes": 360123,
+      "source_tables": [
+        "source_tables/E2_endpoint_confidence_events.csv",
+        "source_tables/E2_endpoint_direction_status.csv"
+      ],
+      "caption": "Full-run endpoint-confidence quality layer for O<->TP reconstruction. It is independent of shell CN and Fe identity.",
+      "plot_notes": "Two-panel figure: confidence matrix heatmap plus direction-status stacked bars. Layout widened to avoid label overlap."
+    },
+    {
+      "figure_id": "Baseline_S1_reference_calibration",
+      "category": "baseline",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Baseline_S1_reference_calibration.png",
+      "png_sha256": "ca3dd05046519dce72655fe1d42f9d833fdbe22ca06b17f383ee00c40d966374",
+      "png_size_bytes": 453107,
+      "source_tables": [
+        "source_tables/S1_reference_calibration.csv"
+      ],
+      "caption": "Reference-path calibration audit. Reference path shell candidates are positive controls, not production claims that a CN is mandatory.",
+      "plot_notes": "Reference-structure calibration traces with dual y-axes."
+    },
+    {
+      "figure_id": "Baseline_S2_registration_sensitivity",
+      "category": "baseline",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Baseline_S2_registration_sensitivity.png",
+      "png_sha256": "b652129f2ae37fea462d6e30e09974c792dad8080777498e4c8f27eca0a84faf",
+      "png_size_bytes": 764341,
+      "source_tables": [
+        "source_tables/S2_registration_sensitivity.csv"
+      ],
+      "caption": "Registration sensitivity is a report-only robustness layer and does not define mechanism identity.",
+      "plot_notes": "Line chart across registration-quality settings."
+    },
+    {
+      "figure_id": "Fig1_state_space",
+      "category": "mechanism",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Fig1_state_space.png",
+      "png_sha256": "78b320c19dae267dae5e82341a0c581fa6e775388e94bfc1172bc987afcb2b43",
+      "png_size_bytes": 276908,
+      "source_tables": [
+        "source_tables/Fig1_state_space.csv"
+      ],
+      "caption": "Frame-level O, TP, Non-O/TP (internal label OTHER), and UNRESOLVED populations. This is not residence-stable occupancy.",
+      "plot_notes": "Single-panel bar chart of frame-level structural-state composition."
+    },
+    {
+      "figure_id": "Fig2_TP_shell_physicality",
+      "category": "mechanism",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Fig2_TP_shell_physicality.png",
+      "png_sha256": "cba3bbcb23452c195a16fd678398dee5a93dbf0d46d828b68148c1531b8a70ab",
+      "png_size_bytes": 203473,
+      "source_tables": [
+        "source_tables/Fig2_TP_shell_physicality.csv"
+      ],
+      "caption": "Absolute-distance sensitivity for TP CN6/CN7 rank-gap shell candidates; cutoffs are diagnostics, not hard chemical definitions.",
+      "plot_notes": "Grouped bars comparing CN6 and CN7 shell candidates across absolute-distance cutoffs."
+    },
+    {
+      "figure_id": "Fig3_event_network",
+      "category": "mechanism",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Fig3_event_network.png",
+      "png_sha256": "4c97865f3978019452907378f13be0487ad78397b1bb36401ba3a4e8a1d3d669",
+      "png_size_bytes": 194184,
+      "source_tables": [
+        "source_tables/Fig3_event_network.csv"
+      ],
+      "caption": "Adjacent residence-stable pair events. Event existence is independent of gateway CN interpretability.",
+      "plot_notes": "Horizontal bar chart of stable-state transition counts."
+    },
+    {
+      "figure_id": "Fig4_CN6_identity",
+      "category": "mechanism",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Fig4_CN6_identity.png",
+      "png_sha256": "9678b593222524cef4ba6771ac3c2fb5e13614995a91fefe890e29a2349e81bc",
+      "png_size_bytes": 206614,
+      "source_tables": [
+        "source_tables/Fig4_CN6_identity.csv"
+      ],
+      "caption": "CN6-first geometry is dominated by SAME_CORE_REORIENTATION and therefore is not synonymous with Fe exchange.",
+      "plot_notes": "Bar chart of identity-family fractions among CN6-first events."
+    },
+    {
+      "figure_id": "Fig5_CN7_identity_context",
+      "category": "mechanism",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Fig5_CN7_identity_context.png",
+      "png_sha256": "ab7544e0496a2e4d75d146522ceea6e0d7bec66a62f5371c0f0c3f0d5a225b9a",
+      "png_size_bytes": 262511,
+      "source_tables": [
+        "source_tables/Fig5_CN7_identity_context.csv"
+      ],
+      "caption": "Corrected CN7 identity separates a pre-existing source-nearest7 Fe from true outside-context Fe addition.",
+      "plot_notes": "Bar chart of corrected CN7 identity families for Non-O/TP-touching events."
+    },
+    {
+      "figure_id": "Fig6_subsurface_motion_coverage",
+      "category": "mechanism",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Fig6_subsurface_motion_coverage.png",
+      "png_sha256": "3b8344eaacc01db5e0167706a1fff2166535f70788850d0f379264525bc1d125",
+      "png_size_bytes": 218416,
+      "source_tables": [
+        "source_tables/Fig6_subsurface_motion_coverage.csv"
+      ],
+      "caption": "Stable-pair framework coverage of significant subsurface carbon motion by facet.",
+      "plot_notes": "Bar chart of significant-motion coverage by facet."
+    },
+    {
+      "figure_id": "Fig7_OTP_shape_map",
+      "category": "mechanism",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Fig7_OTP_shape_map.png",
+      "png_sha256": "a691a2083461264e99f419597df7a5960e4cc20950cf203cf97e7a1954da47d0",
+      "png_size_bytes": 319048,
+      "source_tables": [
+        "source_tables/Fig7_OTP_shape_map.csv"
+      ],
+      "caption": "Project-specific template-space coordinate. lambda_OTP is not a SHAPE/CShM value and not a Bailar twist angle.",
+      "plot_notes": "Annotated scatter plot in calibrated O-TP template space."
+    },
+    {
+      "figure_id": "Fig8_CN_order_sensitivity",
+      "category": "mechanism",
+      "software_version": "2.7.0-final",
+      "format": "png",
+      "png_file": "Fig8_CN_order_sensitivity.png",
+      "png_sha256": "676e5e81a5f744723938094cb0f2ca190c35cb6dc5f6088ecd8570ffa178b71b",
+      "png_size_bytes": 286996,
+      "source_tables": [
+        "source_tables/Fig8_CN_order_sensitivity.csv"
+      ],
+      "caption": "CN6/CN7 direction ordering across non-O/TP Fe-C coordination macroepisode bridge sensitivities; values near 56-57% indicate a tendency, not a required sequence.",
+      "plot_notes": "Line chart of direction-consistent ordering fraction across bridge policies."
+    }
+  ],
+  "format_policy": "png-only"
+}

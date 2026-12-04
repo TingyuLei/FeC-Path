@@ -1,0 +1,14 @@
+{
+  "figure_id": "Fig7_OTP_shape_map",
+  "category": "mechanism",
+  "software_version": "2.7.0-final",
+  "format": "png",
+  "png_file": "Fig7_OTP_shape_map.png",
+  "png_sha256": "a691a2083461264e99f419597df7a5960e4cc20950cf203cf97e7a1954da47d0",
+  "png_size_bytes": 319048,
+  "source_tables": [
+    "source_tables/Fig7_OTP_shape_map.csv"
+  ],
+  "caption": "Project-specific template-space coordinate. lambda_OTP is not a SHAPE/CShM value and not a Bailar twist angle.",
+  "plot_notes": "Annotated scatter plot in calibrated O-TP template space."
+}

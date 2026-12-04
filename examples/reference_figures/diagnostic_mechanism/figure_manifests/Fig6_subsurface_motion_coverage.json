@@ -1,0 +1,14 @@
+{
+  "figure_id": "Fig6_subsurface_motion_coverage",
+  "category": "mechanism",
+  "software_version": "2.7.0-final",
+  "format": "png",
+  "png_file": "Fig6_subsurface_motion_coverage.png",
+  "png_sha256": "3b8344eaacc01db5e0167706a1fff2166535f70788850d0f379264525bc1d125",
+  "png_size_bytes": 218416,
+  "source_tables": [
+    "source_tables/Fig6_subsurface_motion_coverage.csv"
+  ],
+  "caption": "Stable-pair framework coverage of significant subsurface carbon motion by facet.",
+  "plot_notes": "Bar chart of significant-motion coverage by facet."
+}

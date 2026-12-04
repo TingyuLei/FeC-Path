@@ -433,7 +433,7 @@ def run(
     if allow_partial and preflight.get("mode") == "partial":
         from .demo import run_demo
 
-        return run_demo(project, Path(output) if output is not None else project / "FeC_Path_demo", workers=1, make_figures=make_figures)
+        return run_demo(project, Path(output) if output is not None else project / "FeC_Path_demo", workers=1)
 
     requested_output = Path(output).resolve() if output is not None else None
     if requested_output is None or not requested_output.exists():

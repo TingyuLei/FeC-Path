@@ -1,0 +1,14 @@
+{
+  "figure_id": "Fig3_event_network",
+  "category": "mechanism",
+  "software_version": "2.7.0-final",
+  "format": "png",
+  "png_file": "Fig3_event_network.png",
+  "png_sha256": "4c97865f3978019452907378f13be0487ad78397b1bb36401ba3a4e8a1d3d669",
+  "png_size_bytes": 194184,
+  "source_tables": [
+    "source_tables/Fig3_event_network.csv"
+  ],
+  "caption": "Adjacent residence-stable pair events. Event existence is independent of gateway CN interpretability.",
+  "plot_notes": "Horizontal bar chart of stable-state transition counts."
+}

@@ -1,0 +1,4 @@
+start_ps,end_ps,scheduler,subsurface_role
+0.0,1.0,NMD compression,Nominal/effective relaxation
+1.0,2.0,NMD release,Nominal/effective relaxation
+2.0,6.0,RMSD-MTD active,Accelerated configurational exploration

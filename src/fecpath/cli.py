@@ -30,7 +30,7 @@ def _build_parser() -> argparse.ArgumentParser:
     analyze_parser.add_argument("--output", type=Path, required=True)
     analyze_parser.add_argument("--project", type=Path)
     analyze_parser.add_argument("--workers", type=int, default=30)
-    analyze_parser.add_argument("--no-figures", action="store_true")
+    analyze_parser.add_argument("--no-figures", action="store_true", help="skip figures in the full 30-case workflow; the demo is data-only")
 
     init_parser = sub.add_parser("init", help="initialize an analysis project")
     init_parser.add_argument("project", type=Path)
@@ -45,7 +45,7 @@ def _build_parser() -> argparse.ArgumentParser:
     run_parser.add_argument("project", type=Path)
     run_parser.add_argument("--output", type=Path)
     run_parser.add_argument("--workers", type=int, default=30)
-    run_parser.add_argument("--no-figures", action="store_true")
+    run_parser.add_argument("--no-figures", action="store_true", help="skip figures in the full workflow; the partial demo is data-only")
     run_parser.add_argument("--partial", action="store_true", help="run a partial demo when fewer than 30 cases exist")
 
     resume_parser = sub.add_parser("resume", help="resume a validated partial run")

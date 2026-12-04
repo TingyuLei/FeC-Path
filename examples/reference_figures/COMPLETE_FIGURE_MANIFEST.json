@@ -1,0 +1,456 @@
+{
+  "schema_version": 4,
+  "main_figure_file_count": 6,
+  "baseline_diagnostic_figure_file_count": 6,
+  "mechanism_diagnostic_figure_file_count": 8,
+  "policy": "Main paper figures are assembled from validated trajectory-derived layers including GS-NMD temporal context. Diagnostic figures remain separate. Historical path-gateway tables are not used as the final mechanism taxonomy.",
+  "output_format_policy": "png-only",
+  "replotting_support": "source-data CSV + figure manifest + replot script provided",
+  "files": [
+    {
+      "file": "CAPTIONS.md",
+      "sha256": "30ce6ffd4e368294396333512771ab099e26ca4b839913c0f76dbad138fd7752",
+      "size_bytes": 2975
+    },
+    {
+      "file": "FIGURE_INDEX.csv",
+      "sha256": "fdc8dfe253da7a3abc39a352d5b41378624136d2e9a45347d94daabd662177e7",
+      "size_bytes": 5800
+    },
+    {
+      "file": "FIGURE_SPECS.json",
+      "sha256": "8a12a815468ec8a583cce2bf635513735f13f584161836df503b54a80ef9518f",
+      "size_bytes": 13646
+    },
+    {
+      "file": "diagnostic_baseline/BASELINE_FIGURE_MANIFEST.json",
+      "sha256": "ec8bb4312e45a62dfe793fca1aabb0032b36a3ef55033daf5fa6f3636d66bbf3",
+      "size_bytes": 3885
+    },
+    {
+      "file": "diagnostic_baseline/Baseline_E1_endpoint_population.png",
+      "sha256": "ced2fcaeb31b3cf45041b0528ab94f51157524f27815031b0da052880083e261",
+      "size_bytes": 1218962
+    },
+    {
+      "file": "diagnostic_baseline/Baseline_E2_endpoint_confidence.png",
+      "sha256": "40143a89e1ea9132c633570e039491bcf3653ad6f24042b1706f0da63d55ef23",
+      "size_bytes": 360123
+    },
+    {
+      "file": "diagnostic_baseline/Baseline_K1_facet_kinetics.png",
+      "sha256": "2cccc4729e1ef86ee3c3a98217058f658781e97b179a8e75d99df5e31138f1af",
+      "size_bytes": 961423
+    },
+    {
+      "file": "diagnostic_baseline/Baseline_K2_depth_sensitivity.png",
+      "sha256": "fb603e319469c792e6ff8e76e65e50da186b7ff75b47c0b83373e6cfa6d6bac1",
+      "size_bytes": 516762
+    },
+    {
+      "file": "diagnostic_baseline/Baseline_S1_reference_calibration.png",
+      "sha256": "ca3dd05046519dce72655fe1d42f9d833fdbe22ca06b17f383ee00c40d966374",
+      "size_bytes": 453107
+    },
+    {
+      "file": "diagnostic_baseline/Baseline_S2_registration_sensitivity.png",
+      "sha256": "b652129f2ae37fea462d6e30e09974c792dad8080777498e4c8f27eca0a84faf",
+      "size_bytes": 764341
+    },
+    {
+      "file": "diagnostic_baseline/CAPTIONS.md",
+      "sha256": "cbd2731d28637b89fb6c4dbad9f91dbddaad3b92461144238acc55b7636bf094",
+      "size_bytes": 923
+    },
+    {
+      "file": "diagnostic_baseline/FIGURE_INDEX.csv",
+      "sha256": "e64da3db1dd6abfcd79f7a39a464e9cbff02b70ae9f42d307fa41b94b4be5c5e",
+      "size_bytes": 1559
+    },
+    {
+      "file": "diagnostic_baseline/FIGURE_SPECS.json",
+      "sha256": "2a1d33712b42c192bb1259b280b0def3d23538812dd11293c189a81ed94c450d",
+      "size_bytes": 4120
+    },
+    {
+      "file": "diagnostic_baseline/figure_manifests/Baseline_E1_endpoint_population.json",
+      "sha256": "79e59f0e9472b5c49fdabd8411d6d5d0db300f38761a0ac640d09aa94280a0cd",
+      "size_bytes": 621
+    },
+    {
+      "file": "diagnostic_baseline/figure_manifests/Baseline_E2_endpoint_confidence.json",
+      "sha256": "d41727ca5c0358f294ee27b627867aa6ad37b1c346b362ea1af6ff8d822a1b6d",
+      "size_bytes": 705
+    },
+    {
+      "file": "diagnostic_baseline/figure_manifests/Baseline_K1_facet_kinetics.json",
+      "sha256": "b4da4a66a93cd4a27d55103c143e5099303c9e4b8b0eec4d8f994a8445a462b1",
+      "size_bytes": 644
+    },
+    {
+      "file": "diagnostic_baseline/figure_manifests/Baseline_K2_depth_sensitivity.json",
+      "sha256": "af61234da9a759e5bc53e69aa6ad04cb725c915e11228fb57084562756d786ce",
+      "size_bytes": 552
+    },
+    {
+      "file": "diagnostic_baseline/figure_manifests/Baseline_S1_reference_calibration.json",
+      "sha256": "e4c523981c501bba281b50cac08dc7e1adaf264e528ed742655ec580e44d71bb",
+      "size_bytes": 606
+    },
+    {
+      "file": "diagnostic_baseline/figure_manifests/Baseline_S2_registration_sensitivity.json",
+      "sha256": "9f014140b0f38caa65f2ff56883c46c84d53b486455777bc1007dd1c853fa0bd",
+      "size_bytes": 571
+    },
+    {
+      "file": "diagnostic_baseline/source_tables/E1_endpoint_population.csv",
+      "sha256": "b014064991256c5e842de3407987520a4e77ae71e7feb5f3932d63b97c24b23a",
+      "size_bytes": 820050
+    },
+    {
+      "file": "diagnostic_baseline/source_tables/E2_endpoint_confidence_events.csv",
+      "sha256": "36fc2568d6ef153ccafb0c8155e61f759b269213cdb91455c0bdad9712bc1391",
+      "size_bytes": 2195233
+    },
+    {
+      "file": "diagnostic_baseline/source_tables/E2_endpoint_direction_status.csv",
+      "sha256": "483e4abc4641b38f977ce2052b7bfeb4245b56133a47fb40aca4187a23c4b5cd",
+      "size_bytes": 282
+    },
+    {
+      "file": "diagnostic_baseline/source_tables/K1_RMST.csv",
+      "sha256": "c6ca54c62219f03735d97991e9a1ae3d64b9b63dbaa3f8b6fe3f9cc5a6d6bcff",
+      "size_bytes": 688
+    },
+    {
+      "file": "diagnostic_baseline/source_tables/K1_current_penetration.csv",
+      "sha256": "192a5c0f8dfd160efe6594067bf4598701ab650eddec78d465273b7c8eb4f0b3",
+      "size_bytes": 302926
+    },
+    {
+      "file": "diagnostic_baseline/source_tables/K2_depth_threshold_sensitivity.csv",
+      "sha256": "4244a4d24db5eb514061ef02f7f8d7125641346253af2e0cc7bd2f546af0028d",
+      "size_bytes": 3894
+    },
+    {
+      "file": "diagnostic_baseline/source_tables/S1_reference_calibration.csv",
+      "sha256": "d238db10b1e41e7321df214b2df8eb0c2c0d6f3140a7735373fe2340de19fca1",
+      "size_bytes": 2518
+    },
+    {
+      "file": "diagnostic_baseline/source_tables/S2_registration_sensitivity.csv",
+      "sha256": "305c29f21a0c406518a10b5115d75a6f99b7837bf3e0288de3e5c5c205a16a45",
+      "size_bytes": 5487
+    },
+    {
+      "file": "diagnostic_mechanism/CAPTIONS.md",
+      "sha256": "a4bdcd9459aa8514e8ab5e6713bcb2280c2546256c559624cf3e74f160430385",
+      "size_bytes": 1140
+    },
+    {
+      "file": "diagnostic_mechanism/FIGURE_INDEX.csv",
+      "sha256": "01830fb50671b47d027817204638e811374f50c0dd583107fcc9b89053f0cb3d",
+      "size_bytes": 1779
+    },
+    {
+      "file": "diagnostic_mechanism/FIGURE_MANIFEST.json",
+      "sha256": "9b1c19dea8bd0b0758cd1071e604ff40455d41ff4e8cbe4f3bf4a1b723863a37",
+      "size_bytes": 4504
+    },
+    {
+      "file": "diagnostic_mechanism/FIGURE_SPECS.json",
+      "sha256": "aae2505bd824aa1992e6d510f10bbecdc6e1913b1bb85c098defda688d55527b",
+      "size_bytes": 5104
+    },
+    {
+      "file": "diagnostic_mechanism/Fig1_state_space.png",
+      "sha256": "78b320c19dae267dae5e82341a0c581fa6e775388e94bfc1172bc987afcb2b43",
+      "size_bytes": 276908
+    },
+    {
+      "file": "diagnostic_mechanism/Fig2_TP_shell_physicality.png",
+      "sha256": "cba3bbcb23452c195a16fd678398dee5a93dbf0d46d828b68148c1531b8a70ab",
+      "size_bytes": 203473
+    },
+    {
+      "file": "diagnostic_mechanism/Fig3_event_network.png",
+      "sha256": "4c97865f3978019452907378f13be0487ad78397b1bb36401ba3a4e8a1d3d669",
+      "size_bytes": 194184
+    },
+    {
+      "file": "diagnostic_mechanism/Fig4_CN6_identity.png",
+      "sha256": "9678b593222524cef4ba6771ac3c2fb5e13614995a91fefe890e29a2349e81bc",
+      "size_bytes": 206614
+    },
+    {
+      "file": "diagnostic_mechanism/Fig5_CN7_identity_context.png",
+      "sha256": "ab7544e0496a2e4d75d146522ceea6e0d7bec66a62f5371c0f0c3f0d5a225b9a",
+      "size_bytes": 262511
+    },
+    {
+      "file": "diagnostic_mechanism/Fig6_subsurface_motion_coverage.png",
+      "sha256": "3b8344eaacc01db5e0167706a1fff2166535f70788850d0f379264525bc1d125",
+      "size_bytes": 218416
+    },
+    {
+      "file": "diagnostic_mechanism/Fig7_OTP_shape_map.png",
+      "sha256": "a691a2083461264e99f419597df7a5960e4cc20950cf203cf97e7a1954da47d0",
+      "size_bytes": 319048
+    },
+    {
+      "file": "diagnostic_mechanism/Fig8_CN_order_sensitivity.png",
+      "sha256": "676e5e81a5f744723938094cb0f2ca190c35cb6dc5f6088ecd8570ffa178b71b",
+      "size_bytes": 286996
+    },
+    {
+      "file": "diagnostic_mechanism/figure_manifests/Fig1_state_space.json",
+      "sha256": "b4bbeb4fd55a2350477ff1eae41f69ee51468981b187f704d510f867db2c5d97",
+      "size_bytes": 561
+    },
+    {
+      "file": "diagnostic_mechanism/figure_manifests/Fig2_TP_shell_physicality.json",
+      "sha256": "abf2d2f6ab7bba63181a48e8ae0786d6a4d7d820f0cca8d11c938c9e9b8c3d00",
+      "size_bytes": 614
+    },
+    {
+      "file": "diagnostic_mechanism/figure_manifests/Fig3_event_network.json",
+      "sha256": "4a7f8c117ba06f8434268534db93b20473900dcea881b0f41147f721dac7b84e",
+      "size_bytes": 537
+    },
+    {
+      "file": "diagnostic_mechanism/figure_manifests/Fig4_CN6_identity.json",
+      "sha256": "101b68a8e49621774c4a3143c772f0ec65f3c27006af2361e068c3cc7877a3ca",
+      "size_bytes": 548
+    },
+    {
+      "file": "diagnostic_mechanism/figure_manifests/Fig5_CN7_identity_context.json",
+      "sha256": "4f10258b40291d11ec361ec2dbec34b66c9e31ecc0798cabf9b49bb01f217f30",
+      "size_bytes": 581
+    },
+    {
+      "file": "diagnostic_mechanism/figure_manifests/Fig6_subsurface_motion_coverage.json",
+      "sha256": "3db399067903a08057aca7840b1090a3c258636417444c0a516f033e6f3c98f3",
+      "size_bytes": 550
+    },
+    {
+      "file": "diagnostic_mechanism/figure_manifests/Fig7_OTP_shape_map.json",
+      "sha256": "ddabb16567a0fdbe5499a504261051d62599c4dfac1a06aaea48b66d5bda77b3",
+      "size_bytes": 548
+    },
+    {
+      "file": "diagnostic_mechanism/figure_manifests/Fig8_CN_order_sensitivity.json",
+      "sha256": "69ecd955c00284bcd59adb4f174339ebb846ef2f418aec813fcad077f9a83a4a",
+      "size_bytes": 638
+    },
+    {
+      "file": "diagnostic_mechanism/source_tables/Fig1_state_space.csv",
+      "sha256": "fef3838901c19445baa506b6993dabe39cb67152af3eb6426c5e4486ac6a2326",
+      "size_bytes": 215
+    },
+    {
+      "file": "diagnostic_mechanism/source_tables/Fig2_TP_shell_physicality.csv",
+      "sha256": "54b3170c53686fafe48eec9ccc4736bae5a9e46fb7f0ca93872ab8665e6897bc",
+      "size_bytes": 851
+    },
+    {
+      "file": "diagnostic_mechanism/source_tables/Fig3_event_network.csv",
+      "sha256": "295e4fb38412c4060e066b1ce8ecbf317372b077102a38c5b1e7b1e58d700448",
+      "size_bytes": 155
+    },
+    {
+      "file": "diagnostic_mechanism/source_tables/Fig4_CN6_identity.csv",
+      "sha256": "827c23be8374a4bf3052efd9f4cecdb0914d377436e483437c2787ed6231c972",
+      "size_bytes": 162
+    },
+    {
+      "file": "diagnostic_mechanism/source_tables/Fig5_CN7_identity_context.csv",
+      "sha256": "15ec7134c224d4add1f739301d23d30dd74d1c975b2df0335a220a404deb8df8",
+      "size_bytes": 291
+    },
+    {
+      "file": "diagnostic_mechanism/source_tables/Fig6_subsurface_motion_coverage.csv",
+      "sha256": "7ee720fe41db1e802b979898e127a0704120f034328d82bcfb9997463ac750d4",
+      "size_bytes": 243
+    },
+    {
+      "file": "diagnostic_mechanism/source_tables/Fig7_OTP_shape_map.csv",
+      "sha256": "8a7f93f1ca578d85a41ca02d9a510e6551445febac447b2481ad09dca9439836",
+      "size_bytes": 1211
+    },
+    {
+      "file": "diagnostic_mechanism/source_tables/Fig8_CN_order_sensitivity.csv",
+      "sha256": "233e1625290ccf4a92af74cb56df869e44a978678770c8c8e8a656c036e1dd32",
+      "size_bytes": 317
+    },
+    {
+      "file": "main/CAPTIONS.md",
+      "sha256": "819d2e9c818193f2983eceb3d007231a45047a53b6dc3fa8ed9362d11a7f1486",
+      "size_bytes": 828
+    },
+    {
+      "file": "main/FIGURE_INDEX.csv",
+      "sha256": "81f173deda796ada5c8c502ffad67347b8bf65403c246a302f35ba7498997fea",
+      "size_bytes": 1797
+    },
+    {
+      "file": "main/FIGURE_SPECS.json",
+      "sha256": "2165c6a01ee53409fa2bf7eef51bfacde77675ce7cd8401cd9c082e06fb8d2ac",
+      "size_bytes": 4716
+    },
+    {
+      "file": "main/MAIN_FIGURE_MANIFEST.json",
+      "sha256": "fefcf3d00490056c1599c6973b895b69d1ff6b6567abd1126a5d68ec87feb58d",
+      "size_bytes": 10274
+    },
+    {
+      "file": "main/MainFig1_GSNMD_FeCPath_framework.png",
+      "sha256": "7dbc173b72b16a221be5f2f57b1b0c7dca94191f9f1c68d6d8582c4da263e3bc",
+      "size_bytes": 474777
+    },
+    {
+      "file": "main/MainFig2_facet_carburization_accessibility.png",
+      "sha256": "5af9dfb1f4620e962d768fcccf43cd74f2ffe051ed5ed9691fea8f0c4ac95375",
+      "size_bytes": 773112
+    },
+    {
+      "file": "main/MainFig3_local_coordination_landscape.png",
+      "sha256": "0f3cb3fdf8a9eb513d028c0976651c15cdc72bd8a5a744db5dd837393876d763",
+      "size_bytes": 502149
+    },
+    {
+      "file": "main/MainFig4_migration_network_and_phase_organization.png",
+      "sha256": "d65efaa95396bffa7ce05bb34d03b81b6430965a0204865a9ca754a88e487e9f",
+      "size_bytes": 584350
+    },
+    {
+      "file": "main/MainFig5_shell_geometry_and_Fe_identity.png",
+      "sha256": "c37ce2825b9c91ada551b5193ae63f2425acb23cb01412b15b8e142cb01831dc",
+      "size_bytes": 1051962
+    },
+    {
+      "file": "main/MainFig6_structural_progression_and_CN7.png",
+      "sha256": "f2a9493027cdb58f558483ca1708d30f34be4a2d78d20cf90870531bdb95f610",
+      "size_bytes": 503531
+    },
+    {
+      "file": "main/figure_manifests/MainFig1_GSNMD_FeCPath_framework.json",
+      "sha256": "75c8ca3ae742c8bf7b59b73000b9e96d3fdc7ca306df68525a5e10518b645659",
+      "size_bytes": 587
+    },
+    {
+      "file": "main/figure_manifests/MainFig2_facet_carburization_accessibility.json",
+      "sha256": "8b108c8ad2aaee8a5e490e35c261838a31960a82534ad3e999c08ff5d5e7cb09",
+      "size_bytes": 621
+    },
+    {
+      "file": "main/figure_manifests/MainFig3_local_coordination_landscape.json",
+      "sha256": "148b83fbb93d8f4b46f38cf56277e76f74970e1baa289a37c44ddf2fa99bd776",
+      "size_bytes": 650
+    },
+    {
+      "file": "main/figure_manifests/MainFig4_migration_network_and_phase_organization.json",
+      "sha256": "b1d5fe54bdbd0c0ded54218b1bf26e61f7d515b32dcf2c12e6b02b7351ed30bd",
+      "size_bytes": 727
+    },
+    {
+      "file": "main/figure_manifests/MainFig5_shell_geometry_and_Fe_identity.json",
+      "sha256": "a7ebca9f64a2f0f41bf295818cd90955e5927fdae0ea814e56433ba6478fd8cb",
+      "size_bytes": 756
+    },
+    {
+      "file": "main/figure_manifests/MainFig6_structural_progression_and_CN7.json",
+      "sha256": "cb455f8046cc67c3e04a9209f95d5e0edc6a2ae21a8ba95b234d6ae824114c81",
+      "size_bytes": 788
+    },
+    {
+      "file": "main/source_tables/MainFig1_GSNMD_protocol.csv",
+      "sha256": "5a458e3b675aa5ff79ae83d186d2a23e4c9a68a8bd4245363b264caba6c87d97",
+      "size_bytes": 208
+    },
+    {
+      "file": "main/source_tables/MainFig1_analysis_layers.csv",
+      "sha256": "c94f31efdf759400d4d13f0e7b33f2cb1e40d7c35b07d807f0788ef7891e96d6",
+      "size_bytes": 144
+    },
+    {
+      "file": "main/source_tables/MainFig2_RMST.csv",
+      "sha256": "c6ca54c62219f03735d97991e9a1ae3d64b9b63dbaa3f8b6fe3f9cc5a6d6bcff",
+      "size_bytes": 688
+    },
+    {
+      "file": "main/source_tables/MainFig2_penetration_curves.csv",
+      "sha256": "192a5c0f8dfd160efe6594067bf4598701ab650eddec78d465273b7c8eb4f0b3",
+      "size_bytes": 302926
+    },
+    {
+      "file": "main/source_tables/MainFig3_non_otp_subtypes.csv",
+      "sha256": "320c641fa37b7b03c6ad9482502f7d58b0563e8fa6ba22c3b0d9e36139513370",
+      "size_bytes": 169
+    },
+    {
+      "file": "main/source_tables/MainFig3_state_space.csv",
+      "sha256": "9e90d1f414a2a14e575323d3aaa93cf9e8cc3c851fc657280df37a4b297389f2",
+      "size_bytes": 232
+    },
+    {
+      "file": "main/source_tables/MainFig4_event_network.csv",
+      "sha256": "900838f3416e96f56549daa9244c3dde712261e5001019390821e81cda72eb2a",
+      "size_bytes": 274
+    },
+    {
+      "file": "main/source_tables/MainFig4_phase_onset_ratios.csv",
+      "sha256": "e51f13c41f690c9ecd4bcdb025f20f7e7c92cddf20f0a3910a5c4bd3f589d1a2",
+      "size_bytes": 316
+    },
+    {
+      "file": "main/source_tables/MainFig5_CN6_identity_direction.csv",
+      "sha256": "6ee8d13d664740fc6e73c78a75951c189be5f52e709fac8178361bb09e9856ad",
+      "size_bytes": 208
+    },
+    {
+      "file": "main/source_tables/MainFig5_CN7_identity.csv",
+      "sha256": "8229a169c96c9c1b498c66f3af7056389e3b42f0f598ac584242b0ee7d4e7ca6",
+      "size_bytes": 177
+    },
+    {
+      "file": "main/source_tables/MainFig5_CN7_phase_ratio.csv",
+      "sha256": "de46c7638447a48373c432c3767f346f1f10ff8c8dc0d68343504b6335cfe105",
+      "size_bytes": 162
+    },
+    {
+      "file": "main/source_tables/MainFig5_gateway_distribution.csv",
+      "sha256": "980cb425fbe88af911abfaa6bf1930ab2880c73fc26ed93fad8fafd4f26ae260",
+      "size_bytes": 219
+    },
+    {
+      "file": "main/source_tables/MainFig6_TP_CN7_persistence.csv",
+      "sha256": "f91dbd5663161b464e23f15afeb74c55b05d6a2b9dd4412e917692207432cad8",
+      "size_bytes": 289
+    },
+    {
+      "file": "main/source_tables/MainFig6_TP_CN7_physicality.csv",
+      "sha256": "8147f28d48fde78a0b704c88eaacb289ec1af8b5a859c34856d336b99c47125f",
+      "size_bytes": 587
+    },
+    {
+      "file": "main/source_tables/MainFig6_ordering.csv",
+      "sha256": "600ae56b309c57e6edda64c63e5a083d969d9c341afac732be4d534b8cc47407",
+      "size_bytes": 662
+    },
+    {
+      "file": "main/source_tables/MainFig6_shape_progression.csv",
+      "sha256": "ed75fa1fb05dafdfab8b2ada573466746359b77ba1abae3b9833efccab7c03b7",
+      "size_bytes": 232
+    },
+    {
+      "file": "plotting_scripts/replot_from_source_data.py",
+      "sha256": "832bfd163b5273d2c9277ab3455252ee839784ca6db70f8650bfa6de2ada4726",
+      "size_bytes": 16976
+    },
+    {
+      "file": "plotting_scripts/replot_main_from_source_data.py",
+      "sha256": "e97e32fbe3511ed5fc3f62aeacaacd5a64464696fc49766e2b1725080486fbaf",
+      "size_bytes": 8542
+    }
+  ]
+}

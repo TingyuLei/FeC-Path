@@ -3,7 +3,7 @@
 ## 独立观测层
 
 0. **GS-NMD scheduler / driving context**：6 ps production scheduler；0–2 ps NMD nominal/effective relaxation window；2–6 ps RMSD-MTD active exploration。
-1. **local six-Fe-core geometry**：内部 `O / TP / OTHER / UNRESOLVED`；paper-facing `OTHER` 映射为 non-O/TP Fe–C coordination environments。
+1. **local six-Fe-core geometry**：内部 `O / TP / OTHER / UNRESOLVED`；paper-facing 分别为 `O-type / TP-type / Non-O/TP type / Other`。
 2. **geometric rank-gap shell candidate**：`CN5 / CN6 / CN7 / unresolved`。
 3. **Fe identity**：相对于 source six-Fe core 与 source-nearest7 identity context 单独判定。
 4. **carbon motion / event existence**：独立于 gateway CN。
@@ -18,9 +18,11 @@
 
 source-nearest7 只是 identity context，绝不是 chemical CN。CN7 中 pre-existing source-top7 external Fe 与真正 context 外进入的 Fe 必须分开。
 
-## non-O/TP Fe–C coordination environments
+## Non-O/TP type
 
-内部 machine label `OTHER` 只为 frozen regression/provenance 保留。paper-facing 总称是 **non-O/TP Fe–C coordination environments**。主要包含 distorted TP-like、O–TP intermediate 与少量 other non-ideal resolved environments。不得把整个集合提升成单一新 site 或统一中间态。
+内部 machine label `OTHER` 只为 frozen regression/provenance 保留。paper-facing 类别名是 **Non-O/TP type**。它主要包含 **Distorted TP-like**、**O-TP intermediate** 与少量 **Other non-ideal** resolved environments。不得把整个集合提升成单一新 site 或统一中间态。
+
+内部 `UNRESOLVED` 对应论文类别 **Other**，表示未通过几何筛选的排除类，不是 `Non-O/TP type` 的别名。
 
 ## 冻结解释边界
 

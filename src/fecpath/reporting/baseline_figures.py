@@ -182,7 +182,7 @@ def generate_baseline_figures(
     metrics = [
         ("stable_O_fraction_among_subsurface_carbon", "O"),
         ("stable_TP_fraction_among_subsurface_carbon", "TP"),
-        ("stable_OTHER_fraction_among_subsurface_carbon", "Non-O/TP"),
+        ("stable_OTHER_fraction_among_subsurface_carbon", "Non-O/TP type"),
     ]
     ep_source = endpoint[endpoint["metric"].isin([m for m, _ in metrics])].copy()
     sourcep = source / "E1_endpoint_population.csv"

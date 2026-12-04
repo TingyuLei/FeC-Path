@@ -126,7 +126,7 @@ def generate_main_figures(engine_root: Path, outdir: Path, dpi: int = 600) -> di
     frame = _read(mechanism / "FRAME_CLASS_BY_CN_GLOBAL.csv")
     states = frame.groupby("state",as_index=False)["subsurface_frame_carbon_count"].sum()
     states["fraction"] = states["subsurface_frame_carbon_count"] / states["subsurface_frame_carbon_count"].sum()
-    states["publication_label"] = states["state"].map({"O":"O-type","TP":"TP-type","OTHER":"Non-O/TP","UNRESOLVED":"Unresolved"})
+    states["publication_label"] = states["state"].map({"O":"O-type","TP":"TP-type","OTHER":"Non-O/TP type","UNRESOLVED":"Other"})
     reasons = _read(mechanism / "OTHER_REASON_SUMMARY.csv")
     def reason_group(x: str) -> str:
         x=str(x)
@@ -137,11 +137,11 @@ def generate_main_figures(engine_root: Path, outdir: Path, dpi: int = 600) -> di
     reason_pub = reasons.groupby("publication_subtype",as_index=False)["count"].sum(); reason_pub["fraction"] = reason_pub["count"]/reason_pub["count"].sum()
     states.to_csv(source/"MainFig3_state_space.csv",index=False); reason_pub.to_csv(source/"MainFig3_non_otp_subtypes.csv",index=False)
     fig, axes = plt.subplots(1,2,figsize=(11.2,4.5),constrained_layout=True)
-    state_order=["O-type","TP-type","Non-O/TP","Unresolved"]
+    state_order=["O-type","TP-type","Non-O/TP type","Other"]
     ss=states.set_index("publication_label").reindex(state_order).reset_index()
     axes[0].bar(ss["publication_label"],100*ss["fraction"]); axes[0].set(ylabel="Subsurface frame-carbon (%)",title="Local Fe-C coordination landscape"); axes[0].tick_params(axis="x",rotation=18)
     rr=reason_pub.sort_values("fraction",ascending=False)
-    axes[1].bar(rr["publication_subtype"],100*rr["fraction"]); axes[1].set(ylabel="Fraction within resolved non-O/TP (%)",title="Resolved non-O/TP environments"); axes[1].tick_params(axis="x",rotation=18)
+    axes[1].bar(rr["publication_subtype"],100*rr["fraction"]); axes[1].set(ylabel="Fraction within Non-O/TP type (%)",title="Resolved Non-O/TP type environments"); axes[1].tick_params(axis="x",rotation=18)
     png=_save(fig,root,"MainFig3_local_coordination_landscape",dpi)
     specs.append(_manifest(root,"MainFig3_local_coordination_landscape",png,["source_tables/MainFig3_state_space.csv","source_tables/MainFig3_non_otp_subtypes.csv"],"Local Fe-C coordination landscape and descriptive composition of the resolved non-O/TP class.","Internal frozen label OTHER is mapped only for publication; the science core is unchanged."))
 

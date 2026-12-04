@@ -64,7 +64,7 @@ and can be read directly by pandas, R, or `zcat`.
   the 6,307 rejected runs. `accepted_stable_endpoint_run = True` selects the
   784,345 runs used in the manuscript scatter. Counts by family:
   O 109,117; TP 11,420; non-O/TP 663,808.
-- `fig4c_state_population.csv` — O / TP / non-O/TP / unresolved population
+- `fig4c_state_population.csv` — O-type / TP-type / Non-O/TP type / Other population
   over 28,685,512 subsurface carbon frames.
 - `fig4c_non_otp_subtypes.csv` — the three non-O/TP subtypes.
 - `fig4c_non_otp_reason_detail.csv` — the six reason-level counts behind the

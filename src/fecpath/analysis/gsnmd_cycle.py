@@ -386,11 +386,12 @@ def run_gsnmd_within_cycle_audit(
         "normalization": "onsets per 1000 subsurface-carbon protocol-ps",
         "protocol_source": "user-confirmed uniform production protocol; original production input files not retained; raw XYZ retained",
         "publication_terminology": {
-            "internal_OTHER": "non-O/TP Fe-C coordination environments",
+            "internal_OTHER": "Non-O/TP type",
+            "internal_UNRESOLVED": "Other",
             "major_subtypes": [
-                "distorted TP-like Fe-C coordination",
-                "O-TP intermediate Fe-C coordination",
-                "other non-ideal Fe-C coordination environments",
+                "Distorted TP-like",
+                "O-TP intermediate",
+                "Other non-ideal",
             ],
         },
         "eligible_clear_otp_gateways": int(eligible_clear),

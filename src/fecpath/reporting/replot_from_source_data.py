@@ -98,7 +98,7 @@ def plot_baseline_e1(root: Path, out: Path):
     metrics = [
         ('stable_O_fraction_among_subsurface_carbon', 'O'),
         ('stable_TP_fraction_among_subsurface_carbon', 'TP'),
-        ('stable_OTHER_fraction_among_subsurface_carbon', 'Non-O/TP'),
+        ('stable_OTHER_fraction_among_subsurface_carbon', 'Non-O/TP type'),
     ]
     fig, axes = plt.subplots(1, 3, figsize=(13.0, 4.0), sharey=True, constrained_layout=True)
     for ax, (metric, title) in zip(axes, metrics):
@@ -246,7 +246,7 @@ def plot_fig5(root: Path, out: Path):
     names = cn7['identity_family'].str.replace('PREEXISTING_SOURCE_TOP7_NEIGHBOR', 'PREEXISTING\nSOURCE-TOP7', regex=False).str.replace('_', '\n')
     fig, ax = plt.subplots(figsize=(8.0, 4.8), constrained_layout=True)
     ax.bar(names, cn7['fraction'] * 100)
-    ax.set_ylabel('Fraction of CN7-first events touching Non-O/TP (%)')
+    ax.set_ylabel('Fraction of CN7-first events touching Non-O/TP type (%)')
     ax.set_title('CN7 Fe identity after source-nearest7 context correction')
     ax.tick_params(axis='x', labelsize=7)
     _save(fig, out)

@@ -163,11 +163,11 @@ def publish_complete_results(engine_root: Path, public_root: Path) -> dict[str, 
         "PUBLICATION_TERMINOLOGY.md",
         """# Publication terminology
 
-The frozen computational label `OTHER` is retained inside the engine and raw audit tables for regression compatibility only.
+The frozen computational labels are retained inside the engine and raw audit tables for regression compatibility only: internal `OTHER` maps to **Non-O/TP type**, and internal `UNRESOLVED` maps to **Other**.
 
-Manuscript-facing text and figures use **non-O/TP Fe-C coordination environments** as the aggregate term. The major descriptive subsets are **distorted TP-like Fe-C coordination**, **O-TP intermediate Fe-C coordination**, and **other non-ideal Fe-C coordination environments**. These are resolved local Fe-C coordination environments that do not satisfy the positive O or TP template criteria; they are not declared as a new crystallographic site, a single metastable state, or a transition state.
+Manuscript-facing text and figures use **Non-O/TP type** as the resolved intermediate class. Its major descriptive subsets are **Distorted TP-like**, **O-TP intermediate**, and **Other non-ideal**. These are resolved local Fe-C coordination environments that do not satisfy the positive O or TP template criteria; they are not declared as a new crystallographic site, a single metastable state, or a transition state.
 
-`UNRESOLVED` remains a separate policy/quality state and must not be merged with the non-O/TP resolved class.
+`Other` is the geometric-screening exclusion class and must not be merged with the resolved `Non-O/TP type` class. The `Other non-ideal` subtype is inside `Non-O/TP type` and is distinct from the class `Other`.
 """,
         "paper-facing terminology mapping without changing frozen computational labels",
         "PUBLICATION_NOMENCLATURE_ONLY",

@@ -11,6 +11,17 @@ The audit separates three questions:
 
 A value can pass (1) and fail (3). Those cases are listed separately.
 
+## Class-name mapping
+
+| Software internal label | Manuscript / public label |
+|---|---|
+| `O` | `O-type` |
+| `TP` | `TP-type` |
+| `OTHER` | `Non-O/TP type` |
+| `UNRESOLVED` | `Other` |
+
+The manuscript's class `Other` is the geometric-screening exclusion class, corresponding to software `UNRESOLVED`; it is not software `OTHER`. Software `OTHER` corresponds to the manuscript's `Non-O/TP type`. The subtype `Other non-ideal` is inside `Non-O/TP type` and is distinct from the class `Other`.
+
 ## Values that match the software tables
 
 | Manuscript value | Source table | Result |

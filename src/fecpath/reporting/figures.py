@@ -82,7 +82,7 @@ def generate_final_figures(
     frame = _read(mechanism / "FRAME_CLASS_BY_CN_GLOBAL.csv")
     state = frame.groupby("state", as_index=False)["subsurface_frame_carbon_count"].sum()
     order = ["O", "TP", "OTHER", "UNRESOLVED"]
-    label = {"O": "O", "TP": "TP", "OTHER": "Non-O/TP", "UNRESOLVED": "Unresolved"}
+    label = {"O": "O-type", "TP": "TP-type", "OTHER": "Non-O/TP type", "UNRESOLVED": "Other"}
     state = state.set_index("state").reindex(order).fillna(0).reset_index()
     state["fraction"] = state["subsurface_frame_carbon_count"] / state["subsurface_frame_carbon_count"].sum()
     state["plot_label"] = state["state"].map(label)
@@ -103,7 +103,7 @@ def generate_final_figures(
         "Fig1_state_space",
         p,
         ["source_tables/Fig1_state_space.csv"],
-        "Frame-level O, TP, Non-O/TP (internal label OTHER), and UNRESOLVED populations. This is not residence-stable occupancy.",
+        "Frame-level O-type, TP-type, Non-O/TP type (internal label OTHER), and Other (internal label UNRESOLVED) populations. This is not residence-stable occupancy.",
         "mechanism",
         "Single-panel bar chart of frame-level structural-state composition.",
     ))
@@ -198,7 +198,7 @@ def generate_final_figures(
     fig, ax = plt.subplots(figsize=(8.0, 4.8), constrained_layout=True)
     names = cn7["identity_family"].str.replace("PREEXISTING_SOURCE_TOP7_NEIGHBOR", "PREEXISTING\nSOURCE-TOP7", regex=False).str.replace("_", "\n")
     ax.bar(names, cn7["fraction"] * 100)
-    ax.set_ylabel("Fraction of CN7-first events touching Non-O/TP (%)")
+    ax.set_ylabel("Fraction of CN7-first events touching Non-O/TP type (%)")
     ax.set_title("CN7 Fe identity after source-nearest7 context correction")
     ax.tick_params(axis="x", labelsize=7)
     p = _save_png(fig, root, "Fig5_CN7_identity_context", dpi)
@@ -210,7 +210,7 @@ def generate_final_figures(
         ["source_tables/Fig5_CN7_identity_context.csv"],
         "Corrected CN7 identity separates a pre-existing source-nearest7 Fe from true outside-context Fe addition.",
         "mechanism",
-        "Bar chart of corrected CN7 identity families for Non-O/TP-touching events.",
+        "Bar chart of corrected CN7 identity families for Non-O/TP type-touching events.",
     ))
 
     # Fig 6: stable-pair coverage of subsurface significant motion by facet.

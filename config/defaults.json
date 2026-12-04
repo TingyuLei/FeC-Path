@@ -289,11 +289,17 @@
       "nano_t2_fs": 1000.0,
       "nano_r2_definition": "surface_top + 2 A",
       "nmd_height_definition": "surface_top - 1 A",
-      "publication_non_otp_term": "non-O/TP Fe-C coordination environments",
+      "publication_non_otp_term": "Non-O/TP type",
+      "publication_state_labels": {
+        "O": "O-type",
+        "TP": "TP-type",
+        "OTHER": "Non-O/TP type",
+        "UNRESOLVED": "Other"
+      },
       "publication_subtypes": {
-        "TP_LIKE_Q4__TP_TEMPLATE_RMS_FAIL": "distorted TP-like Fe-C coordination",
-        "Q4_INTERMEDIATE_BAND": "O-TP intermediate Fe-C coordination",
-        "default": "other non-ideal Fe-C coordination environments"
+        "TP_LIKE_Q4__TP_TEMPLATE_RMS_FAIL": "Distorted TP-like",
+        "Q4_INTERMEDIATE_BAND": "O-TP intermediate",
+        "default": "Other non-ideal"
       }
     }
   },

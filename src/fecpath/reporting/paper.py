@@ -112,9 +112,9 @@ O, TP, resolved non-O/TP Fe-C coordination environments (internal frozen label O
 
 Local CFe6 geometry, rank-gap shell CN, Fe identity relative to the source six-Fe core, carbon motion/event existence, endpoint confidence, and shell physicality remain independent. Same-six CN6 is permitted. CN7 is not equivalent to new Fe addition. Source-nearest7 context is an identity context, not chemical coordination.
 """,
-        "Methods_non_otp_and_shape.md": """# Resolved non-O/TP configurations and O-TP shape map
+        "Methods_non_otp_and_shape.md": """# Resolved Non-O/TP type configurations and O-TP shape map
 
-The frozen computational label OTHER is retained only for regression/provenance. Manuscript-facing text uses non-O/TP Fe-C coordination environments as the aggregate term. Distorted TP-like Fe-C coordination and O-TP intermediate Fe-C coordination are descriptive subsets rather than newly declared lattice sites. lambda_OTP is a project-specific coordinate in the calibrated O/TP template space; it is not a SHAPE/CShM value and not a Bailar twist angle.
+The frozen computational labels are retained only for regression/provenance: internal `OTHER` maps to **Non-O/TP type**, and internal `UNRESOLVED` maps to **Other**. `Other` is the geometric-screening exclusion class; it is not the `Other non-ideal` subtype within `Non-O/TP type`. The descriptive subtypes of `Non-O/TP type` are **Distorted TP-like**, **O-TP intermediate**, and **Other non-ideal**. These are descriptive local Fe-C coordination environments rather than newly declared lattice sites. lambda_OTP is a project-specific coordinate in the calibrated O/TP template space; it is not a SHAPE/CShM value and not a Bailar twist angle.
 """,
         "Methods_gsnmd_phase.md": """# GS-NMD scheduler context and effective relaxation
 

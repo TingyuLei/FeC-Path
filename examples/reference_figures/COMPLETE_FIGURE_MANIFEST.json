@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
   "main_figure_file_count": 6,
-  "baseline_diagnostic_figure_file_count": 6,
-  "mechanism_diagnostic_figure_file_count": 8,
+  "baseline_diagnostic_figure_count": 6,
+  "mechanism_diagnostic_figure_count": 8,
   "policy": "Main paper figures are assembled from validated trajectory-derived layers including GS-NMD temporal context. Diagnostic figures remain separate. Historical path-gateway tables are not used as the final mechanism taxonomy.",
   "output_format_policy": "png-only",
   "replotting_support": "source-data CSV + figure manifest + replot script provided",
@@ -13,14 +13,24 @@
       "size_bytes": 2975
     },
     {
+      "file": "COMPARISON.md",
+      "sha256": "170b25e0e5fd2048e972d4349c6fc6bc650c0b78d651b9b069e17b5dcfda53f0",
+      "size_bytes": 1817
+    },
+    {
       "file": "FIGURE_INDEX.csv",
-      "sha256": "fdc8dfe253da7a3abc39a352d5b41378624136d2e9a45347d94daabd662177e7",
-      "size_bytes": 5800
+      "sha256": "a855dd8a725c3e8f23319bb575edb56fccf152283bf693cf3dfbbc76e5efdcad",
+      "size_bytes": 5796
     },
     {
       "file": "FIGURE_SPECS.json",
-      "sha256": "b48d9b078c421b8463105631be3e59eb2c3f7bd7278dae3fd9a20c6837cb8b45",
-      "size_bytes": 13526
+      "sha256": "a4dd553e48ceac220cbc782f9f6a9356609d65382bb16c1cef70d12454a16521",
+      "size_bytes": 13819
+    },
+    {
+      "file": "README.md",
+      "sha256": "8c0d15becc5a30b02dfeec1fb236634247daf186d65d67fe982e9d003b0a3a08",
+      "size_bytes": 2269
     },
     {
       "file": "diagnostic_baseline/BASELINE_FIGURE_MANIFEST.json",
@@ -244,8 +254,8 @@
     },
     {
       "file": "diagnostic_mechanism/source_tables/Fig1_state_space.csv",
-      "sha256": "fef3838901c19445baa506b6993dabe39cb67152af3eb6426c5e4486ac6a2326",
-      "size_bytes": 215
+      "sha256": "ace0cdd2c0b5796c50af68f463a18292c6f7e9d76e3cc0f0a9be2eacdb1e2db5",
+      "size_bytes": 225
     },
     {
       "file": "diagnostic_mechanism/source_tables/Fig2_TP_shell_physicality.csv",
@@ -314,8 +324,8 @@
     },
     {
       "file": "main/MainFig3_local_coordination_landscape.png",
-      "sha256": "0f3cb3fdf8a9eb513d028c0976651c15cdc72bd8a5a744db5dd837393876d763",
-      "size_bytes": 502149
+      "sha256": "9a5f72bc16167f061f0c17aa460541ad4f44a325f006b176155ddb449c84201f",
+      "size_bytes": 361003
     },
     {
       "file": "main/MainFig4_migration_network_and_phase_organization.png",
@@ -389,7 +399,7 @@
     },
     {
       "file": "main/source_tables/MainFig3_state_space.csv",
-      "sha256": "9e90d1f414a2a14e575323d3aaa93cf9e8cc3c851fc657280df37a4b297389f2",
+      "sha256": "cdae0c3c26b2e396a431c88c297790bb0a1ead66671c32b65f21defdf44aa4dc",
       "size_bytes": 232
     },
     {
@@ -449,8 +459,8 @@
     },
     {
       "file": "plotting_scripts/replot_main_from_source_data.py",
-      "sha256": "e97e32fbe3511ed5fc3f62aeacaacd5a64464696fc49766e2b1725080486fbaf",
-      "size_bytes": 8542
+      "sha256": "ccd3e078abf42d54f4ea31950e358f6a9583a276eaaa423864d76b8e11645fea",
+      "size_bytes": 8543
     }
   ]
 }

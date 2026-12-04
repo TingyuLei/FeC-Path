@@ -36,13 +36,13 @@
       "software_version": "1.0.0",
       "format": "png",
       "png_file": "MainFig3_local_coordination_landscape.png",
-      "png_sha256": "0f3cb3fdf8a9eb513d028c0976651c15cdc72bd8a5a744db5dd837393876d763",
-      "png_size_bytes": 502149,
+      "png_sha256": "9a5f72bc16167f061f0c17aa460541ad4f44a325f006b176155ddb449c84201f",
+      "png_size_bytes": 361003,
       "source_tables": [
         "source_tables/MainFig3_state_space.csv",
         "source_tables/MainFig3_non_otp_subtypes.csv"
       ],
-      "caption": "Local Fe-C coordination landscape and descriptive composition of the resolved non-O/TP class.",
+      "caption": "Local Fe-C coordination landscape and descriptive composition of the Non-O/TP type class.",
       "plot_notes": "Internal frozen label OTHER is mapped only for publication; the science core is unchanged."
     },
     {
